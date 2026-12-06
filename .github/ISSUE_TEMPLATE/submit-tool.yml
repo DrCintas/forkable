@@ -1,0 +1,40 @@
+name: Submit a tool
+description: Suggest an open-source AI tool for Forkable
+title: "Submit: "
+labels: ["submission"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Run LLMs locally
+        - Chat interfaces
+        - AI coding agents
+        - Agent frameworks
+        - Workflow automation
+        - RAG and data tools
+        - Image and video generation
+        - Voice and audio
+        - Fine-tuning and training
+        - Browser and computer use
+        - MCP servers and tools
+        - Evals, gateways and observability
+        - Open-weight models
+        - Agent skills
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it do, in one or two sentences?
+    validations:
+      required: true

@@ -1,0 +1,377 @@
+# Forkable
+
+> Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.
+
+The best AI apps for each use case plus 221 hand-picked open-source AI tools, ordered by hand with the best first. GitHub data refreshed 2026-12-06. Full details: https://drcintas.github.io/forkable/llms-full.txt (Markdown) or https://drcintas.github.io/forkable/tools.json (JSON).
+
+## Top AI repos this week (stars gained in 7 days, from GitHub Trending)
+1. [Orca](https://drcintas.github.io/forkable/tools/orca/): Run a fleet of coding bots on the subscriptions you already pay for, like Claude Code and Codex. (+14537 stars)
+2. [Claude BugHunter](https://drcintas.github.io/forkable/tools/claude-bughunter/): A Claude Code skill bundle for authorized bug hunting and external red-team work. (+8163 stars)
+3. [Matt Pocock's Skills](https://drcintas.github.io/forkable/tools/matt-pococks-skills/): Skills for real engineers, straight from Matt Pocock's own agents folder. (+5937 stars)
+4. [Superpowers](https://drcintas.github.io/forkable/tools/superpowers/): Skills that make Claude Code plan, test and debug like a disciplined engineer. (+5922 stars)
+5. [Firecrawl](https://drcintas.github.io/forkable/tools/firecrawl/): Turn any website into clean, LLM-ready data for your agents. (+5254 stars)
+6. [Ponytail](https://drcintas.github.io/forkable/tools/ponytail/): Makes your agent think like the laziest senior dev in the room: the best code is code you never wrote. (+4819 stars)
+7. [Diagram Design](https://drcintas.github.io/forkable/tools/diagram-design/): Editorial-quality diagrams from Claude Code, Codex, Copilot and Cursor. (+4816 stars)
+8. [Awesome DESIGN.md](https://drcintas.github.io/forkable/tools/awesome-design-md/): DESIGN.md files reverse-engineered from popular brands. Drop one into your project to match the style. (+4625 stars)
+9. [AutoClip](https://drcintas.github.io/forkable/tools/autoclip/): Open-source OpusClip alternative: local-first AI clipping of long videos into shorts, with an MCP server. (+4478 stars)
+10. [last30days](https://drcintas.github.io/forkable/tools/last30days/): Researches any topic across Reddit, X, YouTube, TikTok and more, then sums up what people said in the last 30 days. (+4425 stars)
+
+## Marketing and growth
+Skills and agents that do real marketing work: copy, positioning, ads, CRO, launches, email and social. Most plug straight into Claude Code or Codex.
+
+Best-known apps (paid or free): [Claude](https://claude.ai): A strong writing partner for positioning, copy and campaign plans. [Jasper](https://www.jasper.ai): Marketing copy and campaigns that stick to your brand voice. [Canva](https://www.canva.com): Design social posts, ads and decks with AI help built in. [Copy.ai](https://www.copy.ai): AI workflows for marketing and sales content.
+
+Open-source picks:
+
+- [Marketing Skills](https://drcintas.github.io/forkable/tools/marketing-skills/): Corey Haines' marketing skills for Claude Code and other agents: CRO, copywriting, SEO, analytics and growth engineering. (64,666 stars, +1433 this week, MIT, github.com/coreyhaines31/marketingskills)
+- [Marketing Engineering Skills](https://drcintas.github.io/forkable/tools/marketing-engineering-skills/): Free marketing skills for Claude Code and claude.ai covering Google Ads, Meta Ads, SEO and more. (9,142 stars, custom license, github.com/Ryze-AI-Adgent/marketing-engineering-skills)
+- [AI Marketing Suite](https://drcintas.github.io/forkable/tools/ai-marketing-suite/): A marketing suite for Claude Code that runs parallel subagents to audit a website and produce marketing assets. (2,983 stars, MIT, github.com/zubair-trabzada/ai-marketing-claude)
+- [Founder Skill](https://drcintas.github.io/forkable/tools/founder-skill/): Claude skills that stress-test a business idea before you launch, including a mock board of famous founders. (6,072 stars, MIT, github.com/Jakeschincariol/founder-skill)
+- [Reverse Engineer Marketing](https://drcintas.github.io/forkable/tools/reverse-engineer-marketing/): Paste a link and get the marketing machine behind it: paid ads, organic social, SEO, Reddit and funnels. (1,452 stars, MIT, github.com/dansugc/reverse-engineer-marketing)
+- [Boring Marketing Skills](https://drcintas.github.io/forkable/tools/boring-marketing-skills/): Free marketing skills your agent actually executes: research, positioning, copy, landing pages, SEO, ads and email. (985 stars, MIT, github.com/boringmarketer/boring-marketing-skills)
+- [Goose Skills](https://drcintas.github.io/forkable/tools/goose-skills/): Growth and go-to-market skills plus data APIs, so Claude Code or Codex can run ads, social, content and lead gen. (1,386 stars, MIT, github.com/gooseworks-ai/goose-skills)
+- [Wondel Skills](https://drcintas.github.io/forkable/tools/wondel-skills/): Business, marketing and UX frameworks from bestselling books, packaged as agent skills. (3,055 stars, +203 this week, MIT, github.com/wondelai/skills)
+- [ASO Skills](https://drcintas.github.io/forkable/tools/aso-skills/): App Store Optimization and app marketing skills for indie developers and app marketers. (2,372 stars, MIT, github.com/appeeky/aso-skills)
+- [App Store Screenshots](https://drcintas.github.io/forkable/tools/app-store-screenshots/): End-to-end App Store screenshot creation with AI. (8,154 stars, MIT, github.com/ParthJadhav/app-store-screenshots)
+- [Instagram Skills](https://drcintas.github.io/forkable/tools/instagram-skills/): Instagram skills for Claude Code and Codex: captions, carousels, hooks, hashtags and a weekly content plan. (1,010 stars, MIT, github.com/sergebulaev/instagram-skills)
+- [Affiliate Skills](https://drcintas.github.io/forkable/tools/affiliate-skills/): Agent skills for affiliate marketing: find trending content, write data-backed posts and make infographics. (830 stars, MIT, github.com/Affitor/affiliate-skills)
+- [Marketing OS](https://drcintas.github.io/forkable/tools/marketing-os/): A whole marketing department in one Claude skill, from scored audits to a hook engine. (586 stars, MIT, github.com/Yuzzyuk/marketing-os)
+- [OpenClaudia Skills](https://drcintas.github.io/forkable/tools/openclaudia-skills/): Open marketing skills for coding agents: SEO, GEO, content, email and more. (759 stars, MIT, github.com/OpenClaudia/openclaudia-skills)
+- [Ads + Analytics MCP](https://drcintas.github.io/forkable/tools/ads-analytics-mcp/): One MCP server for Google Ads, Meta Ads, Google Analytics 4 and Search Console. (8,928 stars, MIT, github.com/irinabuht12-oss/google-ads-meta-ads-mcp)
+
+## SEO and AI search
+Audit sites, research keywords, write pages that rank and get cited by ChatGPT, Perplexity and Google's AI answers. Open-source SEO, GEO and AEO tools.
+
+Best-known apps (paid or free): [Ahrefs](https://ahrefs.com): Keyword research, backlinks and site audits, with AI features on top. [Semrush](https://www.semrush.com): All-in-one SEO and content suite with AI writing tools. [Surfer](https://surferseo.com): Write and optimize content against what already ranks.
+
+Open-source picks:
+
+- [Claude SEO](https://drcintas.github.io/forkable/tools/claude-seo/): A complete SEO skill for Claude Code with sub-agents for technical SEO, E-E-A-T, schema and AI search. (34,872 stars, MIT, github.com/AgriciDaniel/claude-seo)
+- [GEO SEO Claude](https://drcintas.github.io/forkable/tools/geo-seo-claude/): GEO-first SEO for Claude Code: scores how citable your pages are for AI search and fixes what's missing. (12,159 stars, MIT, github.com/zubair-trabzada/geo-seo-claude)
+- [Open SEO MCP Skills](https://drcintas.github.io/forkable/tools/open-seo-mcp-skills/): Claude skills for SEO audits, keyword research, rank tracking and AI referral analysis. (11,590 stars, +969 this week, MIT, github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)
+- [SEO Machine](https://drcintas.github.io/forkable/tools/seo-machine/): A Claude Code workspace built for writing long-form, SEO-optimized blog content for any business. (7,668 stars, MIT, github.com/TheCraigHewitt/seomachine)
+- [Claude Blog](https://drcintas.github.io/forkable/tools/claude-blog/): Open-source blog writer for Claude Code that researches current sources and writes answer-first posts for Google and AI search. (3,001 stars, MIT, github.com/AgriciDaniel/claude-blog)
+- [SEO Skills](https://drcintas.github.io/forkable/tools/seo-skills/): Open SEO skills for Claude Code, Cursor and Codex, from technical SEO roasts to backlink work. (2,327 stars, MIT, github.com/Illyism/seo-skills)
+- [Search Console MCP](https://drcintas.github.io/forkable/tools/search-console-mcp/): Talk to your Google Search Console data through Claude. (2,354 stars, MIT, github.com/AminForou/mcp-gsc)
+- [NotFair](https://drcintas.github.io/forkable/tools/notfair/): Open-source SEO, GEO and marketing skills for AI agents. (4,372 stars, MIT, github.com/nowork-studio/notfair-plugin)
+- [Fire Your SEO Agency](https://drcintas.github.io/forkable/tools/fire-your-seo-agency/): A Claude Code skill that audits and optimizes for SEO, AEO and GEO on its own. (1,029 stars, MIT, github.com/leopard627/fire-your-seo-agency)
+- [SEO for Agents](https://drcintas.github.io/forkable/tools/seo-for-agents/): Gives your agent your real Search Console, Analytics, Bing and crawl data so it can do SEO with facts. (674 stars, Apache-2.0, github.com/iannuttall/seo)
+- [SquirrelScan](https://drcintas.github.io/forkable/tools/squirrelscan/): Website QA for your coding agent: hundreds of audit rules across SEO, performance, security and accessibility. (343 stars, MIT, github.com/squirrelscan/squirrelscan)
+- [Global SEO Skills](https://drcintas.github.io/forkable/tools/global-seo-skills/): Free SEO and GEO skill for Claude Code, Codex and other agents, with market-specific portals. (1,088 stars, Apache-2.0, github.com/everyinfra/seo-skills)
+- [Agentic SEO Skill](https://drcintas.github.io/forkable/tools/agentic-seo-skill/): An LLM-first SEO analysis skill with specialist sub-skills and agents. (1,120 stars, MIT, github.com/Bhanunamikaze/Agentic-SEO-Skill)
+- [OpenSERP](https://drcintas.github.io/forkable/tools/openserp/): Self-hosted web search for agents and SEO across Google, Bing, DuckDuckGo and more. (1,642 stars, MIT, github.com/karust/openserp)
+
+## Video and motion
+Open-source tools that edit footage, clip long videos into shorts, and turn scripts into explainers and motion graphics, often driven by your coding agent.
+
+Best-known apps (paid or free): [Runway](https://runwayml.com): Generate and edit video with AI models. [HeyGen](https://www.heygen.com): AI avatars and video translation for talking-head videos. [Descript](https://www.descript.com): Edit video and podcasts by editing the transcript. [CapCut](https://www.capcut.com): Fast social edits with AI captions and effects.
+
+Open-source picks:
+
+- [HyperFrames](https://drcintas.github.io/forkable/tools/hyperframes/): HeyGen's open-source AI video editor: edit your own footage or create videos with Claude Code or Codex. (96,471 stars, Apache-2.0, github.com/heygen-com/hyperframes)
+- [OpenMontage](https://drcintas.github.io/forkable/tools/openmontage/): An agentic video production system with ready-made pipelines and a big toolbox of agent skills. (85,824 stars, AGPL-3.0, github.com/OpenMontageInc/OpenMontage)
+- [AutoClip](https://drcintas.github.io/forkable/tools/autoclip/): Open-source OpusClip alternative: local-first AI clipping of long videos into shorts, with an MCP server. (22,488 stars, +4478 this week, MIT, github.com/zhouxiaoka/autoclip)
+- [Video Shotcraft](https://drcintas.github.io/forkable/tools/video-shotcraft/): A video skill for Claude Code and Codex that makes cinematic, editable product promos with Remotion. (25,257 stars, Apache-2.0, github.com/Vincentwei1021/video-shotcraft)
+- [OpenFilm](https://drcintas.github.io/forkable/tools/openfilm/): Turns any coding agent into a video agent, with editors to change anything it makes. (10,417 stars, MIT, github.com/openfilm/openfilm)
+- [Stickman Video Director](https://drcintas.github.io/forkable/tools/stickman-video-director/): Turn any script into an animated stickman video for faceless YouTube channels. (10,134 stars, MIT, github.com/kaomei/stickman-video-director)
+- [Brag](https://drcintas.github.io/forkable/tools/brag/): Turn the project you just built into a short launch video with one command. (23,508 stars, MIT, github.com/latent-spaces/brag)
+- [OpenMotion](https://drcintas.github.io/forkable/tools/openmotion/): Open alternative to CapCut-style motion tools: turn a reference video into editable motion graphics. (18,930 stars, Apache-2.0, github.com/nexu-io/openmotion)
+- [Hypit](https://drcintas.github.io/forkable/tools/hypit/): Clone the full workflow of a viral video with AI agents: face, words and B-roll. (32,550 stars, custom license, github.com/hypit-ai/hypit)
+- [Concat](https://drcintas.github.io/forkable/tools/concat/): The open-source CapCut alternative. (24,980 stars, AGPL-3.0, github.com/jub0t/Concat)
+- [FFmpeg Skill](https://drcintas.github.io/forkable/tools/ffmpeg-skill/): A local video editor for coding agents: FFmpeg tools behind a clean contract and an MCP server. (14,619 stars, MIT, github.com/kajisho5/ffmpeg-skill)
+- [OpenChatCut](https://drcintas.github.io/forkable/tools/openchatcut/): Local-first conversational video editor with a real multi-track timeline. (3,508 stars, AGPL-3.0, github.com/0xsline/OpenChatCut)
+- [Pireel](https://drcintas.github.io/forkable/tools/pireel/): AI video editor for captions, cuts and B-roll that exports to Premiere and DaVinci. (1,565 stars, AGPL-3.0, github.com/pireel/pireel)
+- [YouTube Automation Agent](https://drcintas.github.io/forkable/tools/youtube-automation-agent/): Self-hosted agent that runs a YouTube channel end to end, from topic research to scripts. (5,526 stars, MIT, github.com/darkzOGx/youtube-automation-agent)
+- [OpenCreator](https://drcintas.github.io/forkable/tools/opencreator/): Video translation and dubbing for creators, formerly KrillinAI. (14,861 stars, Apache-2.0, github.com/krillinai/OpenCreator)
+- [Lemo Opuscar](https://drcintas.github.io/forkable/tools/lemo-opuscar/): A toolbox of film styles made in code for Claude Code. (26,136 stars, custom license, github.com/lemomo-ai/lemo-opuscar)
+- [Motion Skills](https://drcintas.github.io/forkable/tools/motion-skills/): Skills that teach your coding agent motion graphics, kinetic type and animation. (2,695 stars, MIT, github.com/iart-ai/motion-skills)
+
+## Design and UI
+Skills that give AI agents taste: design systems, anti-slop rules, diagrams, logos and UI reviews, plus open AI design workspaces.
+
+Best-known apps (paid or free): [Figma](https://www.figma.com): The standard design tool, now with AI features built in. [Midjourney](https://www.midjourney.com): Image generation known for its striking style. [v0](https://v0.app): Vercel's tool that turns a prompt into working UI. [Canva](https://www.canva.com): Quick graphics, presentations and brand kits with AI help.
+
+Open-source picks:
+
+- [Open Design](https://drcintas.github.io/forkable/tools/open-design/): Local-first collaborative AI design workspace for motion, prototypes and websites. (111,237 stars, Apache-2.0, github.com/nexu-io/open-design)
+- [Diagram Design](https://drcintas.github.io/forkable/tools/diagram-design/): Editorial-quality diagrams from Claude Code, Codex, Copilot and Cursor. (79,742 stars, +4816 this week, MIT, github.com/cathrynlavery/diagram-design)
+- [Impeccable](https://drcintas.github.io/forkable/tools/impeccable/): A design vocabulary for your coding agent: steer it toward polish, then critique and audit the result. (122,770 stars, Apache-2.0, github.com/pbakaus/impeccable)
+- [Taste Skill](https://drcintas.github.io/forkable/tools/taste-skill/): Gives coding agents taste: art direction, reference images and a browser check instead of generic UI. (126,217 stars, MIT, github.com/Leonxlnx/taste-skill)
+- [Hallmark](https://drcintas.github.io/forkable/tools/hallmark/): Anti-AI-slop design skill for Claude Code, Cursor and Codex. (67,567 stars, MIT, github.com/Nutlope/hallmark)
+- [Unslop](https://drcintas.github.io/forkable/tools/unslop/): A Claude skill that turns vibecoded, AI-looking UI into a designed interface. (26,735 stars, CC-BY-4.0, github.com/heydamir/unslop)
+- [Emil Kowalski's Skills](https://drcintas.github.io/forkable/tools/emil-kowalskis-skills/): Skills for designers and engineers from the creator of Sonner and Vaul. (63,134 stars, MIT, github.com/emilkowalski/skills)
+- [Huashu Design](https://drcintas.github.io/forkable/tools/huashu-design/): Type one line to your agent and get deliverable designs: web pages, app prototypes, slides, animations and infographics. (31,727 stars, MIT, github.com/alchaincyf/huashu-design)
+- [Stitch Skills](https://drcintas.github.io/forkable/tools/stitch-skills/): Google's agent skills for its Stitch design MCP server. (16,870 stars, +2930 this week, Apache-2.0, github.com/google-labs-code/stitch-skills)
+- [Awesome DESIGN.md](https://drcintas.github.io/forkable/tools/awesome-design-md/): DESIGN.md files reverse-engineered from popular brands. Drop one into your project to match the style. (135,409 stars, +4625 this week, MIT, github.com/VoltAgent/awesome-design-md)
+- [Archify](https://drcintas.github.io/forkable/tools/archify/): Turn any idea, plan or codebase into an interactive diagram or one-page answer. (104,200 stars, Apache-2.0, github.com/tt-a1i/archify)
+- [Logo Design Skill](https://drcintas.github.io/forkable/tools/logo-design-skill/): Logo design for AI agents: principles, process and SVG output. (8,604 stars, MIT, github.com/kaankiziltug/logo-design-skill)
+- [Oil UI](https://drcintas.github.io/forkable/tools/oil-ui/): Explore several distinct UI directions with your agent and compare them side by side. (4,306 stars, MIT, github.com/oil-oil/oil-ui)
+- [Draw.io Skill](https://drcintas.github.io/forkable/tools/draw-io-skill/): Turn plain language, code, Terraform, SQL or OpenAPI specs into draw.io diagrams. (11,143 stars, MIT, github.com/Agents365-ai/drawio-skill)
+- [Design Extract](https://drcintas.github.io/forkable/tools/design-extract/): Extract any website's full design system as tokens with one command. (5,279 stars, MIT, github.com/Manavarya09/design-extract)
+- [Meng To's Skills](https://drcintas.github.io/forkable/tools/meng-tos-skills/): Agent skills for designers and builders from the creator of Design+Code. (9,365 stars, +743 this week, MIT, github.com/MengTo/Skills)
+- [OpenUI](https://drcintas.github.io/forkable/tools/openui/): An open standard for generative UI. (18,750 stars, +2111 this week, MIT, github.com/thesysdev/openui)
+
+## Writing, slides and social
+Make AI text sound human, write papers and posts, and generate slide decks and social carousels that look designed.
+
+Best-known apps (paid or free): [Claude](https://claude.ai): Long-form writing and editing that sounds like a person. [ChatGPT](https://chatgpt.com): The all-rounder for drafts, rewrites and ideas. [Gamma](https://gamma.app): Decks, docs and one-pagers from a prompt. [Grammarly](https://www.grammarly.com): Grammar and tone fixes everywhere you type.
+
+Open-source picks:
+
+- [Humanizer](https://drcintas.github.io/forkable/tools/humanizer/): Agent skill that removes the tell-tale signs of AI-generated writing. (77,541 stars, MIT, github.com/blader/humanizer)
+- [Avoid AI Writing](https://drcintas.github.io/forkable/tools/avoid-ai-writing/): Audits and rewrites text to strip AI writing patterns. (6,560 stars, MIT, github.com/conorbronsdon/avoid-ai-writing)
+- [Sepia](https://drcintas.github.io/forkable/tools/sepia/): A de-AI writing skill that works across most agents that support skills. (4,038 stars, MIT, github.com/Nanako0129/sepia)
+- [Academic Humanizer](https://drcintas.github.io/forkable/tools/academic-humanizer/): Strips AI-writing tells from papers and grant proposals while keeping a scholarly voice. (7,218 stars, custom license, github.com/AIScientists-Dev/academic-humanizer)
+- [Guizang PPT](https://drcintas.github.io/forkable/tools/guizang-ppt/): Polished HTML slide decks in editorial magazine and Swiss layouts. (30,941 stars, AGPL-3.0, github.com/op7418/guizang-ppt-skill)
+- [Dashi PPT](https://drcintas.github.io/forkable/tools/dashi-ppt/): Browser-editable presentations from several visual themes, exportable to HTML. (11,571 stars, AGPL-3.0, github.com/chuspeeism/dashi-ppt-skill)
+- [Oh My PPT](https://drcintas.github.io/forkable/tools/oh-my-ppt/): Describe a presentation, lesson or story and get clean HTML slides. (2,799 stars, Apache-2.0, github.com/arcsin1/oh-my-ppt)
+- [Guizang Social Cards](https://drcintas.github.io/forkable/tools/guizang-social-cards/): Generate social carousels and cover images in an editorial Swiss style. (8,407 stars, AGPL-3.0, github.com/op7418/guizang-social-card-skill)
+- [Kami](https://drcintas.github.io/forkable/tools/kami/): Layout rules and templates that let agents export good-looking PDFs and images. (12,741 stars, MIT, github.com/tw93/Kami)
+- [Paper Writing Skills](https://drcintas.github.io/forkable/tools/paper-writing-skills/): A skill pack for writing ML, CV and NLP research papers. (8,837 stars, MIT, github.com/Master-cai/Research-Paper-Writing-Skills)
+- [Prompt Master](https://drcintas.github.io/forkable/tools/prompt-master/): A Claude skill that writes accurate prompts for any AI tool. (16,620 stars, MIT, github.com/nidhinjs/prompt-master)
+- [GenOffice](https://drcintas.github.io/forkable/tools/genoffice/): Free, open-source AI office suite: docs, sheets, slides and PDF with a built-in agent. (13,398 stars, Apache-2.0, github.com/genspark-ai/genoffice)
+
+## Research and knowledge
+Deep research agents, social listening, second brains and Obsidian setups that keep what you learn and find what you need.
+
+Best-known apps (paid or free): [Perplexity](https://www.perplexity.ai): An answer engine that cites its sources. [NotebookLM](https://notebooklm.google.com): Chat with your own documents and turn them into audio overviews. [Elicit](https://elicit.com): A research assistant for academic papers. [ChatGPT](https://chatgpt.com): Deep research mode for long, sourced reports.
+
+Open-source picks:
+
+- [last30days](https://drcintas.github.io/forkable/tools/last30days/): Researches any topic across Reddit, X, YouTube, TikTok and more, then sums up what people said in the last 30 days. (81,251 stars, +4425 this week, MIT, github.com/mvanhorn/last30days-skill)
+- [Agent Reach](https://drcintas.github.io/forkable/tools/agent-reach/): Gives your agent eyes on the whole internet: Twitter, Reddit, YouTube, GitHub and more. (117,519 stars, MIT, github.com/Panniantong/Agent-Reach)
+- [GPT Researcher](https://drcintas.github.io/forkable/tools/gpt-researcher/): An autonomous agent that runs deep research on any topic with any LLM. (31,081 stars, Apache-2.0, github.com/assafelovic/gpt-researcher)
+- [Hyperresearch](https://drcintas.github.io/forkable/tools/hyperresearch/): Turns Claude Code or Codex into a deep research agent that collects and synthesizes sources. (5,260 stars, MIT, github.com/jordan-gibbs/hyperresearch)
+- [Scientific Agent Skills](https://drcintas.github.io/forkable/tools/scientific-agent-skills/): Agent skills for science that turn your agent into a research assistant. (59,716 stars, MIT, github.com/K-Dense-AI/scientific-agent-skills)
+- [Academic Research Skills](https://drcintas.github.io/forkable/tools/academic-research-skills/): Claude Code skills for the full academic loop: research, write, review, revise. (59,790 stars, custom license, github.com/Imbad0202/academic-research-skills)
+- [notebooklm-py](https://drcintas.github.io/forkable/tools/notebooklm-py/): Unofficial Python API and agent skill for Google's NotebookLM. (20,502 stars, MIT, github.com/teng-lin/notebooklm-py)
+- [SurfSense](https://drcintas.github.io/forkable/tools/surfsense/): Private, open-source NotebookLM alternative that runs on your computer. (17,397 stars, Apache-2.0, github.com/MODSetter/SurfSense)
+- [Claude Obsidian](https://drcintas.github.io/forkable/tools/claude-obsidian/): A self-organizing second brain for Obsidian and Claude Code that reads, links and files what you drop in. (16,991 stars, MIT, github.com/AgriciDaniel/claude-obsidian)
+- [Claudian](https://drcintas.github.io/forkable/tools/claudian/): An Obsidian plugin that puts Claude Code, Codex and other agents inside your vault. (16,187 stars, MIT, github.com/YishenTu/claudian)
+- [Obsidian Skills](https://drcintas.github.io/forkable/tools/obsidian-skills/): Official skills that teach agents to use Obsidian, Markdown, Bases and JSON Canvas. (56,604 stars, +1894 this week, MIT, github.com/obsidianmd/obsidian-skills)
+- [Khoj](https://drcintas.github.io/forkable/tools/khoj/): Self-hostable AI second brain that answers from the web or your own docs. (38,370 stars, AGPL-3.0, github.com/khoj-ai/khoj)
+- [Social Media Research](https://drcintas.github.io/forkable/tools/social-media-research/): Skills for outlier posts, comment mining, competitor teardowns and ad libraries. (8,905 stars, MIT, github.com/ScrapeCreators/social-media-research-skills)
+- [Geo Sleuth](https://drcintas.github.io/forkable/tools/geo-sleuth/): An agent skill that works out where a photo was taken using maps, elevation and satellite imagery. (8,236 stars, MIT, github.com/Oldcircle/geo-sleuth)
+- [AFFiNE](https://drcintas.github.io/forkable/tools/affine/): Open-source knowledge base that mixes docs, whiteboards and databases, with AI built in. (82,501 stars, +2797 this week, custom license, github.com/toeverything/AFFiNE)
+
+## Sales, finance and careers
+AI-native CRMs, lead generation, finance and trading skills, meeting notes and job search agents.
+
+Best-known apps (paid or free): [Clay](https://www.clay.com): Enrich leads and personalize outreach at scale. [Apollo](https://www.apollo.io): Prospecting database with AI-written emails. [Granola](https://www.granola.ai): An AI notepad that turns meetings into clean notes. [Otter](https://otter.ai): Meeting transcripts and summaries.
+
+Open-source picks:
+
+- [OpenOutreach](https://drcintas.github.io/forkable/tools/openoutreach/): AI agent for B2B lead generation: describe your product and it finds the people who fit. (3,961 stars, Apache-2.0, github.com/eracle/OpenOutreach)
+- [Comp AI CRM](https://drcintas.github.io/forkable/tools/comp-ai-crm/): An open-source CRM designed for AI agents first. (12,374 stars, MIT, github.com/trycompai/crm)
+- [Relaticle](https://drcintas.github.io/forkable/tools/relaticle/): Open-source CRM your agents can read and update. (1,955 stars, AGPL-3.0, github.com/relaticle/relaticle)
+- [Deskcomm CRM](https://drcintas.github.io/forkable/tools/deskcomm-crm/): Self-hosted AI sales CRM with WhatsApp built in. (5,677 stars, MIT, github.com/melgarafael/DeskcommCRM)
+- [Career Ops](https://drcintas.github.io/forkable/tools/career-ops/): AI job search agent that scans job boards and scores each role against your CV. (86,681 stars, MIT, github.com/career-ops-hq/career-ops)
+- [Resume Skills](https://drcintas.github.io/forkable/tools/resume-skills/): Agent skills for resumes, job applications and career moves. (3,473 stars, MIT, github.com/Paramchoudhary/ResumeSkills)
+- [Dexter](https://drcintas.github.io/forkable/tools/dexter/): An autonomous agent for deep financial research. (28,057 stars, custom license, github.com/virattt/dexter)
+- [AlphaGBM Skills](https://drcintas.github.io/forkable/tools/alphagbm-skills/): Agent skills for stock analysis, options research and financial research. (3,330 stars, MIT, github.com/AlphaGBM/skills)
+- [Trading Skills](https://drcintas.github.io/forkable/tools/trading-skills/): Trading, DeFi and quantitative finance skills for Claude Code and friends. (620 stars, MIT, github.com/agiprolabs/claude-trading-skills)
+- [Meetily](https://drcintas.github.io/forkable/tools/meetily/): Privacy-first AI meeting notes for Mac, Windows and Linux, processed on your device. (33,308 stars, MIT, github.com/Zackriya-Solutions/meetily)
+- [Yogurt](https://drcintas.github.io/forkable/tools/yogurt/): Private AI meeting notes with no meeting bot. Everything stays on your computer. (4,252 stars, MIT, github.com/FrigadeHQ/yogurt)
+- [App Store Compliance](https://drcintas.github.io/forkable/tools/app-store-compliance/): A playbook and pre-submission check to avoid common App Store and Google Play rejections. (11,312 stars, +3008 this week, custom license, github.com/mjmirza/app-store-compliance)
+
+## Personal AI agents
+Always-on, self-hosted assistants that handle chores for you: inbox, calendar, files and errands.
+
+Best-known apps (paid or free): [ChatGPT](https://chatgpt.com): OpenAI's assistant, with agents, voice and memory. [Claude](https://claude.ai): Anthropic's assistant, great at writing, analysis and code. [Gemini](https://gemini.google.com): Google's assistant, tied into Gmail, Docs and Drive.
+
+Open-source picks:
+
+- [nod](https://drcintas.github.io/forkable/tools/nod/): n8n's open-source personal agent with its own computer: it chases invoices, preps calls and cancels things. (6,953 stars, +2161 this week, Apache-2.0, github.com/n8n-io/nod)
+- [NanoClaw](https://drcintas.github.io/forkable/tools/nanoclaw/): Your own lightweight, always-on AI assistant, self-hosted, with each agent in its own container. (31,217 stars, MIT, github.com/nanocoai/nanoclaw)
+- [LifeOS](https://drcintas.github.io/forkable/tools/lifeos/): Daniel Miessler's AI-powered life operating system for working toward your goals. (20,791 stars, +408 this week, MIT, github.com/danielmiessler/LifeOS)
+- [Cindy](https://drcintas.github.io/forkable/tools/cindy/): An open-source AI agent that works out of the box. (11,023 stars, Apache-2.0, github.com/makecindy/cindy)
+- [OpenBot](https://drcintas.github.io/forkable/tools/openbot/): Self-hostable, customizable alternative to closed AI bots. (14,777 stars, MIT, github.com/CopilotKit/OpenBot)
+- [COG Second Brain](https://drcintas.github.io/forkable/tools/cog-second-brain/): A self-evolving second brain with skills, agents and a people CRM. (1,562 stars, MIT, github.com/huytieu/COG-second-brain)
+- [AutoRAG](https://drcintas.github.io/forkable/tools/autorag/): A personal librarian agent that answers questions about your files and keeps them organized. (6,624 stars, +476 this week, Apache-2.0, github.com/Marker-Inc-Korea/AutoRAG)
+
+## Skills for developers
+Skills and playbooks that make coding agents plan, test, review and ship like senior engineers.
+
+- [Superpowers](https://drcintas.github.io/forkable/tools/superpowers/): Skills that make Claude Code plan, test and debug like a disciplined engineer. (333,593 stars, +5922 this week, MIT, github.com/obra/superpowers)
+- [Matt Pocock's Skills](https://drcintas.github.io/forkable/tools/matt-pococks-skills/): Skills for real engineers, straight from Matt Pocock's own agents folder. (340,893 stars, +5937 this week, MIT, github.com/mattpocock/skills)
+- [gstack](https://drcintas.github.io/forkable/tools/gstack/): Garry Tan's setup for agent-written code you can trust: review, QA, a destructive-command guard and evidence-backed PRs. (142,657 stars, MIT, github.com/garrytan/gstack)
+- [Addy Osmani's Agent Skills](https://drcintas.github.io/forkable/tools/addy-osmanis-agent-skills/): Production-grade engineering skills for AI coding agents. (122,966 stars, MIT, github.com/addyosmani/agent-skills)
+- [Ponytail](https://drcintas.github.io/forkable/tools/ponytail/): Makes your agent think like the laziest senior dev in the room: the best code is code you never wrote. (205,675 stars, +4819 this week, MIT, github.com/DietrichGebert/ponytail)
+- [i-have-adhd](https://drcintas.github.io/forkable/tools/i-have-adhd/): Stops your coding agent from burying the answer. Short, scannable output. (64,800 stars, +1788 this week, MIT, github.com/ayghri/i-have-adhd)
+- [Planning with Files](https://drcintas.github.io/forkable/tools/planning-with-files/): Crash-proof Markdown plans that keep long agent tasks on track. (28,383 stars, MIT, github.com/OthmanAdi/planning-with-files)
+- [Elephant Goldfish](https://drcintas.github.io/forkable/tools/elephant-goldfish/): Google's open plugin for designing and reviewing software with agents. (25,404 stars, Apache-2.0, github.com/google/elephant-goldfish-model)
+- [wshobson/agents](https://drcintas.github.io/forkable/tools/wshobson-agents/): Plugins, agents, skills and commands for Claude Code, Codex, Cursor and more. (43,262 stars, MIT, github.com/wshobson/agents)
+- [ECC](https://drcintas.github.io/forkable/tools/ecc/): A performance system for agent harnesses: skills, memory, security and research-first development. (317,380 stars, MIT, github.com/affaan-m/ECC)
+- [Unlazy](https://drcintas.github.io/forkable/tools/unlazy/): Anti-laziness skill that makes agents go layers deep on every task. (4,577 stars, MIT, github.com/Leonxlnx/unlazy)
+- [Cloudflare Skills](https://drcintas.github.io/forkable/tools/cloudflare-skills/): Cloudflare's skills for teaching agents to build on its platform. (3,606 stars, +101 this week, Apache-2.0, github.com/cloudflare/skills)
+- [Claude Code Game Studios](https://drcintas.github.io/forkable/tools/claude-code-game-studios/): Turns Claude Code into a full game studio with specialist agents and workflows. (42,261 stars, MIT, github.com/Donchitos/Claude-Code-Game-Studios)
+- [Game Dev Agent Skills](https://drcintas.github.io/forkable/tools/game-dev-agent-skills/): Game-dev skills for Godot, Unity, Unreal, Roblox and three.js. (13,601 stars, Apache-2.0, github.com/gamedev-skills/awesome-gamedev-agent-skills)
+- [OhMyGame](https://drcintas.github.io/forkable/tools/ohmygame/): An open-source studio for making games with AI, built for one-person studios. (5,575 stars, +1590 this week, Apache-2.0, github.com/WhiteTowerAI/ohmygame)
+- [Three.js Game Skills](https://drcintas.github.io/forkable/tools/three-js-game-skills/): Agent skills for building playable, polished Three.js browser games. (3,445 stars, MIT, github.com/majidmanzarpour/threejs-game-skills)
+- [Nightshift](https://drcintas.github.io/forkable/tools/nightshift/): Brainstorm and agree on a plan with your agent, then let it run as an autonomous shift. (698 stars, +192 this week, MIT, github.com/orwa-mahmoud/nightshift)
+- [Reversa](https://drcintas.github.io/forkable/tools/reversa/): Turn legacy systems into executable specs that coding agents can work from. (2,232 stars, MIT, github.com/sandeco/reversa)
+
+## Coding agents and harnesses
+Open-source coding agents and the harnesses that run fleets of them, in your terminal, editor or browser.
+
+Best-known apps (paid or free): [Claude Code](https://www.claude.com/product/claude-code): Anthropic's coding agent for your terminal and IDE. [Cursor](https://cursor.com): An AI-first code editor with agents built in. [GitHub Copilot](https://github.com/features/copilot): AI pair programmer inside your editor and GitHub. [Windsurf](https://windsurf.com): An agentic IDE that works across your whole codebase.
+
+Open-source picks:
+
+- [Codex CLI](https://drcintas.github.io/forkable/tools/codex-cli/): OpenAI's lightweight coding agent that runs in your terminal. (137,450 stars, Apache-2.0, github.com/openai/codex)
+- [Gemini CLI](https://drcintas.github.io/forkable/tools/gemini-cli/): Google's open-source agent that brings Gemini into your terminal. (109,685 stars, Apache-2.0, github.com/google-gemini/gemini-cli)
+- [OpenHands](https://drcintas.github.io/forkable/tools/openhands/): Autonomous software engineering agent that codes, runs commands and browses in a sandbox. (94,992 stars, MIT, github.com/OpenHands/OpenHands)
+- [Cline](https://drcintas.github.io/forkable/tools/cline/): VS Code agent that plans, edits files and runs commands with your approval. (72,095 stars, Apache-2.0, github.com/cline/cline)
+- [Aider](https://drcintas.github.io/forkable/tools/aider/): AI pair programming in your terminal that commits each change to git. (50,381 stars, Apache-2.0, github.com/Aider-AI/aider)
+- [Orca](https://drcintas.github.io/forkable/tools/orca/): Run a fleet of coding bots on the subscriptions you already pay for, like Claude Code and Codex. (159,321 stars, +14537 this week, MIT, github.com/stablyai/orca)
+- [Paperclip](https://drcintas.github.io/forkable/tools/paperclip/): An open-source app for managing your AI agents at work. (119,857 stars, MIT, github.com/paperclipai/paperclip)
+- [CLI-Anything](https://drcintas.github.io/forkable/tools/cli-anything/): Makes any software agent-native by giving it a command line your agent can drive. (71,376 stars, +3951 this week, Apache-2.0, github.com/HKUDS/CLI-Anything)
+- [Magpie](https://drcintas.github.io/forkable/tools/magpie/): Pool every AI plan you pay for, from Claude to ChatGPT to Copilot, and use them in one place. (46,104 stars, MIT, github.com/yetone/magpie)
+- [Omnigent](https://drcintas.github.io/forkable/tools/omnigent/): A meta-harness that orchestrates Claude Code, Codex, Cursor and other agents together. (11,694 stars, Apache-2.0, github.com/omnigent-ai/omnigent)
+- [qm](https://drcintas.github.io/forkable/tools/qm/): Y Combinator's multiplayer agent harness for teams. (16,388 stars, +530 this week, MIT, github.com/yc-software/qm)
+- [Kilo Code](https://drcintas.github.io/forkable/tools/kilo-code/): Open-source coding agent for VS Code, JetBrains and the CLI. (28,215 stars, MIT, github.com/Kilo-Org/kilocode)
+- [Oh My OpenAgent](https://drcintas.github.io/forkable/tools/oh-my-openagent/): Plugin pack that turns opencode into a multi-agent powerhouse. (71,336 stars, custom license, github.com/code-yeongyu/oh-my-openagent)
+- [Happy](https://drcintas.github.io/forkable/tools/happy/): Run Claude, Codex and Grok from one app, using the subscriptions you already pay for. (24,990 stars, MIT, github.com/slopus/happy)
+- [CodexBar](https://drcintas.github.io/forkable/tools/codexbar/): A menu bar app that shows your Codex and Claude Code usage. (23,609 stars, +212 this week, MIT, github.com/steipete/CodexBar)
+
+## Agent memory and context
+Persistent memory, codebase knowledge graphs and context savers that stop your agent forgetting and burning tokens.
+
+- [claude-mem](https://drcintas.github.io/forkable/tools/claude-mem/): Persistent memory across sessions: records what your agent does and feeds back the useful parts. (121,933 stars, Apache-2.0, github.com/thedotmack/claude-mem)
+- [Context Mode](https://drcintas.github.io/forkable/tools/context-mode/): Keeps tool output out of your agent's context window to save tokens. (34,889 stars, custom license, github.com/mksglu/context-mode)
+- [Codebase Memory MCP](https://drcintas.github.io/forkable/tools/codebase-memory-mcp/): Local code intelligence that links code, docs and infra in a persistent graph your agent can query. (49,685 stars, MIT, github.com/DeusData/codebase-memory-mcp)
+- [Graphify](https://drcintas.github.io/forkable/tools/graphify/): Turn a codebase, docs, schemas and PDFs into a queryable knowledge graph. (157,602 stars, Apache-2.0, github.com/Graphify-Labs/graphify)
+- [Understand Anything](https://drcintas.github.io/forkable/tools/understand-anything/): Turn any codebase into an interactive knowledge graph you can explore. (95,598 stars, MIT, github.com/Egonex-AI/Understand-Anything)
+- [Mem0](https://drcintas.github.io/forkable/tools/mem0/): Long-term memory layer for AI agents and assistants. (70,118 stars, Apache-2.0, github.com/mem0ai/mem0)
+- [Skill Seekers](https://drcintas.github.io/forkable/tools/skill-seekers/): Converts docs sites, GitHub repos and PDFs into Claude skills automatically. (15,415 stars, MIT, github.com/yusufkaraaslan/Skill_Seekers)
+- [Gortex](https://drcintas.github.io/forkable/tools/gortex/): A fast code-intelligence engine for agents and IDEs that understands many languages and repos at once. (2,840 stars, +724 this week, Apache-2.0, github.com/zzet/gortex)
+
+## Browser and computer use
+Let an agent drive a real browser, desktop or phone: click, type, fill forms and pull data from sites with no API.
+
+- [Browser Use](https://drcintas.github.io/forkable/tools/browser-use/): Make websites usable for AI agents: click, type and navigate in a real browser. (122,868 stars, MIT, github.com/browser-use/browser-use)
+- [BrowserSkill](https://drcintas.github.io/forkable/tools/browserskill/): Lets agents use your real, logged-in browser without interrupting your work. (10,945 stars, MIT, github.com/Tencent/BrowserSkill)
+- [Cua](https://drcintas.github.io/forkable/tools/cua/): Open-source drivers and sandboxes for computer-use agents across operating systems. (34,478 stars, MIT, github.com/trycua/cua)
+- [Moli](https://drcintas.github.io/forkable/tools/moli/): A lightweight, fast headless browser for AI agents, built in Rust. (24,939 stars, Apache-2.0, github.com/lexmount/moli)
+- [ARTEMIS](https://drcintas.github.io/forkable/tools/artemis/): Google's tool that turns plain instructions into reliable Android automation. (18,441 stars, Apache-2.0, github.com/google/artemis)
+- [OmniGet](https://drcintas.github.io/forkable/tools/omniget/): Local MCP server that lets your coding agent use your own computer and logged-in accounts. (14,859 stars, GPL-3.0, github.com/tonhowtf/omniget)
+- [Skyvern](https://drcintas.github.io/forkable/tools/skyvern/): Automate browser workflows with LLMs and computer vision instead of brittle selectors. (23,621 stars, AGPL-3.0, github.com/Skyvern-AI/skyvern)
+- [Manina](https://drcintas.github.io/forkable/tools/manina/): Let an AI model use a real iPhone through a cheap ESP32 board. (5,912 stars, MIT, github.com/onehumanbeing/esp32-iphone-agent)
+
+## MCP servers
+Model Context Protocol servers and SDKs for plugging tools and data into Claude, Cursor, Codex and other clients.
+
+- [MCP Reference Servers](https://drcintas.github.io/forkable/tools/mcp-reference-servers/): The official reference MCP servers: filesystem, Git, fetch, memory and more. (92,590 stars, custom license, github.com/modelcontextprotocol/servers)
+- [Playwright MCP](https://drcintas.github.io/forkable/tools/playwright-mcp/): Gives agents a real browser through Playwright. (40,592 stars, Apache-2.0, github.com/microsoft/playwright-mcp)
+- [GitHub MCP Server](https://drcintas.github.io/forkable/tools/github-mcp-server/): GitHub's official MCP server for issues, PRs and code search. (35,015 stars, MIT, github.com/github/github-mcp-server)
+- [FastMCP](https://drcintas.github.io/forkable/tools/fastmcp/): The fast, Pythonic way to build MCP servers and clients. (28,870 stars, Apache-2.0, github.com/PrefectHQ/fastmcp)
+- [Apify MCP](https://drcintas.github.io/forkable/tools/apify-mcp/): Lets agents pull data from social media, search engines, maps and e-commerce sites. (19,476 stars, MIT, github.com/apify/apify-mcp-server)
+- [World Monitor](https://drcintas.github.io/forkable/tools/world-monitor/): Real-time global intelligence dashboard and MCP server for geopolitics and world events. (91,546 stars, AGPL-3.0, github.com/koala73/worldmonitor)
+- [Wigolo](https://drcintas.github.io/forkable/tools/wigolo/): Local-first search, fetch and crawl for your coding agent over MCP, with no API keys. (5,577 stars, custom license, github.com/KnockOutEZ/wigolo)
+- [Firecrawl](https://drcintas.github.io/forkable/tools/firecrawl/): Turn any website into clean, LLM-ready data for your agents. (217,412 stars, +5254 this week, AGPL-3.0, github.com/firecrawl/firecrawl)
+- [Crawl4AI](https://drcintas.github.io/forkable/tools/crawl4ai/): Web crawler and scraper that outputs LLM-ready Markdown. (88,558 stars, Apache-2.0, github.com/unclecode/crawl4ai)
+
+## Security and red team
+Skills and scanners for bug hunting, authorized pentesting and checking agent skills for malicious behavior.
+
+- [Claude BugHunter](https://drcintas.github.io/forkable/tools/claude-bughunter/): A Claude Code skill bundle for authorized bug hunting and external red-team work. (35,709 stars, +8163 this week, MIT, github.com/elementalsouls/Claude-BugHunter)
+- [SkillSpector](https://drcintas.github.io/forkable/tools/skillspector/): NVIDIA's scanner that checks agent skills for vulnerabilities, prompt injection and malicious patterns. (28,929 stars, Apache-2.0, github.com/NVIDIA/SkillSpector)
+- [Claude Red](https://drcintas.github.io/forkable/tools/claude-red/): A curated library of offensive security skills for Claude. (11,944 stars, MIT, github.com/SnailSploit/Claude-Red)
+- [Open Code Review](https://drcintas.github.io/forkable/tools/open-code-review/): Alibaba's hybrid code review tool that mixes deterministic checks with AI. (58,419 stars, Apache-2.0, github.com/alibaba/open-code-review)
+
+## Build agents and automations
+Frameworks, visual builders and automation platforms for building your own agents, RAG apps and workflows.
+
+Best-known apps (paid or free): [Lovable](https://lovable.dev): Build full web apps by chatting. [Replit](https://replit.com): Build and deploy apps with an AI agent in the browser. [Zapier](https://zapier.com): Connect your apps and automate work, now with AI agents. [Make](https://www.make.com): A visual builder for automations and AI workflows.
+
+Open-source picks:
+
+- [n8n](https://drcintas.github.io/forkable/tools/n8n/): Fair-code workflow automation with AI nodes and hundreds of integrations. (213,268 stars, custom license, github.com/n8n-io/n8n)
+- [Dify](https://drcintas.github.io/forkable/tools/dify/): Build agent workflows and RAG pipelines visually, then self-host them. (162,508 stars, custom license, github.com/langgenius/dify)
+- [LangGraph](https://drcintas.github.io/forkable/tools/langgraph/): Build agents as graphs with state, loops and human checkpoints. (45,906 stars, MIT, github.com/langchain-ai/langgraph)
+- [CrewAI](https://drcintas.github.io/forkable/tools/crewai/): Give agents roles and goals and let the crew work through tasks. (61,561 stars, MIT, github.com/crewAIInc/crewAI)
+- [Pydantic AI](https://drcintas.github.io/forkable/tools/pydantic-ai/): Type-safe agent framework from the Pydantic team. (21,552 stars, MIT, github.com/pydantic/pydantic-ai)
+- [smolagents](https://drcintas.github.io/forkable/tools/smolagents/): Hugging Face's tiny agent library where agents think in code. (30,684 stars, Apache-2.0, github.com/huggingface/smolagents)
+- [Mastra](https://drcintas.github.io/forkable/tools/mastra/): TypeScript framework for agents, workflows and RAG. (30,036 stars, custom license, github.com/mastra-ai/mastra)
+- [Activepieces](https://drcintas.github.io/forkable/tools/activepieces/): Open-source Zapier alternative with AI agents and MCP support. (25,915 stars, custom license, github.com/activepieces/activepieces)
+- [n8n Templates](https://drcintas.github.io/forkable/tools/n8n-templates/): Free, ready-to-use n8n workflows for Gmail, Slack, Telegram, WhatsApp and more. (26,706 stars, custom license, github.com/enescingoz/awesome-n8n-templates)
+- [RAGFlow](https://drcintas.github.io/forkable/tools/ragflow/): RAG engine with deep document understanding for messy PDFs and scans. (95,223 stars, Apache-2.0, github.com/infiniflow/ragflow)
+- [Monty](https://drcintas.github.io/forkable/tools/monty/): A secure Python sandbox, written in Rust, for running code that AI wrote. (9,262 stars, MIT, github.com/pydantic/monty)
+
+## Run AI locally
+Engines, apps and open-weight models that run on your laptop or server, with no API bill and no data leaving the machine.
+
+Best-known apps (paid or free): [LM Studio](https://lmstudio.ai): A desktop app to download and run models on your own machine.
+
+Open-source picks:
+
+- [Ollama](https://drcintas.github.io/forkable/tools/ollama/): One command to download and run open models on your own machine. (189,334 stars, MIT, github.com/ollama/ollama)
+- [llama.cpp](https://drcintas.github.io/forkable/tools/llama-cpp/): The C/C++ engine behind most local LLM apps. (137,829 stars, MIT, github.com/ggml-org/llama.cpp)
+- [vLLM](https://drcintas.github.io/forkable/tools/vllm/): High-throughput serving engine for LLMs. (98,307 stars, Apache-2.0, github.com/vllm-project/vllm)
+- [Open WebUI](https://drcintas.github.io/forkable/tools/open-webui/): Self-hosted ChatGPT-style interface for Ollama and any OpenAI-compatible API. (160,352 stars, custom license, github.com/open-webui/open-webui)
+- [Jan](https://drcintas.github.io/forkable/tools/jan/): Desktop app that runs models fully offline. (46,485 stars, custom license, github.com/janhq/jan)
+- [Magnitude](https://drcintas.github.io/forkable/tools/magnitude/): Inference engine that spreads a model across GPU, RAM and SSD so it runs on everyday hardware. (9,981 stars, +639 this week, Apache-2.0, github.com/magnitudedev/magnitude)
+- [Unsloth](https://drcintas.github.io/forkable/tools/unsloth/): Fine-tune open models faster and with much less GPU memory. (81,436 stars, Apache-2.0, github.com/unslothai/unsloth)
+- [gpt-oss](https://drcintas.github.io/forkable/tools/gpt-oss/): OpenAI's open-weight reasoning models. (20,590 stars, Apache-2.0, github.com/openai/gpt-oss)
+- [Qwen3](https://drcintas.github.io/forkable/tools/qwen3/): Alibaba's family of open models, from tiny to very large. (27,797 stars, custom license, github.com/QwenLM/Qwen3)
+- [DeepSeek-V3](https://drcintas.github.io/forkable/tools/deepseek-v3/): DeepSeek's open mixture-of-experts model. (104,976 stars, MIT, github.com/deepseek-ai/DeepSeek-V3)
+
+## Image, voice and audio
+Open models and studios for image generation, speech-to-text, text-to-speech and voice cloning.
+
+Best-known apps (paid or free): [ElevenLabs](https://elevenlabs.io): Lifelike AI voices, dubbing and sound effects. [Midjourney](https://www.midjourney.com): Image generation known for its striking style. [Suno](https://suno.com): Make full songs from a prompt.
+
+Open-source picks:
+
+- [ComfyUI](https://drcintas.github.io/forkable/tools/comfyui/): Node-based studio for image and video models. The power user's choice. (150,181 stars, GPL-3.0, github.com/Comfy-Org/ComfyUI)
+- [Whisper](https://drcintas.github.io/forkable/tools/whisper/): OpenAI's speech recognition model for dozens of languages. (114,295 stars, MIT, github.com/openai/whisper)
+- [Chatterbox](https://drcintas.github.io/forkable/tools/chatterbox/): Open text-to-speech with emotion control and voice cloning. (28,508 stars, MIT, github.com/resemble-ai/chatterbox)
+- [OmniVoice](https://drcintas.github.io/forkable/tools/omnivoice/): High-quality voice cloning text-to-speech for a huge range of languages. (17,804 stars, Apache-2.0, github.com/k2-fsa/OmniVoice)
+- [Fish Speech](https://drcintas.github.io/forkable/tools/fish-speech/): Multilingual text-to-speech and voice cloning from a few seconds of audio. (34,042 stars, custom license, github.com/fishaudio/fish-speech)
+- [Kokoro](https://drcintas.github.io/forkable/tools/kokoro/): Small text-to-speech model that sounds far better than its size suggests. (10,622 stars, Apache-2.0, github.com/hexgrad/kokoro)
+- [PaddleOCR](https://drcintas.github.io/forkable/tools/paddleocr/): Turn PDFs and images into structured data for AI. (93,862 stars, Apache-2.0, github.com/PaddlePaddle/PaddleOCR)
+- [Locally Uncensored](https://drcintas.github.io/forkable/tools/locally-uncensored/): All-in-one local AI studio: chat, image and video generation in one app. (4,991 stars, AGPL-3.0, github.com/PurpleDoubleD/locally-uncensored)
+- [Segment Anything](https://drcintas.github.io/forkable/tools/segment-anything/): Meta's model that cuts out any object in an image from a click or a box. (55,224 stars, Apache-2.0, github.com/facebookresearch/segment-anything)
+
+## Learn AI
+Free courses, books and tutorials from people who build this stuff, from prompt basics to training an LLM from scratch.
+
+Best-known apps (paid or free): [The AI Operator](https://www.skool.com/ai-operator): Build your first AI agent in 7 days, then use it at work or sell automations to clients. [DeepLearning.AI](https://www.deeplearning.ai): Short courses on building with AI, from Andrew Ng's team. [fast.ai](https://www.fast.ai): A free, practical deep learning course.
+
+Open-source picks:
+
+- [LLMs from Scratch](https://drcintas.github.io/forkable/tools/llms-from-scratch/): Sebastian Raschka builds a ChatGPT-like model in PyTorch, step by step. Companion code to his book. (109,621 stars, +456 this week, custom license, github.com/rasbt/LLMs-from-scratch)
+- [Prompt Engineering Tutorial](https://drcintas.github.io/forkable/tools/prompt-engineering-tutorial/): Anthropic's interactive, hands-on course on writing better prompts. (40,265 stars, +303 this week, custom license, github.com/anthropics/prompt-eng-interactive-tutorial)
+- [AI for Beginners](https://drcintas.github.io/forkable/tools/ai-for-beginners/): Microsoft's free 12-week curriculum covering the basics of AI. (71,609 stars, +277 this week, MIT, github.com/microsoft/AI-For-Beginners)
+- [Hands-On LLMs](https://drcintas.github.io/forkable/tools/hands-on-llms/): Code and notebooks for the O'Reilly book Hands-On Large Language Models. (30,590 stars, +160 this week, Apache-2.0, github.com/HandsOnLLM/Hands-On-Large-Language-Models)
+- [AI Engineering](https://drcintas.github.io/forkable/tools/ai-engineering/): Chip Huyen's resources for AI engineers, from her book AI Engineering. (18,535 stars, +84 this week, custom license, github.com/chiphuyen/aie-book)
+- [LLM Engineering](https://drcintas.github.io/forkable/tools/llm-engineering/): Code for Ed Donner's course on mastering LLM engineering. (8,164 stars, +66 this week, MIT, github.com/ed-donner/llm_engineering)
+- [Gemini Cookbook](https://drcintas.github.io/forkable/tools/gemini-cookbook/): Google's examples and guides for building with the Gemini API. (18,153 stars, +117 this week, Apache-2.0, github.com/google-gemini/cookbook)
+- [Claude Cookbooks](https://drcintas.github.io/forkable/tools/claude-cookbooks/): Anthropic's notebooks for building with Claude: tool use, RAG, agents and more. (55,751 stars, MIT, github.com/anthropics/claude-cookbooks)
+- [MiniMind](https://drcintas.github.io/forkable/tools/minimind/): Train your own small LLM from scratch in about two hours. (75,747 stars, +3262 this week, Apache-2.0, github.com/jingyaogong/minimind)
+
+## Skill collections
+Big directories and curated lists of agent skills, plugins, prompts and templates to raid for your own setup.
+
+- [Anthropic Skills](https://drcintas.github.io/forkable/tools/anthropic-skills/): Anthropic's official skills for Claude, plus the spec for writing your own. (204,951 stars, custom license, github.com/anthropics/skills)
+- [Claude Plugins (Official)](https://drcintas.github.io/forkable/tools/claude-plugins-official/): Anthropic's managed directory of high-quality Claude Code plugins. (49,270 stars, Apache-2.0, github.com/anthropics/claude-plugins-official)
+- [Awesome Agent Skills](https://drcintas.github.io/forkable/tools/awesome-agent-skills/): A curated collection of agent skills from official teams and the community. (37,853 stars, MIT, github.com/VoltAgent/awesome-agent-skills)
+- [Awesome Claude Code](https://drcintas.github.io/forkable/tools/awesome-claude-code/): Hand-picked resources for Claude Code. (59,483 stars, custom license, github.com/hesreallyhim/awesome-claude-code)
+- [Claude Skills (Rezvani)](https://drcintas.github.io/forkable/tools/claude-skills-rezvani/): A huge pack of Claude Code skills, agents and plugins. (30,962 stars, MIT, github.com/alirezarezvani/claude-skills)
+- [Awesome Claude Skills](https://drcintas.github.io/forkable/tools/awesome-claude-skills/): Curated list of Claude skills and resources. (81,107 stars, custom license, github.com/ComposioHQ/awesome-claude-skills)
+- [Claude Code Templates](https://drcintas.github.io/forkable/tools/claude-code-templates/): Registry and CLI for Claude Code agents, commands, skills, hooks and MCPs. (34,839 stars, +599 this week, MIT, github.com/davila7/claude-code-templates)
+- [Agency Agents](https://drcintas.github.io/forkable/tools/agency-agents/): A full AI agency of specialist agents, from frontend to community management. (173,331 stars, +2447 this week, MIT, github.com/msitarzewski/agency-agents)
+- [Agentic Awesome Skills](https://drcintas.github.io/forkable/tools/agentic-awesome-skills/): Thousands of reusable skills for Claude Code, Codex, Cursor and Gemini CLI. (50,919 stars, MIT, github.com/sickn33/agentic-awesome-skills)
+- [Cursor Plugins](https://drcintas.github.io/forkable/tools/cursor-plugins/): Cursor's plugin specification and official plugins. (22,020 stars, +1728 this week, custom license, github.com/cursor/plugins)
+- [Gemini Skills](https://drcintas.github.io/forkable/tools/gemini-skills/): Google's skills for the Gemini API and SDKs. (5,108 stars, +294 this week, Apache-2.0, github.com/google-gemini/gemini-skills)
+
+## Free AI tiers and deals
+- [Google AI Studio](https://aistudio.google.com/): Try Gemini models in the browser and get an API key with a free, rate-limited tier.
+- [Groq](https://console.groq.com/): Very fast inference for open models like Llama and Qwen, with a free tier for developers.
+- [OpenRouter free models](https://openrouter.ai/models?max_price=0): One API for hundreds of models. Some are offered free, with rate limits.
+- [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/): Run open models on Cloudflare's network with a free daily allocation.
+- [Hugging Face Spaces](https://huggingface.co/spaces): Host Gradio and Streamlit AI demos for free on basic CPU hardware.
+- [Google Colab](https://colab.research.google.com/): Notebooks with free access to GPUs, subject to availability. Good for trying fine-tuning scripts.
+- [Kaggle Notebooks](https://www.kaggle.com/code): Free notebooks with a weekly GPU quota and lots of public datasets.
+- [GitHub Copilot Free](https://github.com/features/copilot/plans): A free Copilot plan with a monthly limit on completions and chat messages.
+- [GitHub Student Developer Pack](https://education.github.com/pack): Verified students get Copilot Pro and a long list of developer tools at no cost.
