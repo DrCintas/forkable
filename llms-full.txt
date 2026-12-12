@@ -1,0 +1,3335 @@
+# Forkable: full dataset
+
+> Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.
+
+Data refreshed 2026-12-12.
+
+## Marketing Skills
+- Page: https://drcintas.github.io/forkable/tools/marketing-skills/
+- Repository: https://github.com/coreyhaines31/marketingskills
+- Use case: Marketing and growth
+- What it does: Corey Haines' marketing skills for Claude Code and other agents: CRO, copywriting, SEO, analytics and growth engineering.
+- GitHub description: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+- Stars: 65846
+- Stars gained this week: 1518
+- Average stars per day since launch: 199
+- License: MIT
+- Language: JavaScript
+- Created: 2026-01-15
+- Last commit: 2026-12-11
+- Homepage: https://marketing-skills.com
+
+## Marketing Engineering Skills
+- Page: https://drcintas.github.io/forkable/tools/marketing-engineering-skills/
+- Repository: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills
+- Use case: Marketing and growth
+- What it does: Free marketing skills for Claude Code and claude.ai covering Google Ads, Meta Ads, SEO and more.
+- GitHub description: Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
+- Stars: 9289
+- Stars gained this week: 232
+- Average stars per day since launch: 29
+- License: not a standard SPDX license (check the repo)
+- Language: n/a
+- Created: 2026-01-21
+- Last commit: 2026-12-03
+- Homepage: https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp
+
+## AI Marketing Suite
+- Page: https://drcintas.github.io/forkable/tools/ai-marketing-suite/
+- Repository: https://github.com/zubair-trabzada/ai-marketing-claude
+- Use case: Marketing and growth
+- What it does: A marketing suite for Claude Code that runs parallel subagents to audit a website and produce marketing assets.
+- GitHub description: AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports.
+- Stars: 3018
+- Stars gained this week: 40
+- Average stars per day since launch: 11
+- License: MIT
+- Language: Python
+- Created: 2026-03-02
+- Last commit: 2026-03-02
+- Homepage: https://www.skool.com/aiworkshop
+
+## Founder Skill
+- Page: https://drcintas.github.io/forkable/tools/founder-skill/
+- Repository: https://github.com/Jakeschincariol/founder-skill
+- Use case: Marketing and growth
+- What it does: Claude skills that stress-test a business idea before you launch, including a mock board of famous founders.
+- GitHub description: Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.
+- Stars: 6471
+- Stars gained this week: 450
+- Average stars per day since launch: 98
+- License: MIT
+- Language: Python
+- Created: 2026-10-07
+- Last commit: 2026-10-07
+- Homepage: n/a
+
+## Reverse Engineer Marketing
+- Page: https://drcintas.github.io/forkable/tools/reverse-engineer-marketing/
+- Repository: https://github.com/dansugc/reverse-engineer-marketing
+- Use case: Marketing and growth
+- What it does: Paste a link and get the marketing machine behind it: paid ads, organic social, SEO, Reddit and funnels.
+- GitHub description: Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.
+- Stars: 1561
+- Stars gained this week: 126
+- Average stars per day since launch: 29
+- License: MIT
+- Language: HTML
+- Created: 2026-10-18
+- Last commit: 2026-12-11
+- Homepage: https://dansugc.com
+
+## Boring Marketing Skills
+- Page: https://drcintas.github.io/forkable/tools/boring-marketing-skills/
+- Repository: https://github.com/boringmarketer/boring-marketing-skills
+- Use case: Marketing and growth
+- What it does: Free marketing skills your agent actually executes: research, positioning, copy, landing pages, SEO, ads and email.
+- GitHub description: 32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.
+- Stars: 1041
+- Stars gained this week: 64
+- Average stars per day since launch: 41
+- License: MIT
+- Language: Python
+- Created: 2026-11-16
+- Last commit: 2026-11-17
+- Homepage: https://boringmarketing.com
+
+## Goose Skills
+- Page: https://drcintas.github.io/forkable/tools/goose-skills/
+- Repository: https://github.com/gooseworks-ai/goose-skills
+- Use case: Marketing and growth
+- What it does: Growth and go-to-market skills plus data APIs, so Claude Code or Codex can run ads, social, content and lead gen.
+- GitHub description: Library of Growth & GTM skills + data APIs for Claude Code, Codex, Cursor to run ads, social, content, lead gen, seo and data scraping
+- Stars: 1395
+- Stars gained this week: 11
+- Average stars per day since launch: 5
+- License: MIT
+- Language: JavaScript
+- Created: 2026-03-02
+- Last commit: 2026-11-28
+- Homepage: https://gooseworks.ai/cli
+
+## Wondel Skills
+- Page: https://drcintas.github.io/forkable/tools/wondel-skills/
+- Repository: https://github.com/wondelai/skills
+- Use case: Marketing and growth
+- What it does: Business, marketing and UX frameworks from bestselling books, packaged as agent skills.
+- GitHub description: Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.
+- Stars: 3363
+- Stars gained this week: 428
+- Average stars per day since launch: 11
+- License: MIT
+- Language: Shell
+- Created: 2026-01-29
+- Last commit: 2026-11-30
+- Homepage: https://skills.wondel.ai
+
+## ASO Skills
+- Page: https://drcintas.github.io/forkable/tools/aso-skills/
+- Repository: https://github.com/appeeky/aso-skills
+- Use case: Marketing and growth
+- What it does: App Store Optimization and app marketing skills for indie developers and app marketers.
+- GitHub description: AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent Skills-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, and app growth.
+- Stars: 2405
+- Stars gained this week: 34
+- Average stars per day since launch: 8
+- License: MIT
+- Language: MDX
+- Created: 2026-02-27
+- Last commit: 2026-12-01
+- Homepage: https://appeeky.com/
+
+## App Store Screenshots
+- Page: https://drcintas.github.io/forkable/tools/app-store-screenshots/
+- Repository: https://github.com/ParthJadhav/app-store-screenshots
+- Use case: Marketing and growth
+- What it does: End-to-end App Store screenshot creation with AI.
+- GitHub description: end to end app store screenshot creation using AI
+- Stars: 8252
+- Stars gained this week: 105
+- Average stars per day since launch: 30
+- License: MIT
+- Language: TypeScript
+- Created: 2026-03-07
+- Last commit: 2026-11-07
+- Homepage: https://www.parthjadhav.com/products/app-store-screenshots
+
+## Instagram Skills
+- Page: https://drcintas.github.io/forkable/tools/instagram-skills/
+- Repository: https://github.com/sergebulaev/instagram-skills
+- Use case: Marketing and growth
+- What it does: Instagram skills for Claude Code and Codex: captions, carousels, hooks, hashtags and a weekly content plan.
+- GitHub description: Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.
+- Stars: 1035
+- Stars gained this week: 30
+- Average stars per day since launch: 6
+- License: MIT
+- Language: Python
+- Created: 2026-07-02
+- Last commit: 2026-12-09
+- Homepage: https://cccrafts.ai
+
+## Affiliate Skills
+- Page: https://drcintas.github.io/forkable/tools/affiliate-skills/
+- Repository: https://github.com/Affitor/affiliate-skills
+- Use case: Marketing and growth
+- What it does: Agent skills for affiliate marketing: find trending content, write data-backed posts and make infographics.
+- GitHub description: 50 AI agent skills for affiliate marketing. Research trending content, write data-backed posts, generate infographics, build landing pages, deploy — full flywheel with social intelligence. Works with Claude Code, Pi, ChatGPT, Gemini, Cursor, Windsurf, any AI.
+- Stars: 840
+- Stars gained this week: 12
+- Average stars per day since launch: 3
+- License: MIT
+- Language: HTML
+- Created: 2026-03-15
+- Last commit: 2026-10-19
+- Homepage: https://affitor.com
+
+## Marketing OS
+- Page: https://drcintas.github.io/forkable/tools/marketing-os/
+- Repository: https://github.com/Yuzzyuk/marketing-os
+- Use case: Marketing and growth
+- What it does: A whole marketing department in one Claude skill, from scored audits to a hook engine.
+- GitHub description: An entire marketing department as one Claude skill. 14 modules: audits scored 0-100, an 18-tactic hook engine, copy graded before you see it, ad diagnosis, GEO, email, launches, pricing. Works in Claude, Codex and Cursor.
+- Stars: 590
+- Stars gained this week: 4
+- Average stars per day since launch: 5
+- License: MIT
+- Language: n/a
+- Created: 2026-08-17
+- Last commit: 2026-08-17
+- Homepage: n/a
+
+## OpenClaudia Skills
+- Page: https://drcintas.github.io/forkable/tools/openclaudia-skills/
+- Repository: https://github.com/OpenClaudia/openclaudia-skills
+- Use case: Marketing and growth
+- What it does: Open marketing skills for coding agents: SEO, GEO, content, email and more.
+- GitHub description: 78 open-source marketing skills for Claude Code, Codex, and other AI coding agents. SEO, GEO, content, email, ads, analytics, and growth.
+- Stars: 769
+- Stars gained this week: 11
+- Average stars per day since launch: 3
+- License: MIT
+- Language: JavaScript
+- Created: 2026-02-11
+- Last commit: 2026-12-01
+- Homepage: https://openclaudia.com
+
+## Ads + Analytics MCP
+- Page: https://drcintas.github.io/forkable/tools/ads-analytics-mcp/
+- Repository: https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp
+- Use case: Marketing and growth
+- What it does: One MCP server for Google Ads, Meta Ads, Google Analytics 4 and Search Console.
+- GitHub description: Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.
+- Stars: 9041
+- Stars gained this week: 191
+- Average stars per day since launch: 36
+- License: MIT
+- Language: n/a
+- Created: 2026-04-06
+- Last commit: 2026-10-27
+- Homepage: https://www.get-ryze.ai/
+
+## Claude SEO
+- Page: https://drcintas.github.io/forkable/tools/claude-seo/
+- Repository: https://github.com/AgriciDaniel/claude-seo
+- Use case: SEO and AI search
+- What it does: A complete SEO skill for Claude Code with sub-agents for technical SEO, E-E-A-T, schema and AI search.
+- GitHub description: Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
+- Stars: 35511
+- Stars gained this week: 715
+- Average stars per day since launch: 115
+- License: MIT
+- Language: Python
+- Created: 2026-02-07
+- Last commit: 2026-12-01
+- Homepage: skool.com/ai-marketing-hub-pro
+
+## GEO SEO Claude
+- Page: https://drcintas.github.io/forkable/tools/geo-seo-claude/
+- Repository: https://github.com/zubair-trabzada/geo-seo-claude
+- Use case: SEO and AI search
+- What it does: GEO-first SEO for Claude Code: scores how citable your pages are for AI search and fixes what's missing.
+- GitHub description: GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community
+- Stars: 12260
+- Stars gained this week: 122
+- Average stars per day since launch: 41
+- License: MIT
+- Language: Python
+- Created: 2026-02-18
+- Last commit: 2026-12-11
+- Homepage: https://www.skool.com/aiworkshop
+
+## Open SEO MCP Skills
+- Page: https://drcintas.github.io/forkable/tools/open-seo-mcp-skills/
+- Repository: https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills
+- Use case: SEO and AI search
+- What it does: Claude skills for SEO audits, keyword research, rank tracking and AI referral analysis.
+- GitHub description: Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
+- Stars: 11781
+- Stars gained this week: 302
+- Average stars per day since launch: 113
+- License: MIT
+- Language: Shell
+- Created: 2026-08-29
+- Last commit: 2026-12-03
+- Homepage: https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp
+
+## SEO Machine
+- Page: https://drcintas.github.io/forkable/tools/seo-machine/
+- Repository: https://github.com/TheCraigHewitt/seomachine
+- Use case: SEO and AI search
+- What it does: A Claude Code workspace built for writing long-form, SEO-optimized blog content for any business.
+- GitHub description: A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target audience.
+- Stars: 7675
+- Stars gained this week: 11
+- Average stars per day since launch: 19
+- License: MIT
+- Language: Python
+- Created: 2025-10-29
+- Last commit: 2026-10-23
+- Homepage: https://seomachine.io
+
+## Claude Blog
+- Page: https://drcintas.github.io/forkable/tools/claude-blog/
+- Repository: https://github.com/AgriciDaniel/claude-blog
+- Use case: SEO and AI search
+- What it does: Open-source blog writer for Claude Code that researches current sources and writes answer-first posts for Google and AI search.
+- GitHub description: Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.
+- Stars: 3072
+- Stars gained this week: 75
+- Average stars per day since launch: 10
+- License: MIT
+- Language: Python
+- Created: 2026-02-17
+- Last commit: 2026-12-03
+- Homepage: skool.com/ai-marketing-hub-pro
+
+## SEO Skills
+- Page: https://drcintas.github.io/forkable/tools/seo-skills/
+- Repository: https://github.com/Illyism/seo-skills
+- Use case: SEO and AI search
+- What it does: Open SEO skills for Claude Code, Cursor and Codex, from technical SEO roasts to backlink work.
+- GitHub description: 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.
+- Stars: 2375
+- Stars gained this week: 53
+- Average stars per day since launch: 13
+- License: MIT
+- Language: JavaScript
+- Created: 2026-06-10
+- Last commit: 2026-12-03
+- Homepage: https://il.ly/skills
+
+## Search Console MCP
+- Page: https://drcintas.github.io/forkable/tools/search-console-mcp/
+- Repository: https://github.com/AminForou/mcp-gsc
+- Use case: SEO and AI search
+- What it does: Talk to your Google Search Console data through Claude.
+- GitHub description: Google Search Console Insights with Claude AI for SEOs
+- Stars: 2388
+- Stars gained this week: 43
+- Average stars per day since launch: 4
+- License: MIT
+- Language: Python
+- Created: 2025-03-14
+- Last commit: 2026-12-09
+- Homepage: https://www.advancedgsc.com/mcp
+
+## NotFair
+- Page: https://drcintas.github.io/forkable/tools/notfair/
+- Repository: https://github.com/nowork-studio/notfair-plugin
+- Use case: SEO and AI search
+- What it does: Open-source SEO, GEO and marketing skills for AI agents.
+- GitHub description: Open-source SEO, GEO, and marketing skills for AI agents.
+- Stars: 4398
+- Stars gained this week: 28
+- Average stars per day since launch: 17
+- License: MIT
+- Language: n/a
+- Created: 2026-03-27
+- Last commit: 2026-12-08
+- Homepage: https://notfair.co/
+
+## Fire Your SEO Agency
+- Page: https://drcintas.github.io/forkable/tools/fire-your-seo-agency/
+- Repository: https://github.com/leopard627/fire-your-seo-agency
+- Use case: SEO and AI search
+- What it does: A Claude Code skill that audits and optimizes for SEO, AEO and GEO on its own.
+- GitHub description: Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 'AI 검색 최적화' 대행, AI 에이전트가 대체합니다
+- Stars: 1034
+- Stars gained this week: 5
+- Average stars per day since launch: 10
+- License: MIT
+- Language: Python
+- Created: 2026-08-26
+- Last commit: 2026-12-04
+- Homepage: https://alpsoft.io
+
+## SEO for Agents
+- Page: https://drcintas.github.io/forkable/tools/seo-for-agents/
+- Repository: https://github.com/iannuttall/seo
+- Use case: SEO and AI search
+- What it does: Gives your agent your real Search Console, Analytics, Bing and crawl data so it can do SEO with facts.
+- GitHub description: SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and crawl data through an MCP server and CLI, so it stops guessing.
+- Stars: 684
+- Stars gained this week: 12
+- Average stars per day since launch: 4
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-07-10
+- Last commit: 2026-12-12
+- Homepage: https://seoskill.dev
+
+## SquirrelScan
+- Page: https://drcintas.github.io/forkable/tools/squirrelscan/
+- Repository: https://github.com/squirrelscan/squirrelscan
+- Use case: SEO and AI search
+- What it does: Website QA for your coding agent: hundreds of audit rules across SEO, performance, security and accessibility.
+- GitHub description: The website QA tool for your coding agent. 350+ audit rules across SEO, performance, security, accessibility and agent experience.
+- Stars: 345
+- Stars gained this week: 2
+- Average stars per day since launch: 1
+- License: MIT
+- Language: TypeScript
+- Created: 2026-01-02
+- Last commit: 2026-12-12
+- Homepage: https://squirrelscan.com
+
+## Global SEO Skills
+- Page: https://drcintas.github.io/forkable/tools/global-seo-skills/
+- Repository: https://github.com/everyinfra/seo-skills
+- Use case: SEO and AI search
+- What it does: Free SEO and GEO skill for Claude Code, Codex and other agents, with market-specific portals.
+- GitHub description: Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.
+- Stars: 1358
+- Stars gained this week: 288
+- Average stars per day since launch: 18
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-09-28
+- Last commit: 2026-12-11
+- Homepage: https://github.com/everyinfra/seo-skills#readme
+
+## Agentic SEO Skill
+- Page: https://drcintas.github.io/forkable/tools/agentic-seo-skill/
+- Repository: https://github.com/Bhanunamikaze/Agentic-SEO-Skill
+- Use case: SEO and AI search
+- What it does: An LLM-first SEO analysis skill with specialist sub-skills and agents.
+- GitHub description: An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.
+- Stars: 1137
+- Stars gained this week: 19
+- Average stars per day since launch: 4
+- License: MIT
+- Language: Python
+- Created: 2026-03-02
+- Last commit: 2026-10-14
+- Homepage: n/a
+
+## OpenSERP
+- Page: https://drcintas.github.io/forkable/tools/openserp/
+- Repository: https://github.com/karust/openserp
+- Use case: SEO and AI search
+- What it does: Self-hosted web search for agents and SEO across Google, Bing, DuckDuckGo and more.
+- GitHub description: Self-hosted web search for AI agents and SEO. Google, Bing, Yandex, Baidu, DuckDuckGo & Ecosia, rendered in a real browser: ranked results and clean page Markdown. API, CLI, MCP 🎉
+- Stars: 1660
+- Stars gained this week: 18
+- Average stars per day since launch: 1
+- License: MIT
+- Language: Go
+- Created: 2023-06-23
+- Last commit: 2026-11-25
+- Homepage: https://openserp.org
+
+## HyperFrames
+- Page: https://drcintas.github.io/forkable/tools/hyperframes/
+- Repository: https://github.com/heygen-com/hyperframes
+- Use case: Video and motion
+- What it does: HeyGen's open-source AI video editor: edit your own footage or create videos with Claude Code or Codex.
+- GitHub description: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- Stars: 98812
+- Stars gained this week: 2614
+- Average stars per day since launch: 357
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-03-10
+- Last commit: 2026-12-12
+- Homepage: https://hyperframes.studio
+
+## OpenMontage
+- Page: https://drcintas.github.io/forkable/tools/openmontage/
+- Repository: https://github.com/OpenMontageInc/OpenMontage
+- Use case: Video and motion
+- What it does: An agentic video production system with ready-made pipelines and a big toolbox of agent skills.
+- GitHub description: World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
+- Stars: 87080
+- Stars gained this week: 1378
+- Average stars per day since launch: 338
+- License: AGPL-3.0
+- Language: Python
+- Created: 2026-03-29
+- Last commit: 2026-12-11
+- Homepage: https://www.openmontage.video/
+
+## AutoClip
+- Page: https://drcintas.github.io/forkable/tools/autoclip/
+- Repository: https://github.com/zhouxiaoka/autoclip
+- Use case: Video and motion
+- What it does: Open-source OpusClip alternative: local-first AI clipping of long videos into shorts, with an MCP server.
+- GitHub description: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+- Stars: 23862
+- Stars gained this week: 1535
+- Average stars per day since launch: 46
+- License: MIT
+- Language: Python
+- Created: 2025-07-08
+- Last commit: 2026-12-12
+- Homepage: https://autoclip.tv/
+
+## Video Shotcraft
+- Page: https://drcintas.github.io/forkable/tools/video-shotcraft/
+- Repository: https://github.com/Vincentwei1021/video-shotcraft
+- Use case: Video and motion
+- What it does: A video skill for Claude Code and Codex that makes cinematic, editable product promos with Remotion.
+- GitHub description: AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
+- Stars: 26571
+- Stars gained this week: 1481
+- Average stars per day since launch: 182
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-07-19
+- Last commit: 2026-12-09
+- Homepage: https://vincentwei1021.github.io/video-shotcraft/
+
+## OpenFilm
+- Page: https://drcintas.github.io/forkable/tools/openfilm/
+- Repository: https://github.com/openfilm/openfilm
+- Use case: Video and motion
+- What it does: Turns any coding agent into a video agent, with editors to change anything it makes.
+- GitHub description: The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
+- Stars: 10733
+- Stars gained this week: 350
+- Average stars per day since launch: 156
+- License: MIT
+- Language: TypeScript
+- Created: 2026-10-04
+- Last commit: 2026-12-11
+- Homepage: https://openfilm.dev
+
+## Stickman Video Director
+- Page: https://drcintas.github.io/forkable/tools/stickman-video-director/
+- Repository: https://github.com/kaomei/stickman-video-director
+- Use case: Video and motion
+- What it does: Turn any script into an animated stickman video for faceless YouTube channels.
+- GitHub description: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
+- Stars: 11313
+- Stars gained this week: 1265
+- Average stars per day since launch: 86
+- License: MIT
+- Language: Python
+- Created: 2026-08-03
+- Last commit: 2026-12-11
+- Homepage: https://telegram.me/stickmanskill
+
+## Brag
+- Page: https://drcintas.github.io/forkable/tools/brag/
+- Repository: https://github.com/latent-spaces/brag
+- Use case: Video and motion
+- What it does: Turn the project you just built into a short launch video with one command.
+- GitHub description: You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.
+- Stars: 24027
+- Stars gained this week: 576
+- Average stars per day since launch: 135
+- License: MIT
+- Language: Python
+- Created: 2026-06-16
+- Last commit: 2026-11-15
+- Homepage: https://latent-spaces.github.io/brag/
+
+## OpenMotion
+- Page: https://drcintas.github.io/forkable/tools/openmotion/
+- Repository: https://github.com/nexu-io/openmotion
+- Use case: Video and motion
+- What it does: Open alternative to CapCut-style motion tools: turn a reference video into editable motion graphics.
+- GitHub description: The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
+- Stars: 19667
+- Stars gained this week: 798
+- Average stars per day since launch: 92
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-05-11
+- Last commit: 2026-12-12
+- Homepage: https://open-design.ai/motion/
+
+## Hypit
+- Page: https://drcintas.github.io/forkable/tools/hypit/
+- Repository: https://github.com/hypit-ai/hypit
+- Use case: Video and motion
+- What it does: Clone the full workflow of a viral video with AI agents: face, words and B-roll.
+- GitHub description: Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
+- Stars: 33137
+- Stars gained this week: 644
+- Average stars per day since launch: 245
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2026-07-29
+- Last commit: 2026-12-12
+- Homepage: https://hypit.ai
+
+## Concat
+- Page: https://drcintas.github.io/forkable/tools/concat/
+- Repository: https://github.com/jub0t/Concat
+- Use case: Video and motion
+- What it does: The open-source CapCut alternative.
+- GitHub description: The open-source CapCut alternative (with MCP).
+- Stars: 26549
+- Stars gained this week: 1687
+- Average stars per day since launch: 245
+- License: AGPL-3.0
+- Language: Rust
+- Created: 2026-08-25
+- Last commit: 2026-12-11
+- Homepage: https://concatapp.com
+
+## FFmpeg Skill
+- Page: https://drcintas.github.io/forkable/tools/ffmpeg-skill/
+- Repository: https://github.com/kajisho5/ffmpeg-skill
+- Use case: Video and motion
+- What it does: A local video editor for coding agents: FFmpeg tools behind a clean contract and an MCP server.
+- GitHub description: Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- Stars: 16041
+- Stars gained this week: 1567
+- Average stars per day since launch: 161
+- License: MIT
+- Language: Python
+- Created: 2026-09-03
+- Last commit: 2026-12-11
+- Homepage: https://www.npmjs.com/package/ffmpeg-skill
+
+## OpenChatCut
+- Page: https://drcintas.github.io/forkable/tools/openchatcut/
+- Repository: https://github.com/0xsline/OpenChatCut
+- Use case: Video and motion
+- What it does: Local-first conversational video editor with a real multi-track timeline.
+- GitHub description: Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.
+- Stars: 3591
+- Stars gained this week: 91
+- Average stars per day since launch: 24
+- License: AGPL-3.0
+- Language: TypeScript
+- Created: 2026-07-15
+- Last commit: 2026-12-02
+- Homepage: https://openchatcut.com
+
+## Pireel
+- Page: https://drcintas.github.io/forkable/tools/pireel/
+- Repository: https://github.com/pireel/pireel
+- Use case: Video and motion
+- What it does: AI video editor for captions, cuts and B-roll that exports to Premiere and DaVinci.
+- GitHub description: Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.
+- Stars: 1575
+- Stars gained this week: 13
+- Average stars per day since launch: 11
+- License: AGPL-3.0
+- Language: TypeScript
+- Created: 2026-07-20
+- Last commit: 2026-12-10
+- Homepage: https://www.pireel.com
+
+## YouTube Automation Agent
+- Page: https://drcintas.github.io/forkable/tools/youtube-automation-agent/
+- Repository: https://github.com/darkzOGx/youtube-automation-agent
+- Use case: Video and motion
+- What it does: Self-hosted agent that runs a YouTube channel end to end, from topic research to scripts.
+- GitHub description: 🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more.
+- Stars: 5601
+- Stars gained this week: 87
+- Average stars per day since launch: 12
+- License: MIT
+- Language: JavaScript
+- Created: 2025-08-14
+- Last commit: 2026-12-11
+- Homepage: https://github.com/darkzOGx/youtube-automation-agent#readme
+
+## OpenCreator
+- Page: https://drcintas.github.io/forkable/tools/opencreator/
+- Repository: https://github.com/krillinai/OpenCreator
+- Use case: Video and motion
+- What it does: Video translation and dubbing for creators, formerly KrillinAI.
+- GitHub description: Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
+- Stars: 15047
+- Stars gained this week: 240
+- Average stars per day since launch: 21
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2024-12-17
+- Last commit: 2026-12-11
+- Homepage: https://www.open-creator.ai
+
+## Lemo Opuscar
+- Page: https://drcintas.github.io/forkable/tools/lemo-opuscar/
+- Repository: https://github.com/lemomo-ai/lemo-opuscar
+- Use case: Video and motion
+- What it does: A toolbox of film styles made in code for Claude Code.
+- GitHub description: A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+- Stars: 28564
+- Stars gained this week: 2692
+- Average stars per day since launch: 372
+- License: not a standard SPDX license (check the repo)
+- Language: JavaScript
+- Created: 2026-09-26
+- Last commit: 2026-11-26
+- Homepage: https://lemomo-ai.github.io/lemo-opuscar/
+
+## Motion Skills
+- Page: https://drcintas.github.io/forkable/tools/motion-skills/
+- Repository: https://github.com/iart-ai/motion-skills
+- Use case: Video and motion
+- What it does: Skills that teach your coding agent motion graphics, kinetic type and animation.
+- GitHub description: 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.
+- Stars: 2956
+- Stars gained this week: 280
+- Average stars per day since launch: 17
+- License: MIT
+- Language: JavaScript
+- Created: 2026-06-22
+- Last commit: 2026-12-09
+- Homepage: https://www.iart.ai/skills
+
+## Open Design
+- Page: https://drcintas.github.io/forkable/tools/open-design/
+- Repository: https://github.com/nexu-io/open-design
+- Use case: Design and UI
+- What it does: Local-first collaborative AI design workspace for motion, prototypes and websites.
+- GitHub description: The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
+- Stars: 111990
+- Stars gained this week: 826
+- Average stars per day since launch: 491
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-04-28
+- Last commit: 2026-12-12
+- Homepage: https://open-design.ai
+
+## Diagram Design
+- Page: https://drcintas.github.io/forkable/tools/diagram-design/
+- Repository: https://github.com/cathrynlavery/diagram-design
+- Use case: Design and UI
+- What it does: Editorial-quality diagrams from Claude Code, Codex, Copilot and Cursor.
+- GitHub description: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+- Stars: 81585
+- Stars gained this week: 2076
+- Average stars per day since launch: 341
+- License: MIT
+- Language: HTML
+- Created: 2026-04-16
+- Last commit: 2026-12-11
+- Homepage: https://diagramdesign.dev
+
+## Impeccable
+- Page: https://drcintas.github.io/forkable/tools/impeccable/
+- Repository: https://github.com/pbakaus/impeccable
+- Use case: Design and UI
+- What it does: A design vocabulary for your coding agent: steer it toward polish, then critique and audit the result.
+- GitHub description: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+- Stars: 125521
+- Stars gained this week: 3063
+- Average stars per day since launch: 321
+- License: Apache-2.0
+- Language: Rust
+- Created: 2025-11-16
+- Last commit: 2026-12-12
+- Homepage: https://impeccable.style
+
+## Taste Skill
+- Page: https://drcintas.github.io/forkable/tools/taste-skill/
+- Repository: https://github.com/Leonxlnx/taste-skill
+- Use case: Design and UI
+- What it does: Gives coding agents taste: art direction, reference images and a browser check instead of generic UI.
+- GitHub description: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- Stars: 128413
+- Stars gained this week: 2495
+- Average stars per day since launch: 435
+- License: MIT
+- Language: JavaScript
+- Created: 2026-02-19
+- Last commit: 2026-12-11
+- Homepage: https://tasteskill.dev
+
+## Hallmark
+- Page: https://drcintas.github.io/forkable/tools/hallmark/
+- Repository: https://github.com/Nutlope/hallmark
+- Use case: Design and UI
+- What it does: Anti-AI-slop design skill for Claude Code, Cursor and Codex.
+- GitHub description: Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+- Stars: 69566
+- Stars gained this week: 2273
+- Average stars per day since launch: 305
+- License: MIT
+- Language: CSS
+- Created: 2026-04-27
+- Last commit: 2026-11-11
+- Homepage: https://www.usehallmark.com/
+
+## Unslop
+- Page: https://drcintas.github.io/forkable/tools/unslop/
+- Repository: https://github.com/heydamir/unslop
+- Use case: Design and UI
+- What it does: A Claude skill that turns vibecoded, AI-looking UI into a designed interface.
+- GitHub description: A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+- Stars: 29270
+- Stars gained this week: 2756
+- Average stars per day since launch: 672
+- License: CC-BY-4.0
+- Language: JavaScript
+- Created: 2026-10-29
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## Emil Kowalski's Skills
+- Page: https://drcintas.github.io/forkable/tools/emil-kowalskis-skills/
+- Repository: https://github.com/emilkowalski/skills
+- Use case: Design and UI
+- What it does: Skills for designers and engineers from the creator of Sonner and Vaul.
+- GitHub description: Skills for Designers and Engineers.
+- Stars: 64797
+- Stars gained this week: 1821
+- Average stars per day since launch: 239
+- License: MIT
+- Language: Markdown
+- Created: 2026-03-16
+- Last commit: 2026-12-10
+- Homepage: https://aiforui.dev/skills
+
+## Huashu Design
+- Page: https://drcintas.github.io/forkable/tools/huashu-design/
+- Repository: https://github.com/alchaincyf/huashu-design
+- Use case: Design and UI
+- What it does: Type one line to your agent and get deliverable designs: web pages, app prototypes, slides, animations and infographics.
+- GitHub description: Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
+- Stars: 32137
+- Stars gained this week: 438
+- Average stars per day since launch: 136
+- License: MIT
+- Language: HTML
+- Created: 2026-04-19
+- Last commit: 2026-12-10
+- Homepage: https://www.huasheng.ai/skills/huashu-design/
+
+## Stitch Skills
+- Page: https://drcintas.github.io/forkable/tools/stitch-skills/
+- Repository: https://github.com/google-labs-code/stitch-skills
+- Use case: Design and UI
+- What it does: Google's agent skills for its Stitch design MCP server.
+- GitHub description: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+- Stars: 17860
+- Stars gained this week: 1169
+- Average stars per day since launch: 54
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-01-16
+- Last commit: 2026-12-12
+- Homepage: https://stitch.withgoogle.com/docs/mcp/setup
+
+## Awesome DESIGN.md
+- Page: https://drcintas.github.io/forkable/tools/awesome-design-md/
+- Repository: https://github.com/VoltAgent/awesome-design-md
+- Use case: Design and UI
+- What it does: DESIGN.md files reverse-engineered from popular brands. Drop one into your project to match the style.
+- GitHub description: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+- Stars: 139289
+- Stars gained this week: 6685
+- Average stars per day since launch: 545
+- License: MIT
+- Language: n/a
+- Created: 2026-03-31
+- Last commit: 2026-12-11
+- Homepage: https://getdesign.md/design-md-pro
+
+## Archify
+- Page: https://drcintas.github.io/forkable/tools/archify/
+- Repository: https://github.com/tt-a1i/archify
+- Use case: Design and UI
+- What it does: Turn any idea, plan or codebase into an interactive diagram or one-page answer.
+- GitHub description: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- Stars: 108060
+- Stars gained this week: 4660
+- Average stars per day since launch: 448
+- License: Apache-2.0
+- Language: JavaScript
+- Created: 2026-04-15
+- Last commit: 2026-12-12
+- Homepage: https://archify.si
+
+## Logo Design Skill
+- Page: https://drcintas.github.io/forkable/tools/logo-design-skill/
+- Repository: https://github.com/kaankiziltug/logo-design-skill
+- Use case: Design and UI
+- What it does: Logo design for AI agents: principles, process and SVG output.
+- GitHub description: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
+- Stars: 9150
+- Stars gained this week: 576
+- Average stars per day since launch: 119
+- License: MIT
+- Language: HTML
+- Created: 2026-09-26
+- Last commit: 2026-12-07
+- Homepage: https://designway.md/logo
+
+## Oil UI
+- Page: https://drcintas.github.io/forkable/tools/oil-ui/
+- Repository: https://github.com/oil-oil/oil-ui
+- Use case: Design and UI
+- What it does: Explore several distinct UI directions with your agent and compare them side by side.
+- GitHub description: UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
+- Stars: 4554
+- Stars gained this week: 259
+- Average stars per day since launch: 62
+- License: MIT
+- Language: Python
+- Created: 2026-09-30
+- Last commit: 2026-12-10
+- Homepage: https://ui.oiloil.org
+
+## Draw.io Skill
+- Page: https://drcintas.github.io/forkable/tools/draw-io-skill/
+- Repository: https://github.com/Agents365-ai/drawio-skill
+- Use case: Design and UI
+- What it does: Turn plain language, code, Terraform, SQL or OpenAPI specs into draw.io diagrams.
+- GitHub description: Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.
+- Stars: 11246
+- Stars gained this week: 113
+- Average stars per day since launch: 40
+- License: MIT
+- Language: Python
+- Created: 2026-03-03
+- Last commit: 2026-12-11
+- Homepage: https://agents365-ai.github.io/drawio-skill/
+
+## Design Extract
+- Page: https://drcintas.github.io/forkable/tools/design-extract/
+- Repository: https://github.com/Manavarya09/design-extract
+- Use case: Design and UI
+- What it does: Extract any website's full design system as tokens with one command.
+- GitHub description: Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
+- Stars: 5315
+- Stars gained this week: 41
+- Average stars per day since launch: 22
+- License: MIT
+- Language: JavaScript
+- Created: 2026-04-15
+- Last commit: 2026-12-09
+- Homepage: https://www.designlang.app
+
+## Meng To's Skills
+- Page: https://drcintas.github.io/forkable/tools/meng-tos-skills/
+- Repository: https://github.com/MengTo/Skills
+- Use case: Design and UI
+- What it does: Agent skills for designers and builders from the creator of Design+Code.
+- GitHub description: Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
+- Stars: 10205
+- Stars gained this week: 1073
+- Average stars per day since launch: 33
+- License: MIT
+- Language: HTML
+- Created: 2026-02-03
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## OpenUI
+- Page: https://drcintas.github.io/forkable/tools/openui/
+- Repository: https://github.com/thesysdev/openui
+- Use case: Design and UI
+- What it does: An open standard for generative UI.
+- GitHub description: The Open Standard for Generative UI
+- Stars: 22848
+- Stars gained this week: 5928
+- Average stars per day since launch: 31
+- License: MIT
+- Language: TypeScript
+- Created: 2024-12-02
+- Last commit: 2026-12-11
+- Homepage: https://www.openui.com
+
+## Humanizer
+- Page: https://drcintas.github.io/forkable/tools/humanizer/
+- Repository: https://github.com/blader/humanizer
+- Use case: Writing, slides and social
+- What it does: Agent skill that removes the tell-tale signs of AI-generated writing.
+- GitHub description: Agent skill that removes signs of AI-generated writing from text
+- Stars: 79657
+- Stars gained this week: 2336
+- Average stars per day since launch: 243
+- License: MIT
+- Language: Python
+- Created: 2026-01-18
+- Last commit: 2026-11-19
+- Homepage: https://skills.sh/blader/humanizer
+
+## Avoid AI Writing
+- Page: https://drcintas.github.io/forkable/tools/avoid-ai-writing/
+- Repository: https://github.com/conorbronsdon/avoid-ai-writing
+- Use case: Writing, slides and social
+- What it does: Audits and rewrites text to strip AI writing patterns.
+- GitHub description: Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.
+- Stars: 6676
+- Stars gained this week: 135
+- Average stars per day since launch: 24
+- License: MIT
+- Language: JavaScript
+- Created: 2026-03-06
+- Last commit: 2026-12-11
+- Homepage: https://chainofthought.show/go/avoid-ai-writing/
+
+## Sepia
+- Page: https://drcintas.github.io/forkable/tools/sepia/
+- Repository: https://github.com/Nanako0129/sepia
+- Use case: Writing, slides and social
+- What it does: A de-AI writing skill that works across most agents that support skills.
+- GitHub description: De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).
+- Stars: 4083
+- Stars gained this week: 46
+- Average stars per day since launch: 39
+- License: MIT
+- Language: Python
+- Created: 2026-08-28
+- Last commit: 2026-12-07
+- Homepage: n/a
+
+## Academic Humanizer
+- Page: https://drcintas.github.io/forkable/tools/academic-humanizer/
+- Repository: https://github.com/AIScientists-Dev/academic-humanizer
+- Use case: Writing, slides and social
+- What it does: Strips AI-writing tells from papers and grant proposals while keeping a scholarly voice.
+- GitHub description: Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.
+- Stars: 7500
+- Stars gained this week: 317
+- Average stars per day since launch: 43
+- License: not a standard SPDX license (check the repo)
+- Language: n/a
+- Created: 2026-06-20
+- Last commit: 2026-12-10
+- Homepage: https://morphmind.ai
+
+## Guizang PPT
+- Page: https://drcintas.github.io/forkable/tools/guizang-ppt/
+- Repository: https://github.com/op7418/guizang-ppt-skill
+- Use case: Writing, slides and social
+- What it does: Polished HTML slide decks in editorial magazine and Swiss layouts.
+- GitHub description: AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.
+- Stars: 31227
+- Stars gained this week: 307
+- Average stars per day since launch: 134
+- License: AGPL-3.0
+- Language: HTML
+- Created: 2026-04-23
+- Last commit: 2026-10-30
+- Homepage: n/a
+
+## Dashi PPT
+- Page: https://drcintas.github.io/forkable/tools/dashi-ppt/
+- Repository: https://github.com/chuspeeism/dashi-ppt-skill
+- Use case: Writing, slides and social
+- What it does: Browser-editable presentations from several visual themes, exportable to HTML.
+- GitHub description: An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.
+- Stars: 11777
+- Stars gained this week: 229
+- Average stars per day since launch: 64
+- License: AGPL-3.0
+- Language: JavaScript
+- Created: 2026-06-10
+- Last commit: 2026-11-06
+- Homepage: n/a
+
+## Oh My PPT
+- Page: https://drcintas.github.io/forkable/tools/oh-my-ppt/
+- Repository: https://github.com/arcsin1/oh-my-ppt
+- Use case: Writing, slides and social
+- What it does: Describe a presentation, lesson or story and get clean HTML slides.
+- GitHub description: Describe what you need — a presentation, lesson, or story — and let the AI build clean, beautiful HTML slides for you. Local-first. Works offline. Works for you.
+- Stars: 2868
+- Stars gained this week: 85
+- Average stars per day since launch: 12
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-04-24
+- Last commit: 2026-12-10
+- Homepage: http://www.ohmyppt.cc
+
+## Guizang Social Cards
+- Page: https://drcintas.github.io/forkable/tools/guizang-social-cards/
+- Repository: https://github.com/op7418/guizang-social-card-skill
+- Use case: Writing, slides and social
+- What it does: Generate social carousels and cover images in an editorial Swiss style.
+- GitHub description: 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
+- Stars: 8492
+- Stars gained this week: 93
+- Average stars per day since launch: 43
+- License: AGPL-3.0
+- Language: HTML
+- Created: 2026-05-27
+- Last commit: 2026-10-30
+- Homepage: https://github.com/op7418/guizang-social-card-skill
+
+## Kami
+- Page: https://drcintas.github.io/forkable/tools/kami/
+- Repository: https://github.com/tw93/Kami
+- Use case: Writing, slides and social
+- What it does: Layout rules and templates that let agents export good-looking PDFs and images.
+- GitHub description: 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
+- Stars: 12813
+- Stars gained this week: 87
+- Average stars per day since launch: 54
+- License: MIT
+- Language: HTML
+- Created: 2026-04-20
+- Last commit: 2026-12-05
+- Homepage: https://kami.tw93.fun
+
+## Paper Writing Skills
+- Page: https://drcintas.github.io/forkable/tools/paper-writing-skills/
+- Repository: https://github.com/Master-cai/Research-Paper-Writing-Skills
+- Use case: Writing, slides and social
+- What it does: A skill pack for writing ML, CV and NLP research papers.
+- GitHub description: Skill package for ML/CV/NLP paper writing, curated and adapted from Prof. Peng Sida's open notes for Codex, Claude Code, and Gemini.
+- Stars: 8976
+- Stars gained this week: 157
+- Average stars per day since launch: 32
+- License: MIT
+- Language: n/a
+- Created: 2026-03-05
+- Last commit: 2026-06-23
+- Homepage: n/a
+
+## Prompt Master
+- Page: https://drcintas.github.io/forkable/tools/prompt-master/
+- Repository: https://github.com/nidhinjs/prompt-master
+- Use case: Writing, slides and social
+- What it does: A Claude skill that writes accurate prompts for any AI tool.
+- GitHub description: A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention
+- Stars: 16831
+- Stars gained this week: 237
+- Average stars per day since launch: 61
+- License: MIT
+- Language: n/a
+- Created: 2026-03-11
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## GenOffice
+- Page: https://drcintas.github.io/forkable/tools/genoffice/
+- Repository: https://github.com/genspark-ai/genoffice
+- Use case: Writing, slides and social
+- What it does: Free, open-source AI office suite: docs, sheets, slides and PDF with a built-in agent.
+- GitHub description: Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
+- Stars: 14487
+- Stars gained this week: 1112
+- Average stars per day since launch: 108
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-07-31
+- Last commit: 2026-12-11
+- Homepage: https://genoffice.ai/
+
+## last30days
+- Page: https://drcintas.github.io/forkable/tools/last30days/
+- Repository: https://github.com/mvanhorn/last30days-skill
+- Use case: Research and knowledge
+- What it does: Researches any topic across Reddit, X, YouTube, TikTok and more, then sums up what people said in the last 30 days.
+- GitHub description: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+- Stars: 83619
+- Stars gained this week: 2594
+- Average stars per day since launch: 259
+- License: MIT
+- Language: Python
+- Created: 2026-01-23
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## Agent Reach
+- Page: https://drcintas.github.io/forkable/tools/agent-reach/
+- Repository: https://github.com/Panniantong/Agent-Reach
+- Use case: Research and knowledge
+- What it does: Gives your agent eyes on the whole internet: Twitter, Reddit, YouTube, GitHub and more.
+- GitHub description: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- Stars: 119679
+- Stars gained this week: 2301
+- Average stars per day since launch: 411
+- License: MIT
+- Language: Python
+- Created: 2026-02-24
+- Last commit: 2026-12-04
+- Homepage: n/a
+
+## GPT Researcher
+- Page: https://drcintas.github.io/forkable/tools/gpt-researcher/
+- Repository: https://github.com/assafelovic/gpt-researcher
+- Use case: Research and knowledge
+- What it does: An autonomous agent that runs deep research on any topic with any LLM.
+- GitHub description: An autonomous agent that conducts deep research on any data using any LLM providers
+- Stars: 31150
+- Stars gained this week: 75
+- Average stars per day since launch: 24
+- License: Apache-2.0
+- Language: Python
+- Created: 2023-05-12
+- Last commit: 2026-11-28
+- Homepage: https://gptr.dev
+
+## Hyperresearch
+- Page: https://drcintas.github.io/forkable/tools/hyperresearch/
+- Repository: https://github.com/jordan-gibbs/hyperresearch
+- Use case: Research and knowledge
+- What it does: Turns Claude Code or Codex into a deep research agent that collects and synthesizes sources.
+- GitHub description: Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect, search, and synthesize web research into a persistent, searchable wiki that builds on itself. Hosted API + MCP: hyperresearch.ai
+- Stars: 5321
+- Stars gained this week: 74
+- Average stars per day since launch: 22
+- License: MIT
+- Language: Python
+- Created: 2026-04-09
+- Last commit: 2026-12-08
+- Homepage: https://hyperresearch.ai
+
+## Scientific Agent Skills
+- Page: https://drcintas.github.io/forkable/tools/scientific-agent-skills/
+- Repository: https://github.com/K-Dense-AI/scientific-agent-skills
+- Use case: Research and knowledge
+- What it does: Agent skills for science that turn your agent into a research assistant.
+- GitHub description: Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
+- Stars: 60297
+- Stars gained this week: 641
+- Average stars per day since launch: 144
+- License: MIT
+- Language: Python
+- Created: 2025-10-19
+- Last commit: 2026-12-07
+- Homepage: https://arxiv.org/abs/2609.00065
+
+## Academic Research Skills
+- Page: https://drcintas.github.io/forkable/tools/academic-research-skills/
+- Repository: https://github.com/Imbad0202/academic-research-skills
+- Use case: Research and knowledge
+- What it does: Claude Code skills for the full academic loop: research, write, review, revise.
+- GitHub description: Academic Research Skills for Claude Code: research → write → review → revise → finalize
+- Stars: 60495
+- Stars gained this week: 769
+- Average stars per day since launch: 209
+- License: not a standard SPDX license (check the repo)
+- Language: Python
+- Created: 2026-02-26
+- Last commit: 2026-12-12
+- Homepage: https://buymeacoffee.com/crucify020v
+
+## notebooklm-py
+- Page: https://drcintas.github.io/forkable/tools/notebooklm-py/
+- Repository: https://github.com/teng-lin/notebooklm-py
+- Use case: Research and knowledge
+- What it does: Unofficial Python API and agent skill for Google's NotebookLM.
+- GitHub description: Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.
+- Stars: 20564
+- Stars gained this week: 68
+- Average stars per day since launch: 61
+- License: MIT
+- Language: Python
+- Created: 2026-01-07
+- Last commit: 2026-12-08
+- Homepage: https://github.com/teng-lin/notebooklm-py
+
+## SurfSense
+- Page: https://drcintas.github.io/forkable/tools/surfsense/
+- Repository: https://github.com/MODSetter/SurfSense
+- Use case: Research and knowledge
+- What it does: Private, open-source NotebookLM alternative that runs on your computer.
+- GitHub description: Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9
+- Stars: 17479
+- Stars gained this week: 112
+- Average stars per day since launch: 20
+- License: Apache-2.0
+- Language: Python
+- Created: 2024-07-30
+- Last commit: 2026-12-11
+- Homepage: https://www.surfsense.com
+
+## Claude Obsidian
+- Page: https://drcintas.github.io/forkable/tools/claude-obsidian/
+- Repository: https://github.com/AgriciDaniel/claude-obsidian
+- Use case: Research and knowledge
+- What it does: A self-organizing second brain for Obsidian and Claude Code that reads, links and files what you drop in.
+- GitHub description: Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.
+- Stars: 17108
+- Stars gained this week: 135
+- Average stars per day since launch: 69
+- License: MIT
+- Language: Python
+- Created: 2026-04-07
+- Last commit: 2026-12-06
+- Homepage: skool.com/ai-marketing-hub-pro
+
+## Claudian
+- Page: https://drcintas.github.io/forkable/tools/claudian/
+- Repository: https://github.com/YishenTu/claudian
+- Use case: Research and knowledge
+- What it does: An Obsidian plugin that puts Claude Code, Codex and other agents inside your vault.
+- GitHub description: An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
+- Stars: 16259
+- Stars gained this week: 77
+- Average stars per day since launch: 44
+- License: MIT
+- Language: TypeScript
+- Created: 2025-12-05
+- Last commit: 2026-12-12
+- Homepage: n/a
+
+## Obsidian Skills
+- Page: https://drcintas.github.io/forkable/tools/obsidian-skills/
+- Repository: https://github.com/obsidianmd/obsidian-skills
+- Use case: Research and knowledge
+- What it does: Official skills that teach agents to use Obsidian, Markdown, Bases and JSON Canvas.
+- GitHub description: Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+- Stars: 58220
+- Stars gained this week: 1971
+- Average stars per day since launch: 170
+- License: MIT
+- Language: Shell
+- Created: 2026-01-02
+- Last commit: 2026-11-26
+- Homepage: n/a
+
+## Khoj
+- Page: https://drcintas.github.io/forkable/tools/khoj/
+- Repository: https://github.com/khoj-ai/khoj
+- Use case: Research and knowledge
+- What it does: Self-hostable AI second brain that answers from the web or your own docs.
+- GitHub description: Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.
+- Stars: 38428
+- Stars gained this week: 69
+- Average stars per day since launch: 20
+- License: AGPL-3.0
+- Language: Python
+- Created: 2021-08-16
+- Last commit: 2026-08-02
+- Homepage: https://khoj.dev
+
+## Social Media Research
+- Page: https://drcintas.github.io/forkable/tools/social-media-research/
+- Repository: https://github.com/ScrapeCreators/social-media-research-skills
+- Use case: Research and knowledge
+- What it does: Skills for outlier posts, comment mining, competitor teardowns and ad libraries.
+- GitHub description: AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.
+- Stars: 9336
+- Stars gained this week: 465
+- Average stars per day since launch: 50
+- License: MIT
+- Language: Python
+- Created: 2026-06-06
+- Last commit: 2026-12-11
+- Homepage: https://scrapecreators.com
+
+## Geo Sleuth
+- Page: https://drcintas.github.io/forkable/tools/geo-sleuth/
+- Repository: https://github.com/Oldcircle/geo-sleuth
+- Use case: Research and knowledge
+- What it does: An agent skill that works out where a photo was taken using maps, elevation and satellite imagery.
+- GitHub description: An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.
+- Stars: 8440
+- Stars gained this week: 225
+- Average stars per day since launch: 99
+- License: MIT
+- Language: Python
+- Created: 2026-09-18
+- Last commit: 2026-12-02
+- Homepage: n/a
+
+## AFFiNE
+- Page: https://drcintas.github.io/forkable/tools/affine/
+- Repository: https://github.com/toeverything/AFFiNE
+- Use case: Research and knowledge
+- What it does: Open-source knowledge base that mixes docs, whiteboards and databases, with AI built in.
+- GitHub description: There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
+- Stars: 82810
+- Stars gained this week: 341
+- Average stars per day since launch: 52
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2022-07-31
+- Last commit: 2026-12-12
+- Homepage: https://affine.pro
+
+## OpenOutreach
+- Page: https://drcintas.github.io/forkable/tools/openoutreach/
+- Repository: https://github.com/eracle/OpenOutreach
+- Use case: Sales, finance and careers
+- What it does: AI agent for B2B lead generation: describe your product and it finds the people who fit.
+- GitHub description: Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install.
+- Stars: 4017
+- Stars gained this week: 64
+- Average stars per day since launch: 1
+- License: Apache-2.0
+- Language: Python
+- Created: 2016-10-07
+- Last commit: 2026-12-08
+- Homepage: https://openoutreach.app
+
+## Comp AI CRM
+- Page: https://drcintas.github.io/forkable/tools/comp-ai-crm/
+- Repository: https://github.com/trycompai/crm
+- Use case: Sales, finance and careers
+- What it does: An open-source CRM designed for AI agents first.
+- GitHub description: Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.
+- Stars: 12427
+- Stars gained this week: 58
+- Average stars per day since launch: 93
+- License: MIT
+- Language: TypeScript
+- Created: 2026-07-31
+- Last commit: 2026-11-01
+- Homepage: https://trycrm.ai
+
+## Relaticle
+- Page: https://drcintas.github.io/forkable/tools/relaticle/
+- Repository: https://github.com/relaticle/relaticle
+- Use case: Sales, finance and careers
+- What it does: Open-source CRM your agents can read and update.
+- GitHub description: Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks and notes. REST API, self-hosted or cloud.
+- Stars: 1971
+- Stars gained this week: 16
+- Average stars per day since launch: 2
+- License: AGPL-3.0
+- Language: PHP
+- Created: 2024-09-25
+- Last commit: 2026-12-12
+- Homepage: https://relaticle.com
+
+## Deskcomm CRM
+- Page: https://drcintas.github.io/forkable/tools/deskcomm-crm/
+- Repository: https://github.com/melgarafael/DeskcommCRM
+- Use case: Sales, finance and careers
+- What it does: Self-hosted AI sales CRM with WhatsApp built in.
+- GitHub description: Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.
+- Stars: 5726
+- Stars gained this week: 55
+- Average stars per day since launch: 25
+- License: MIT
+- Language: TypeScript
+- Created: 2026-04-28
+- Last commit: 2026-12-12
+- Homepage: https://deskcomm.com.br
+
+## Career Ops
+- Page: https://drcintas.github.io/forkable/tools/career-ops/
+- Repository: https://github.com/career-ops-hq/career-ops
+- Use case: Sales, finance and careers
+- What it does: AI job search agent that scans job boards and scores each role against your CV.
+- GitHub description: Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
+- Stars: 88017
+- Stars gained this week: 1413
+- Average stars per day since launch: 350
+- License: MIT
+- Language: JavaScript
+- Created: 2026-04-04
+- Last commit: 2026-12-12
+- Homepage: https://career-ops.org
+
+## Resume Skills
+- Page: https://drcintas.github.io/forkable/tools/resume-skills/
+- Repository: https://github.com/Paramchoudhary/ResumeSkills
+- Use case: Sales, finance and careers
+- What it does: Agent skills for resumes, job applications and career moves.
+- GitHub description: A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search.
+- Stars: 3584
+- Stars gained this week: 113
+- Average stars per day since launch: 11
+- License: MIT
+- Language: n/a
+- Created: 2026-01-30
+- Last commit: 2026-06-19
+- Homepage: n/a
+
+## Dexter
+- Page: https://drcintas.github.io/forkable/tools/dexter/
+- Repository: https://github.com/virattt/dexter
+- Use case: Sales, finance and careers
+- What it does: An autonomous agent for deep financial research.
+- GitHub description: An autonomous agent for deep financial research
+- Stars: 28077
+- Stars gained this week: 24
+- Average stars per day since launch: 66
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2025-10-14
+- Last commit: 2026-09-23
+- Homepage: n/a
+
+## AlphaGBM Skills
+- Page: https://drcintas.github.io/forkable/tools/alphagbm-skills/
+- Repository: https://github.com/AlphaGBM/skills
+- Use case: Sales, finance and careers
+- What it does: Agent skills for stock analysis, options research and financial research.
+- GitHub description: Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits.
+- Stars: 3402
+- Stars gained this week: 88
+- Average stars per day since launch: 14
+- License: MIT
+- Language: Python
+- Created: 2026-04-06
+- Last commit: 2026-11-28
+- Homepage: https://www.alphagbm.com/skills
+
+## Trading Skills
+- Page: https://drcintas.github.io/forkable/tools/trading-skills/
+- Repository: https://github.com/agiprolabs/claude-trading-skills
+- Use case: Sales, finance and careers
+- What it does: Trading, DeFi and quantitative finance skills for Claude Code and friends.
+- GitHub description: 68 trading, DeFi, and quantitative finance Agent Skills. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ other tools.
+- Stars: 625
+- Stars gained this week: 7
+- Average stars per day since launch: 2
+- License: MIT
+- Language: Python
+- Created: 2026-03-11
+- Last commit: 2026-09-03
+- Homepage: n/a
+
+## Meetily
+- Page: https://drcintas.github.io/forkable/tools/meetily/
+- Repository: https://github.com/Zackriya-Solutions/meetily
+- Use case: Sales, finance and careers
+- What it does: Privacy-first AI meeting notes for Mac, Windows and Linux, processed on your device.
+- GitHub description: Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai
+- Stars: 33446
+- Stars gained this week: 149
+- Average stars per day since launch: 47
+- License: MIT
+- Language: Rust
+- Created: 2024-12-26
+- Last commit: 2026-12-08
+- Homepage: https://meetily.ai
+
+## Yogurt
+- Page: https://drcintas.github.io/forkable/tools/yogurt/
+- Repository: https://github.com/FrigadeHQ/yogurt
+- Use case: Sales, finance and careers
+- What it does: Private AI meeting notes with no meeting bot. Everything stays on your computer.
+- GitHub description: Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
+- Stars: 4664
+- Stars gained this week: 431
+- Average stars per day since launch: 149
+- License: MIT
+- Language: TypeScript
+- Created: 2026-11-10
+- Last commit: 2026-12-12
+- Homepage: https://yogurt.so
+
+## App Store Compliance
+- Page: https://drcintas.github.io/forkable/tools/app-store-compliance/
+- Repository: https://github.com/mjmirza/app-store-compliance
+- Use case: Sales, finance and careers
+- What it does: A playbook and pre-submission check to avoid common App Store and Google Play rejections.
+- GitHub description: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+- Stars: 11789
+- Stars gained this week: 582
+- Average stars per day since launch: 62
+- License: not a standard SPDX license (check the repo)
+- Language: Shell
+- Created: 2026-06-06
+- Last commit: 2026-12-05
+- Homepage: https://mjmirza.github.io/app-store-compliance/
+
+## nod
+- Page: https://drcintas.github.io/forkable/tools/nod/
+- Repository: https://github.com/n8n-io/nod
+- Use case: Personal AI agents
+- What it does: n8n's open-source personal agent with its own computer: it chases invoices, preps calls and cancels things.
+- GitHub description: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+- Stars: 7434
+- Stars gained this week: 541
+- Average stars per day since launch: 96
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-09-25
+- Last commit: 2026-12-12
+- Homepage: https://nod.n8n.io/
+
+## NanoClaw
+- Page: https://drcintas.github.io/forkable/tools/nanoclaw/
+- Repository: https://github.com/nanocoai/nanoclaw
+- Use case: Personal AI agents
+- What it does: Your own lightweight, always-on AI assistant, self-hosted, with each agent in its own container.
+- GitHub description: Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
+- Stars: 31259
+- Stars gained this week: 46
+- Average stars per day since launch: 99
+- License: MIT
+- Language: TypeScript
+- Created: 2026-01-31
+- Last commit: 2026-12-11
+- Homepage: https://nanoclaw.dev
+
+## LifeOS
+- Page: https://drcintas.github.io/forkable/tools/lifeos/
+- Repository: https://github.com/danielmiessler/LifeOS
+- Use case: Personal AI agents
+- What it does: Daniel Miessler's AI-powered life operating system for working toward your goals.
+- GitHub description: ⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.
+- Stars: 20904
+- Stars gained this week: 127
+- Average stars per day since launch: 45
+- License: MIT
+- Language: TypeScript
+- Created: 2025-09-08
+- Last commit: 2026-12-11
+- Homepage: https://ourlifeos.ai
+
+## Cindy
+- Page: https://drcintas.github.io/forkable/tools/cindy/
+- Repository: https://github.com/makecindy/cindy
+- Use case: Personal AI agents
+- What it does: An open-source AI agent that works out of the box.
+- GitHub description: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
+- Stars: 11194
+- Stars gained this week: 187
+- Average stars per day since launch: 79
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-07-22
+- Last commit: 2026-12-12
+- Homepage: https://cindy.app
+
+## OpenBot
+- Page: https://drcintas.github.io/forkable/tools/openbot/
+- Repository: https://github.com/CopilotKit/OpenBot
+- Use case: Personal AI agents
+- What it does: Self-hostable, customizable alternative to closed AI bots.
+- GitHub description: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
+- Stars: 15288
+- Stars gained this week: 546
+- Average stars per day since launch: 130
+- License: MIT
+- Language: TypeScript
+- Created: 2026-08-17
+- Last commit: 2026-12-12
+- Homepage: https://open.bot
+
+## COG Second Brain
+- Page: https://drcintas.github.io/forkable/tools/cog-second-brain/
+- Repository: https://github.com/huytieu/COG-second-brain
+- Use case: Personal AI agents
+- What it does: A self-evolving second brain with skills, agents and a people CRM.
+- GitHub description: Self-evolving second brain with 35 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.
+- Stars: 1577
+- Stars gained this week: 17
+- Average stars per day since launch: 4
+- License: MIT
+- Language: Python
+- Created: 2025-10-15
+- Last commit: 2026-12-09
+- Homepage: n/a
+
+## Superpowers
+- Page: https://drcintas.github.io/forkable/tools/superpowers/
+- Repository: https://github.com/obra/superpowers
+- Use case: Skills for developers
+- What it does: Skills that make Claude Code plan, test and debug like a disciplined engineer.
+- GitHub description: An agentic skills framework & software development methodology that works.
+- Stars: 336530
+- Stars gained this week: 3278
+- Average stars per day since launch: 786
+- License: MIT
+- Language: Shell
+- Created: 2025-10-09
+- Last commit: 2026-12-12
+- Homepage: n/a
+
+## Matt Pocock's Skills
+- Page: https://drcintas.github.io/forkable/tools/matt-pococks-skills/
+- Repository: https://github.com/mattpocock/skills
+- Use case: Skills for developers
+- What it does: Skills for real engineers, straight from Matt Pocock's own agents folder.
+- GitHub description: Skills for Real Engineers. Straight from my .agents directory.
+- Stars: 345141
+- Stars gained this week: 5812
+- Average stars per day since launch: 1107
+- License: MIT
+- Language: Shell
+- Created: 2026-02-03
+- Last commit: 2026-12-11
+- Homepage: https://aihero.dev/skills
+
+## gstack
+- Page: https://drcintas.github.io/forkable/tools/gstack/
+- Repository: https://github.com/garrytan/gstack
+- Use case: Skills for developers
+- What it does: Garry Tan's setup for agent-written code you can trust: review, QA, a destructive-command guard and evidence-backed PRs.
+- GitHub description: Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
+- Stars: 143665
+- Stars gained this week: 1069
+- Average stars per day since launch: 522
+- License: MIT
+- Language: TypeScript
+- Created: 2026-03-11
+- Last commit: 2026-12-12
+- Homepage: n/a
+
+## Addy Osmani's Agent Skills
+- Page: https://drcintas.github.io/forkable/tools/addy-osmanis-agent-skills/
+- Repository: https://github.com/addyosmani/agent-skills
+- Use case: Skills for developers
+- What it does: Production-grade engineering skills for AI coding agents.
+- GitHub description: Production-grade engineering skills for AI coding agents.
+- Stars: 124245
+- Stars gained this week: 1391
+- Average stars per day since launch: 415
+- License: MIT
+- Language: JavaScript
+- Created: 2026-02-15
+- Last commit: 2026-12-03
+- Homepage: https://skills.addy.ie
+
+## Ponytail
+- Page: https://drcintas.github.io/forkable/tools/ponytail/
+- Repository: https://github.com/DietrichGebert/ponytail
+- Use case: Skills for developers
+- What it does: Makes your agent think like the laziest senior dev in the room: the best code is code you never wrote.
+- GitHub description: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- Stars: 209609
+- Stars gained this week: 4259
+- Average stars per day since launch: 1144
+- License: MIT
+- Language: JavaScript
+- Created: 2026-06-12
+- Last commit: 2026-12-12
+- Homepage: https://ponytail.dev
+
+## i-have-adhd
+- Page: https://drcintas.github.io/forkable/tools/i-have-adhd/
+- Repository: https://github.com/ayghri/i-have-adhd
+- Use case: Skills for developers
+- What it does: Stops your coding agent from burying the answer. Short, scannable output.
+- GitHub description: A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+- Stars: 66135
+- Stars gained this week: 1902
+- Average stars per day since launch: 311
+- License: MIT
+- Language: Python
+- Created: 2026-05-13
+- Last commit: 2026-12-10
+- Homepage: n/a
+
+## Planning with Files
+- Page: https://drcintas.github.io/forkable/tools/planning-with-files/
+- Repository: https://github.com/OthmanAdi/planning-with-files
+- Use case: Skills for developers
+- What it does: Crash-proof Markdown plans that keep long agent tasks on track.
+- GitHub description: Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.
+- Stars: 28513
+- Stars gained this week: 172
+- Average stars per day since launch: 83
+- License: MIT
+- Language: Shell
+- Created: 2026-01-03
+- Last commit: 2026-12-11
+- Homepage: https://planningwithfiles.tech/
+
+## Elephant Goldfish
+- Page: https://drcintas.github.io/forkable/tools/elephant-goldfish/
+- Repository: https://github.com/google/elephant-goldfish-model
+- Use case: Skills for developers
+- What it does: Google's open plugin for designing and reviewing software with agents.
+- GitHub description: Open-source plugin for designing and reviewing software with agents
+- Stars: 26841
+- Stars gained this week: 1596
+- Average stars per day since launch: 300
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-09-13
+- Last commit: 2026-12-11
+- Homepage: https://egm.dev
+
+## wshobson/agents
+- Page: https://drcintas.github.io/forkable/tools/wshobson-agents/
+- Repository: https://github.com/wshobson/agents
+- Use case: Skills for developers
+- What it does: Plugins, agents, skills and commands for Claude Code, Codex, Cursor and more.
+- GitHub description: Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
+- Stars: 43473
+- Stars gained this week: 237
+- Average stars per day since launch: 86
+- License: MIT
+- Language: Python
+- Created: 2025-07-24
+- Last commit: 2026-12-12
+- Homepage: https://sethhobson.com
+
+## ECC
+- Page: https://drcintas.github.io/forkable/tools/ecc/
+- Repository: https://github.com/affaan-m/ECC
+- Use case: Skills for developers
+- What it does: A performance system for agent harnesses: skills, memory, security and research-first development.
+- GitHub description: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- Stars: 321439
+- Stars gained this week: 5131
+- Average stars per day since launch: 979
+- License: MIT
+- Language: JavaScript
+- Created: 2026-01-18
+- Last commit: 2026-12-10
+- Homepage: https://ecc.tools
+
+## Unlazy
+- Page: https://drcintas.github.io/forkable/tools/unlazy/
+- Repository: https://github.com/Leonxlnx/unlazy
+- Use case: Skills for developers
+- What it does: Anti-laziness skill that makes agents go layers deep on every task.
+- GitHub description: Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion.
+- Stars: 4611
+- Stars gained this week: 41
+- Average stars per day since launch: 37
+- License: MIT
+- Language: JavaScript
+- Created: 2026-08-09
+- Last commit: 2026-09-03
+- Homepage: n/a
+
+## Cloudflare Skills
+- Page: https://drcintas.github.io/forkable/tools/cloudflare-skills/
+- Repository: https://github.com/cloudflare/skills
+- Use case: Skills for developers
+- What it does: Cloudflare's skills for teaching agents to build on its platform.
+- GitHub description: Skills for teaching agents how to build on Cloudflare.
+- Stars: 3658
+- Stars gained this week: 54
+- Average stars per day since launch: 10
+- License: Apache-2.0
+- Language: Shell
+- Created: 2025-12-10
+- Last commit: 2026-12-10
+- Homepage: n/a
+
+## Claude Code Game Studios
+- Page: https://drcintas.github.io/forkable/tools/claude-code-game-studios/
+- Repository: https://github.com/Donchitos/Claude-Code-Game-Studios
+- Use case: Skills for developers
+- What it does: Turns Claude Code into a full game studio with specialist agents and workflows.
+- GitHub description: Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
+- Stars: 42959
+- Stars gained this week: 773
+- Average stars per day since launch: 142
+- License: MIT
+- Language: Shell
+- Created: 2026-02-12
+- Last commit: 2026-11-09
+- Homepage: n/a
+
+## Game Dev Agent Skills
+- Page: https://drcintas.github.io/forkable/tools/game-dev-agent-skills/
+- Repository: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+- Use case: Skills for developers
+- What it does: Game-dev skills for Godot, Unity, Unreal, Roblox and three.js.
+- GitHub description: Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.
+- Stars: 14748
+- Stars gained this week: 1252
+- Average stars per day since launch: 86
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-06-24
+- Last commit: 2026-12-07
+- Homepage: https://gamedev-skills.github.io/awesome-gamedev-agent-skills/
+
+## opencode
+- Page: https://drcintas.github.io/forkable/tools/opencode/
+- Repository: https://github.com/anomalyco/opencode
+- Use case: Coding agents and harnesses
+- What it does: The open-source coding agent for your terminal, with any model.
+- GitHub description: The open source coding agent.
+- Stars: 232529
+- Stars gained this week: 1291
+- Average stars per day since launch: 394
+- License: MIT
+- Language: TypeScript
+- Created: 2025-04-30
+- Last commit: 2026-12-12
+- Homepage: https://opencode.ai
+
+## Codex CLI
+- Page: https://drcintas.github.io/forkable/tools/codex-cli/
+- Repository: https://github.com/openai/codex
+- Use case: Coding agents and harnesses
+- What it does: OpenAI's lightweight coding agent that runs in your terminal.
+- GitHub description: Lightweight coding agent that runs in your terminal
+- Stars: 137996
+- Stars gained this week: 571
+- Average stars per day since launch: 227
+- License: Apache-2.0
+- Language: Rust
+- Created: 2025-04-13
+- Last commit: 2026-12-12
+- Homepage: n/a
+
+## Gemini CLI
+- Page: https://drcintas.github.io/forkable/tools/gemini-cli/
+- Repository: https://github.com/google-gemini/gemini-cli
+- Use case: Coding agents and harnesses
+- What it does: Google's open-source agent that brings Gemini into your terminal.
+- GitHub description: An open-source AI agent that brings the power of Gemini directly into your terminal.
+- Stars: 109909
+- Stars gained this week: 243
+- Average stars per day since launch: 182
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2025-04-17
+- Last commit: 2026-12-12
+- Homepage: https://geminicli.com
+
+## OpenHands
+- Page: https://drcintas.github.io/forkable/tools/openhands/
+- Repository: https://github.com/OpenHands/OpenHands
+- Use case: Coding agents and harnesses
+- What it does: Autonomous software engineering agent that codes, runs commands and browses in a sandbox.
+- GitHub description: 🙌 OpenHands: AI-Driven Development
+- Stars: 95388
+- Stars gained this week: 442
+- Average stars per day since launch: 95
+- License: MIT
+- Language: TypeScript
+- Created: 2024-03-13
+- Last commit: 2026-12-12
+- Homepage: https://openhands.dev
+
+## Cline
+- Page: https://drcintas.github.io/forkable/tools/cline/
+- Repository: https://github.com/cline/cline
+- Use case: Coding agents and harnesses
+- What it does: VS Code agent that plans, edits files and runs commands with your approval.
+- GitHub description: Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
+- Stars: 72192
+- Stars gained this week: 107
+- Average stars per day since launch: 81
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2024-07-06
+- Last commit: 2026-12-11
+- Homepage: https://cline.bot
+
+## Aider
+- Page: https://drcintas.github.io/forkable/tools/aider/
+- Repository: https://github.com/Aider-AI/aider
+- Use case: Coding agents and harnesses
+- What it does: AI pair programming in your terminal that commits each change to git.
+- GitHub description: aider is AI pair programming in your terminal
+- Stars: 50440
+- Stars gained this week: 67
+- Average stars per day since launch: 38
+- License: Apache-2.0
+- Language: Python
+- Created: 2023-05-09
+- Last commit: 2026-05-22
+- Homepage: https://aider.chat/
+
+## Orca
+- Page: https://drcintas.github.io/forkable/tools/orca/
+- Repository: https://github.com/stablyai/orca
+- Use case: Coding agents and harnesses
+- What it does: Run a fleet of coding bots on the subscriptions you already pay for, like Claude Code and Codex.
+- GitHub description: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- Stars: 176233
+- Stars gained this week: 19578
+- Average stars per day since launch: 652
+- License: MIT
+- Language: TypeScript
+- Created: 2026-03-17
+- Last commit: 2026-12-12
+- Homepage: https://orca.dev
+
+## Paperclip
+- Page: https://drcintas.github.io/forkable/tools/paperclip/
+- Repository: https://github.com/paperclipai/paperclip
+- Use case: Coding agents and harnesses
+- What it does: An open-source app for managing your AI agents at work.
+- GitHub description: The open-source app everyone uses to manage agents at work
+- Stars: 121193
+- Stars gained this week: 1490
+- Average stars per day since launch: 426
+- License: MIT
+- Language: TypeScript
+- Created: 2026-03-02
+- Last commit: 2026-12-12
+- Homepage: https://paperclip.ing
+
+## CLI-Anything
+- Page: https://drcintas.github.io/forkable/tools/cli-anything/
+- Repository: https://github.com/HKUDS/CLI-Anything
+- Use case: Coding agents and harnesses
+- What it does: Makes any software agent-native by giving it a command line your agent can drive.
+- GitHub description: "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+- Stars: 72797
+- Stars gained this week: 1553
+- Average stars per day since launch: 261
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-03-08
+- Last commit: 2026-11-20
+- Homepage: https://clianything.cc/
+
+## Magpie
+- Page: https://drcintas.github.io/forkable/tools/magpie/
+- Repository: https://github.com/yetone/magpie
+- Use case: Coding agents and harnesses
+- What it does: Pool every AI plan you pay for, from Claude to ChatGPT to Copilot, and use them in one place.
+- GitHub description: Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+- Stars: 47965
+- Stars gained this week: 1984
+- Average stars per day since launch: 603
+- License: MIT
+- Language: Go
+- Created: 2026-09-23
+- Last commit: 2026-12-12
+- Homepage: https://usemagpie.ai
+
+## Omnigent
+- Page: https://drcintas.github.io/forkable/tools/omnigent/
+- Repository: https://github.com/omnigent-ai/omnigent
+- Use case: Coding agents and harnesses
+- What it does: A meta-harness that orchestrates Claude Code, Codex, Cursor and other agents together.
+- GitHub description: Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
+- Stars: 11759
+- Stars gained this week: 71
+- Average stars per day since launch: 64
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-06-11
+- Last commit: 2026-12-12
+- Homepage: https://omnigent.ai
+
+## qm
+- Page: https://drcintas.github.io/forkable/tools/qm/
+- Repository: https://github.com/yc-software/qm
+- Use case: Coding agents and harnesses
+- What it does: Y Combinator's multiplayer agent harness for teams.
+- GitHub description: Multiplayer agent harness for teams
+- Stars: 16600
+- Stars gained this week: 253
+- Average stars per day since launch: 123
+- License: MIT
+- Language: TypeScript
+- Created: 2026-07-29
+- Last commit: 2026-12-12
+- Homepage: https://labs.ycombinator.com/qm
+
+## Kilo Code
+- Page: https://drcintas.github.io/forkable/tools/kilo-code/
+- Repository: https://github.com/Kilo-Org/kilocode
+- Use case: Coding agents and harnesses
+- What it does: Open-source coding agent for VS Code, JetBrains and the CLI.
+- GitHub description: Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
+- Stars: 28285
+- Stars gained this week: 70
+- Average stars per day since launch: 44
+- License: MIT
+- Language: TypeScript
+- Created: 2025-03-10
+- Last commit: 2026-12-11
+- Homepage: https://kilo.ai/
+
+## Oh My OpenAgent
+- Page: https://drcintas.github.io/forkable/tools/oh-my-openagent/
+- Repository: https://github.com/code-yeongyu/oh-my-openagent
+- Use case: Coding agents and harnesses
+- What it does: Plugin pack that turns opencode into a multi-agent powerhouse.
+- GitHub description: OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
+- Stars: 71490
+- Stars gained this week: 158
+- Average stars per day since launch: 191
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2025-12-03
+- Last commit: 2026-12-12
+- Homepage: https://omo.dev
+
+## claude-mem
+- Page: https://drcintas.github.io/forkable/tools/claude-mem/
+- Repository: https://github.com/thedotmack/claude-mem
+- Use case: Agent memory and context
+- What it does: Persistent memory across sessions: records what your agent does and feeds back the useful parts.
+- GitHub description: Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
+- Stars: 122619
+- Stars gained this week: 759
+- Average stars per day since launch: 262
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2025-08-31
+- Last commit: 2026-12-12
+- Homepage: https://claude-mem.ai
+
+## Context Mode
+- Page: https://drcintas.github.io/forkable/tools/context-mode/
+- Repository: https://github.com/mksglu/context-mode
+- Use case: Agent memory and context
+- What it does: Keeps tool output out of your agent's context window to save tokens.
+- GitHub description: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+- Stars: 37045
+- Stars gained this week: 1630
+- Average stars per day since launch: 127
+- License: not a standard SPDX license (check the repo)
+- Language: JavaScript
+- Created: 2026-02-23
+- Last commit: 2026-12-12
+- Homepage: https://contextmode.ai
+
+## Codebase Memory MCP
+- Page: https://drcintas.github.io/forkable/tools/codebase-memory-mcp/
+- Repository: https://github.com/DeusData/codebase-memory-mcp
+- Use case: Agent memory and context
+- What it does: Local code intelligence that links code, docs and infra in a persistent graph your agent can query.
+- GitHub description: Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+- Stars: 49932
+- Stars gained this week: 292
+- Average stars per day since launch: 172
+- License: MIT
+- Language: C
+- Created: 2026-02-24
+- Last commit: 2026-12-12
+- Homepage: https://deusdata.github.io/codebase-memory-mcp/
+
+## Graphify
+- Page: https://drcintas.github.io/forkable/tools/graphify/
+- Repository: https://github.com/Graphify-Labs/graphify
+- Use case: Agent memory and context
+- What it does: Turn a codebase, docs, schemas and PDFs into a queryable knowledge graph.
+- GitHub description: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
+- Stars: 159984
+- Stars gained this week: 2597
+- Average stars per day since launch: 633
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-04-03
+- Last commit: 2026-12-09
+- Homepage: graphify.com
+
+## Understand Anything
+- Page: https://drcintas.github.io/forkable/tools/understand-anything/
+- Repository: https://github.com/Egonex-AI/Understand-Anything
+- Use case: Agent memory and context
+- What it does: Turn any codebase into an interactive knowledge graph you can explore.
+- GitHub description: Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+- Stars: 96225
+- Stars gained this week: 681
+- Average stars per day since launch: 354
+- License: MIT
+- Language: TypeScript
+- Created: 2026-03-15
+- Last commit: 2026-12-08
+- Homepage: https://understand-anything.com/
+
+## Mem0
+- Page: https://drcintas.github.io/forkable/tools/mem0/
+- Repository: https://github.com/mem0ai/mem0
+- Use case: Agent memory and context
+- What it does: Long-term memory layer for AI agents and assistants.
+- GitHub description: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+- Stars: 70374
+- Stars gained this week: 280
+- Average stars per day since launch: 55
+- License: Apache-2.0
+- Language: Python
+- Created: 2023-06-20
+- Last commit: 2026-12-11
+- Homepage: https://mem0.ai
+
+## Skill Seekers
+- Page: https://drcintas.github.io/forkable/tools/skill-seekers/
+- Repository: https://github.com/yusufkaraaslan/Skill_Seekers
+- Use case: Agent memory and context
+- What it does: Converts docs sites, GitHub repos and PDFs into Claude skills automatically.
+- GitHub description: Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
+- Stars: 15483
+- Stars gained this week: 74
+- Average stars per day since launch: 37
+- License: MIT
+- Language: Python
+- Created: 2025-10-17
+- Last commit: 2026-12-07
+- Homepage: https://skillseekersweb.com/
+
+## Browser Use
+- Page: https://drcintas.github.io/forkable/tools/browser-use/
+- Repository: https://github.com/browser-use/browser-use
+- Use case: Browser and computer use
+- What it does: Make websites usable for AI agents: click, type and navigate in a real browser.
+- GitHub description: Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+- Stars: 123270
+- Stars gained this week: 455
+- Average stars per day since launch: 160
+- License: MIT
+- Language: Python
+- Created: 2024-10-31
+- Last commit: 2026-12-12
+- Homepage: https://browser-use.com
+
+## BrowserSkill
+- Page: https://drcintas.github.io/forkable/tools/browserskill/
+- Repository: https://github.com/Tencent/BrowserSkill
+- Use case: Browser and computer use
+- What it does: Lets agents use your real, logged-in browser without interrupting your work.
+- GitHub description: Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.
+- Stars: 11053
+- Stars gained this week: 113
+- Average stars per day since launch: 64
+- License: MIT
+- Language: TypeScript
+- Created: 2026-06-22
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## Cua
+- Page: https://drcintas.github.io/forkable/tools/cua/
+- Repository: https://github.com/trycua/cua
+- Use case: Browser and computer use
+- What it does: Open-source drivers and sandboxes for computer-use agents across operating systems.
+- GitHub description: Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+- Stars: 35523
+- Stars gained this week: 1312
+- Average stars per day since launch: 52
+- License: MIT
+- Language: Rust
+- Created: 2025-01-31
+- Last commit: 2026-12-12
+- Homepage: https://cua.ai
+
+## Moli
+- Page: https://drcintas.github.io/forkable/tools/moli/
+- Repository: https://github.com/lexmount/moli
+- Use case: Browser and computer use
+- What it does: A lightweight, fast headless browser for AI agents, built in Rust.
+- GitHub description: Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
+- Stars: 25121
+- Stars gained this week: 204
+- Average stars per day since launch: 203
+- License: Apache-2.0
+- Language: Rust
+- Created: 2026-08-10
+- Last commit: 2026-12-12
+- Homepage: https://browser.lexmount.com
+
+## ARTEMIS
+- Page: https://drcintas.github.io/forkable/tools/artemis/
+- Repository: https://github.com/google/artemis
+- Use case: Browser and computer use
+- What it does: Google's tool that turns plain instructions into reliable Android automation.
+- GitHub description: ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.
+- Stars: 18960
+- Stars gained this week: 531
+- Average stars per day since launch: 157
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-08-13
+- Last commit: 2026-10-01
+- Homepage: n/a
+
+## OmniGet
+- Page: https://drcintas.github.io/forkable/tools/omniget/
+- Repository: https://github.com/tonhowtf/omniget
+- Use case: Browser and computer use
+- What it does: Local MCP server that lets your coding agent use your own computer and logged-in accounts.
+- GitHub description: The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.
+- Stars: 14933
+- Stars gained this week: 78
+- Average stars per day since launch: 49
+- License: GPL-3.0
+- Language: Rust
+- Created: 2026-02-11
+- Last commit: 2026-12-09
+- Homepage: https://getomniget.com/
+
+## Skyvern
+- Page: https://drcintas.github.io/forkable/tools/skyvern/
+- Repository: https://github.com/Skyvern-AI/skyvern
+- Use case: Browser and computer use
+- What it does: Automate browser workflows with LLMs and computer vision instead of brittle selectors.
+- GitHub description: Automate browser based workflows with AI
+- Stars: 23659
+- Stars gained this week: 42
+- Average stars per day since launch: 23
+- License: AGPL-3.0
+- Language: Python
+- Created: 2024-02-28
+- Last commit: 2026-12-12
+- Homepage: https://www.skyvern.com
+
+## Manina
+- Page: https://drcintas.github.io/forkable/tools/manina/
+- Repository: https://github.com/onehumanbeing/esp32-iphone-agent
+- Use case: Browser and computer use
+- What it does: Let an AI model use a real iPhone through a cheap ESP32 board.
+- GitHub description: Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.
+- Stars: 6122
+- Stars gained this week: 224
+- Average stars per day since launch: 100
+- License: MIT
+- Language: Swift
+- Created: 2026-10-11
+- Last commit: 2026-12-11
+- Homepage: https://manina.ai/llm?ref=github
+
+## MCP Reference Servers
+- Page: https://drcintas.github.io/forkable/tools/mcp-reference-servers/
+- Repository: https://github.com/modelcontextprotocol/servers
+- Use case: MCP servers
+- What it does: The official reference MCP servers: filesystem, Git, fetch, memory and more.
+- GitHub description: Model Context Protocol Reference Servers
+- Stars: 92777
+- Stars gained this week: 217
+- Average stars per day since launch: 123
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2024-11-19
+- Last commit: 2026-12-11
+- Homepage: https://modelcontextprotocol.io
+
+## Playwright MCP
+- Page: https://drcintas.github.io/forkable/tools/playwright-mcp/
+- Repository: https://github.com/microsoft/playwright-mcp
+- Use case: MCP servers
+- What it does: Gives agents a real browser through Playwright.
+- GitHub description: Playwright MCP server
+- Stars: 40928
+- Stars gained this week: 364
+- Average stars per day since launch: 65
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2025-03-21
+- Last commit: 2026-12-11
+- Homepage: https://www.npmjs.com/package/@playwright/mcp
+
+## GitHub MCP Server
+- Page: https://drcintas.github.io/forkable/tools/github-mcp-server/
+- Repository: https://github.com/github/github-mcp-server
+- Use case: MCP servers
+- What it does: GitHub's official MCP server for issues, PRs and code search.
+- GitHub description: GitHub's official MCP Server
+- Stars: 35202
+- Stars gained this week: 206
+- Average stars per day since launch: 54
+- License: MIT
+- Language: Go
+- Created: 2025-03-04
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## FastMCP
+- Page: https://drcintas.github.io/forkable/tools/fastmcp/
+- Repository: https://github.com/PrefectHQ/fastmcp
+- Use case: MCP servers
+- What it does: The fast, Pythonic way to build MCP servers and clients.
+- GitHub description: 🚀 The fast, Pythonic way to build MCP servers and clients.
+- Stars: 28946
+- Stars gained this week: 81
+- Average stars per day since launch: 39
+- License: Apache-2.0
+- Language: Python
+- Created: 2024-11-30
+- Last commit: 2026-12-12
+- Homepage: https://gofastmcp.com
+
+## Apify MCP
+- Page: https://drcintas.github.io/forkable/tools/apify-mcp/
+- Repository: https://github.com/apify/apify-mcp-server
+- Use case: MCP servers
+- What it does: Lets agents pull data from social media, search engines, maps and e-commerce sites.
+- GitHub description: The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.
+- Stars: 20430
+- Stars gained this week: 1024
+- Average stars per day since launch: 29
+- License: MIT
+- Language: TypeScript
+- Created: 2025-01-02
+- Last commit: 2026-12-11
+- Homepage: https://mcp.apify.com
+
+## World Monitor
+- Page: https://drcintas.github.io/forkable/tools/world-monitor/
+- Repository: https://github.com/koala73/worldmonitor
+- Use case: MCP servers
+- What it does: Real-time global intelligence dashboard and MCP server for geopolitics and world events.
+- GitHub description: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+- Stars: 93064
+- Stars gained this week: 1372
+- Average stars per day since launch: 276
+- License: AGPL-3.0
+- Language: TypeScript
+- Created: 2026-01-08
+- Last commit: 2026-12-12
+- Homepage: https://www.worldmonitor.app
+
+## Wigolo
+- Page: https://drcintas.github.io/forkable/tools/wigolo/
+- Repository: https://github.com/KnockOutEZ/wigolo
+- Use case: MCP servers
+- What it does: Local-first search, fetch and crawl for your coding agent over MCP, with no API keys.
+- GitHub description: The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.
+- Stars: 5591
+- Stars gained this week: 15
+- Average stars per day since launch: 23
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2026-04-12
+- Last commit: 2026-12-12
+- Homepage: https://wigolo.app
+
+## Firecrawl
+- Page: https://drcintas.github.io/forkable/tools/firecrawl/
+- Repository: https://github.com/firecrawl/firecrawl
+- Use case: MCP servers
+- What it does: Turn any website into clean, LLM-ready data for your agents.
+- GitHub description: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- Stars: 219539
+- Stars gained this week: 2360
+- Average stars per day since launch: 226
+- License: AGPL-3.0
+- Language: TypeScript
+- Created: 2024-04-15
+- Last commit: 2026-12-12
+- Homepage: https://firecrawl.dev
+
+## Crawl4AI
+- Page: https://drcintas.github.io/forkable/tools/crawl4ai/
+- Repository: https://github.com/unclecode/crawl4ai
+- Use case: MCP servers
+- What it does: Web crawler and scraper that outputs LLM-ready Markdown.
+- GitHub description: Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
+- Stars: 88887
+- Stars gained this week: 347
+- Average stars per day since launch: 94
+- License: Apache-2.0
+- Language: Python
+- Created: 2024-05-09
+- Last commit: 2026-11-30
+- Homepage: https://crawl4ai.com/signin/?ref=github-about
+
+## Claude BugHunter
+- Page: https://drcintas.github.io/forkable/tools/claude-bughunter/
+- Repository: https://github.com/elementalsouls/Claude-BugHunter
+- Use case: Security and red team
+- What it does: A Claude Code skill bundle for authorized bug hunting and external red-team work.
+- GitHub description: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+- Stars: 37666
+- Stars gained this week: 2109
+- Average stars per day since launch: 171
+- License: MIT
+- Language: Python
+- Created: 2026-05-05
+- Last commit: 2026-12-12
+- Homepage: https://elementalsouls.github.io/Claude-BugHunter/
+
+## SkillSpector
+- Page: https://drcintas.github.io/forkable/tools/skillspector/
+- Repository: https://github.com/NVIDIA/SkillSpector
+- Use case: Security and red team
+- What it does: NVIDIA's scanner that checks agent skills for vulnerabilities, prompt injection and malicious patterns.
+- GitHub description: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
+- Stars: 29502
+- Stars gained this week: 636
+- Average stars per day since launch: 111
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-03-21
+- Last commit: 2026-12-11
+- Homepage: https://docs.nvidia.com/skills/scanning-agent-skills
+
+## Claude Red
+- Page: https://drcintas.github.io/forkable/tools/claude-red/
+- Repository: https://github.com/SnailSploit/Claude-Red
+- Use case: Security and red team
+- What it does: A curated library of offensive security skills for Claude.
+- GitHub description: claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+- Stars: 12081
+- Stars gained this week: 144
+- Average stars per day since launch: 43
+- License: MIT
+- Language: Python
+- Created: 2026-03-04
+- Last commit: 2026-11-17
+- Homepage: n/a
+
+## Open Code Review
+- Page: https://drcintas.github.io/forkable/tools/open-code-review/
+- Repository: https://github.com/alibaba/open-code-review
+- Use case: Security and red team
+- What it does: Alibaba's hybrid code review tool that mixes deterministic checks with AI.
+- GitHub description: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+- Stars: 59267
+- Stars gained this week: 904
+- Average stars per day since launch: 285
+- License: Apache-2.0
+- Language: Go
+- Created: 2026-05-18
+- Last commit: 2026-12-12
+- Homepage: https://open-codereview.ai
+
+## n8n
+- Page: https://drcintas.github.io/forkable/tools/n8n/
+- Repository: https://github.com/n8n-io/n8n
+- Use case: Build agents and automations
+- What it does: Fair-code workflow automation with AI nodes and hundreds of integrations.
+- GitHub description: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- Stars: 213894
+- Stars gained this week: 698
+- Average stars per day since launch: 78
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2019-06-22
+- Last commit: 2026-12-12
+- Homepage: https://n8n.io
+
+## Dify
+- Page: https://drcintas.github.io/forkable/tools/dify/
+- Repository: https://github.com/langgenius/dify
+- Use case: Build agents and automations
+- What it does: Build agent workflows and RAG pipelines visually, then self-host them.
+- GitHub description: Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
+- Stars: 162878
+- Stars gained this week: 411
+- Average stars per day since launch: 122
+- License: not a standard SPDX license (check the repo)
+- Language: Python
+- Created: 2023-04-12
+- Last commit: 2026-12-12
+- Homepage: https://dify.ai
+
+## LangGraph
+- Page: https://drcintas.github.io/forkable/tools/langgraph/
+- Repository: https://github.com/langchain-ai/langgraph
+- Use case: Build agents and automations
+- What it does: Build agents as graphs with state, loops and human checkpoints.
+- GitHub description: Build resilient agents.
+- Stars: 46211
+- Stars gained this week: 330
+- Average stars per day since launch: 38
+- License: MIT
+- Language: Python
+- Created: 2023-08-09
+- Last commit: 2026-12-12
+- Homepage: https://docs.langchain.com/oss/python/langgraph/
+
+## CrewAI
+- Page: https://drcintas.github.io/forkable/tools/crewai/
+- Repository: https://github.com/crewAIInc/crewAI
+- Use case: Build agents and automations
+- What it does: Give agents roles and goals and let the crew work through tasks.
+- GitHub description: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
+- Stars: 61768
+- Stars gained this week: 221
+- Average stars per day since launch: 54
+- License: MIT
+- Language: Python
+- Created: 2023-10-27
+- Last commit: 2026-12-12
+- Homepage: https://crewai.com
+
+## Pydantic AI
+- Page: https://drcintas.github.io/forkable/tools/pydantic-ai/
+- Repository: https://github.com/pydantic/pydantic-ai
+- Use case: Build agents and automations
+- What it does: Type-safe agent framework from the Pydantic team.
+- GitHub description: How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.
+- Stars: 21659
+- Stars gained this week: 111
+- Average stars per day since launch: 24
+- License: MIT
+- Language: Python
+- Created: 2024-06-21
+- Last commit: 2026-12-12
+- Homepage: https://pydantic.dev/pydantic-ai
+
+## smolagents
+- Page: https://drcintas.github.io/forkable/tools/smolagents/
+- Repository: https://github.com/huggingface/smolagents
+- Use case: Build agents and automations
+- What it does: Hugging Face's tiny agent library where agents think in code.
+- GitHub description: 🤗 smolagents: a barebones library for agents that think in code.
+- Stars: 30780
+- Stars gained this week: 105
+- Average stars per day since launch: 42
+- License: Apache-2.0
+- Language: Python
+- Created: 2024-12-05
+- Last commit: 2026-12-11
+- Homepage: https://huggingface.co/docs/smolagents
+
+## Mastra
+- Page: https://drcintas.github.io/forkable/tools/mastra/
+- Repository: https://github.com/mastra-ai/mastra
+- Use case: Build agents and automations
+- What it does: TypeScript framework for agents, workflows and RAG.
+- GitHub description: Mastra is the modern TypeScript framework for AI-powered applications and agents.
+- Stars: 30153
+- Stars gained this week: 128
+- Average stars per day since launch: 35
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2024-08-06
+- Last commit: 2026-12-12
+- Homepage: https://mastra.ai
+
+## Activepieces
+- Page: https://drcintas.github.io/forkable/tools/activepieces/
+- Repository: https://github.com/activepieces/activepieces
+- Use case: Build agents and automations
+- What it does: Open-source Zapier alternative with AI agents and MCP support.
+- GitHub description: AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
+- Stars: 26034
+- Stars gained this week: 134
+- Average stars per day since launch: 18
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2022-12-03
+- Last commit: 2026-12-11
+- Homepage: https://www.activepieces.com
+
+## n8n Templates
+- Page: https://drcintas.github.io/forkable/tools/n8n-templates/
+- Repository: https://github.com/enescingoz/awesome-n8n-templates
+- Use case: Build agents and automations
+- What it does: Free, ready-to-use n8n workflows for Gmail, Slack, Telegram, WhatsApp and more.
+- GitHub description: 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.
+- Stars: 26787
+- Stars gained this week: 89
+- Average stars per day since launch: 46
+- License: not a standard SPDX license (check the repo)
+- Language: n/a
+- Created: 2025-05-08
+- Last commit: 2026-09-12
+- Homepage: https://n8n.partnerlinks.io/h1pwwf5m4toe
+
+## RAGFlow
+- Page: https://drcintas.github.io/forkable/tools/ragflow/
+- Repository: https://github.com/infiniflow/ragflow
+- Use case: Build agents and automations
+- What it does: RAG engine with deep document understanding for messy PDFs and scans.
+- GitHub description: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+- Stars: 95458
+- Stars gained this week: 263
+- Average stars per day since launch: 87
+- License: Apache-2.0
+- Language: Go
+- Created: 2023-12-12
+- Last commit: 2026-12-12
+- Homepage: https://ragflow.io
+
+## Ollama
+- Page: https://drcintas.github.io/forkable/tools/ollama/
+- Repository: https://github.com/ollama/ollama
+- Use case: Run AI locally
+- What it does: One command to download and run open models on your own machine.
+- GitHub description: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- Stars: 189911
+- Stars gained this week: 979
+- Average stars per day since launch: 150
+- License: MIT
+- Language: Go
+- Created: 2023-06-26
+- Last commit: 2026-12-11
+- Homepage: https://ollama.com
+
+## llama.cpp
+- Page: https://drcintas.github.io/forkable/tools/llama-cpp/
+- Repository: https://github.com/ggml-org/llama.cpp
+- Use case: Run AI locally
+- What it does: The C/C++ engine behind most local LLM apps.
+- GitHub description: LLM inference in C/C++
+- Stars: 138848
+- Stars gained this week: 1277
+- Average stars per day since launch: 101
+- License: MIT
+- Language: C++
+- Created: 2023-03-10
+- Last commit: 2026-12-12
+- Homepage: https://llama.app
+
+## vLLM
+- Page: https://drcintas.github.io/forkable/tools/vllm/
+- Repository: https://github.com/vllm-project/vllm
+- Use case: Run AI locally
+- What it does: High-throughput serving engine for LLMs.
+- GitHub description: A high-throughput and memory-efficient inference and serving engine for LLMs
+- Stars: 98678
+- Stars gained this week: 409
+- Average stars per day since launch: 70
+- License: Apache-2.0
+- Language: Python
+- Created: 2023-02-09
+- Last commit: 2026-12-12
+- Homepage: https://vllm.ai
+
+## Open WebUI
+- Page: https://drcintas.github.io/forkable/tools/open-webui/
+- Repository: https://github.com/open-webui/open-webui
+- Use case: Run AI locally
+- What it does: Self-hosted ChatGPT-style interface for Ollama and any OpenAI-compatible API.
+- GitHub description: User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
+- Stars: 160861
+- Stars gained this week: 553
+- Average stars per day since launch: 138
+- License: not a standard SPDX license (check the repo)
+- Language: Svelte
+- Created: 2023-10-06
+- Last commit: 2026-12-12
+- Homepage: https://openwebui.com
+
+## Jan
+- Page: https://drcintas.github.io/forkable/tools/jan/
+- Repository: https://github.com/janhq/jan
+- Use case: Run AI locally
+- What it does: Desktop app that runs models fully offline.
+- GitHub description: Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
+- Stars: 46617
+- Stars gained this week: 158
+- Average stars per day since launch: 38
+- License: not a standard SPDX license (check the repo)
+- Language: Rust
+- Created: 2023-08-17
+- Last commit: 2026-11-23
+- Homepage: https://jan.ai/
+
+## Magnitude
+- Page: https://drcintas.github.io/forkable/tools/magnitude/
+- Repository: https://github.com/magnitudedev/magnitude
+- Use case: Run AI locally
+- What it does: Inference engine that spreads a model across GPU, RAM and SSD so it runs on everyday hardware.
+- GitHub description: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- Stars: 17745
+- Stars gained this week: 7587
+- Average stars per day since launch: 97
+- License: Apache-2.0
+- Language: Rust
+- Created: 2026-06-12
+- Last commit: 2026-12-12
+- Homepage: https://magnitude.dev
+
+## Unsloth
+- Page: https://drcintas.github.io/forkable/tools/unsloth/
+- Repository: https://github.com/unslothai/unsloth
+- Use case: Run AI locally
+- What it does: Fine-tune open models faster and with much less GPU memory.
+- GitHub description: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- Stars: 83484
+- Stars gained this week: 2539
+- Average stars per day since launch: 75
+- License: Apache-2.0
+- Language: Python
+- Created: 2023-11-29
+- Last commit: 2026-12-12
+- Homepage: https://unsloth.ai
+
+## gpt-oss
+- Page: https://drcintas.github.io/forkable/tools/gpt-oss/
+- Repository: https://github.com/openai/gpt-oss
+- Use case: Run AI locally
+- What it does: OpenAI's open-weight reasoning models.
+- GitHub description: gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI
+- Stars: 20601
+- Stars gained this week: 12
+- Average stars per day since launch: 38
+- License: Apache-2.0
+- Language: Python
+- Created: 2025-06-23
+- Last commit: 2026-10-29
+- Homepage: https://openai.com/open-models
+
+## Qwen3
+- Page: https://drcintas.github.io/forkable/tools/qwen3/
+- Repository: https://github.com/QwenLM/Qwen3
+- Use case: Run AI locally
+- What it does: Alibaba's family of open models, from tiny to very large.
+- GitHub description: Qwen3 is the large language model series developed by Qwen team, Alibaba Cloud.
+- Stars: 27808
+- Stars gained this week: 13
+- Average stars per day since launch: 27
+- License: not a standard SPDX license (check the repo)
+- Language: Python
+- Created: 2024-02-05
+- Last commit: 2026-01-09
+- Homepage: n/a
+
+## DeepSeek-V3
+- Page: https://drcintas.github.io/forkable/tools/deepseek-v3/
+- Repository: https://github.com/deepseek-ai/DeepSeek-V3
+- Use case: Run AI locally
+- What it does: DeepSeek's open mixture-of-experts model.
+- GitHub description: n/a
+- Stars: 105017
+- Stars gained this week: 46
+- Average stars per day since launch: 147
+- License: MIT
+- Language: Python
+- Created: 2024-12-26
+- Last commit: 2025-08-28
+- Homepage: n/a
+
+## ComfyUI
+- Page: https://drcintas.github.io/forkable/tools/comfyui/
+- Repository: https://github.com/Comfy-Org/ComfyUI
+- Use case: Image, voice and audio
+- What it does: Node-based studio for image and video models. The power user's choice.
+- GitHub description: The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
+- Stars: 150949
+- Stars gained this week: 859
+- Average stars per day since launch: 106
+- License: GPL-3.0
+- Language: Python
+- Created: 2023-01-17
+- Last commit: 2026-12-12
+- Homepage: https://www.comfy.org/
+
+## Whisper
+- Page: https://drcintas.github.io/forkable/tools/whisper/
+- Repository: https://github.com/openai/whisper
+- Use case: Image, voice and audio
+- What it does: OpenAI's speech recognition model for dozens of languages.
+- GitHub description: Robust Speech Recognition via Large-Scale Weak Supervision
+- Stars: 114565
+- Stars gained this week: 323
+- Average stars per day since launch: 74
+- License: MIT
+- Language: Python
+- Created: 2022-09-16
+- Last commit: 2026-08-31
+- Homepage: n/a
+
+## Chatterbox
+- Page: https://drcintas.github.io/forkable/tools/chatterbox/
+- Repository: https://github.com/resemble-ai/chatterbox
+- Use case: Image, voice and audio
+- What it does: Open text-to-speech with emotion control and voice cloning.
+- GitHub description: SoTA open-source TTS
+- Stars: 28684
+- Stars gained this week: 200
+- Average stars per day since launch: 48
+- License: MIT
+- Language: Python
+- Created: 2025-04-23
+- Last commit: 2026-11-04
+- Homepage: https://resemble-ai.github.io/chatterbox_demopage/
+
+## OmniVoice
+- Page: https://drcintas.github.io/forkable/tools/omnivoice/
+- Repository: https://github.com/k2-fsa/OmniVoice
+- Use case: Image, voice and audio
+- What it does: High-quality voice cloning text-to-speech for a huge range of languages.
+- GitHub description: High-Quality Voice Cloning TTS for 600+ Languages
+- Stars: 18038
+- Stars gained this week: 262
+- Average stars per day since launch: 71
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-03-31
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## Fish Speech
+- Page: https://drcintas.github.io/forkable/tools/fish-speech/
+- Repository: https://github.com/fishaudio/fish-speech
+- Use case: Image, voice and audio
+- What it does: Multilingual text-to-speech and voice cloning from a few seconds of audio.
+- GitHub description: SOTA Open Source TTS
+- Stars: 34120
+- Stars gained this week: 84
+- Average stars per day since launch: 29
+- License: not a standard SPDX license (check the repo)
+- Language: Python
+- Created: 2023-10-10
+- Last commit: 2026-12-07
+- Homepage: https://speech.fish.audio
+
+## Kokoro
+- Page: https://drcintas.github.io/forkable/tools/kokoro/
+- Repository: https://github.com/hexgrad/kokoro
+- Use case: Image, voice and audio
+- What it does: Small text-to-speech model that sounds far better than its size suggests.
+- GitHub description: https://hf.co/hexgrad/Kokoro-82M
+- Stars: 10746
+- Stars gained this week: 135
+- Average stars per day since launch: 15
+- License: Apache-2.0
+- Language: JavaScript
+- Created: 2025-01-10
+- Last commit: 2025-08-06
+- Homepage: n/a
+
+## PaddleOCR
+- Page: https://drcintas.github.io/forkable/tools/paddleocr/
+- Repository: https://github.com/PaddlePaddle/PaddleOCR
+- Use case: Image, voice and audio
+- What it does: Turn PDFs and images into structured data for AI.
+- GitHub description: Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
+- Stars: 94220
+- Stars gained this week: 379
+- Average stars per day since launch: 39
+- License: Apache-2.0
+- Language: Python
+- Created: 2020-05-08
+- Last commit: 2026-12-03
+- Homepage: https://www.paddleocr.com
+
+## Locally Uncensored
+- Page: https://drcintas.github.io/forkable/tools/locally-uncensored/
+- Repository: https://github.com/PurpleDoubleD/locally-uncensored
+- Use case: Image, voice and audio
+- What it does: All-in-one local AI studio: chat, image and video generation in one app.
+- GitHub description: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+- Stars: 8007
+- Stars gained this week: 3083
+- Average stars per day since launch: 31
+- License: AGPL-3.0
+- Language: TypeScript
+- Created: 2026-03-24
+- Last commit: 2026-12-11
+- Homepage: https://locallyuncensored.com
+
+## Anthropic Skills
+- Page: https://drcintas.github.io/forkable/tools/anthropic-skills/
+- Repository: https://github.com/anthropics/skills
+- Use case: Skill collections
+- What it does: Anthropic's official skills for Claude, plus the spec for writing your own.
+- GitHub description: Public repository for Agent Skills
+- Stars: 207165
+- Stars gained this week: 2451
+- Average stars per day since launch: 465
+- License: not a standard SPDX license (check the repo)
+- Language: Python
+- Created: 2025-09-22
+- Last commit: 2026-12-04
+- Homepage: n/a
+
+## Claude Plugins (Official)
+- Page: https://drcintas.github.io/forkable/tools/claude-plugins-official/
+- Repository: https://github.com/anthropics/claude-plugins-official
+- Use case: Skill collections
+- What it does: Anthropic's managed directory of high-quality Claude Code plugins.
+- GitHub description: Official, Anthropic-managed directory of high quality Claude Code Plugins.
+- Stars: 49667
+- Stars gained this week: 451
+- Average stars per day since launch: 129
+- License: Apache-2.0
+- Language: Python
+- Created: 2025-11-20
+- Last commit: 2026-12-12
+- Homepage: https://code.claude.com/docs/en/plugins
+
+## Awesome Agent Skills
+- Page: https://drcintas.github.io/forkable/tools/awesome-agent-skills/
+- Repository: https://github.com/VoltAgent/awesome-agent-skills
+- Use case: Skill collections
+- What it does: A curated collection of agent skills from official teams and the community.
+- GitHub description: A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
+- Stars: 38016
+- Stars gained this week: 186
+- Average stars per day since launch: 93
+- License: MIT
+- Language: n/a
+- Created: 2025-10-28
+- Last commit: 2026-12-11
+- Homepage: https://getdesign.md/design-md-pro
+
+## Awesome Claude Code
+- Page: https://drcintas.github.io/forkable/tools/awesome-claude-code/
+- Repository: https://github.com/hesreallyhim/awesome-claude-code
+- Use case: Skill collections
+- What it does: Hand-picked resources for Claude Code.
+- GitHub description: A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
+- Stars: 59886
+- Stars gained this week: 455
+- Average stars per day since launch: 100
+- License: not a standard SPDX license (check the repo)
+- Language: Python
+- Created: 2025-04-19
+- Last commit: 2026-12-12
+- Homepage: n/a
+
+## Claude Skills (Rezvani)
+- Page: https://drcintas.github.io/forkable/tools/claude-skills-rezvani/
+- Repository: https://github.com/alirezarezvani/claude-skills
+- Use case: Skill collections
+- What it does: A huge pack of Claude Code skills, agents and plugins.
+- GitHub description: 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
+- Stars: 31183
+- Stars gained this week: 240
+- Average stars per day since launch: 74
+- License: MIT
+- Language: Python
+- Created: 2025-10-19
+- Last commit: 2026-12-05
+- Homepage: https://alirezarezvani.medium.com/
+
+## Awesome Claude Skills
+- Page: https://drcintas.github.io/forkable/tools/awesome-claude-skills/
+- Repository: https://github.com/ComposioHQ/awesome-claude-skills
+- Use case: Skill collections
+- What it does: Curated list of Claude skills and resources.
+- GitHub description: A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
+- Stars: 81489
+- Stars gained this week: 440
+- Average stars per day since launch: 194
+- License: not a standard SPDX license (check the repo)
+- Language: Python
+- Created: 2025-10-17
+- Last commit: 2026-09-18
+- Homepage: n/a
+
+## Claude Code Templates
+- Page: https://drcintas.github.io/forkable/tools/claude-code-templates/
+- Repository: https://github.com/davila7/claude-code-templates
+- Use case: Skill collections
+- What it does: Registry and CLI for Claude Code agents, commands, skills, hooks and MCPs.
+- GitHub description: Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
+- Stars: 34967
+- Stars gained this week: 152
+- Average stars per day since launch: 66
+- License: MIT
+- Language: Python
+- Created: 2025-07-04
+- Last commit: 2026-12-12
+- Homepage: https://www.aitmpl.com
+
+## Agency Agents
+- Page: https://drcintas.github.io/forkable/tools/agency-agents/
+- Repository: https://github.com/msitarzewski/agency-agents
+- Use case: Skill collections
+- What it does: A full AI agency of specialist agents, from frontend to community management.
+- GitHub description: A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
+- Stars: 174278
+- Stars gained this week: 1029
+- Average stars per day since launch: 410
+- License: MIT
+- Language: Shell
+- Created: 2025-10-13
+- Last commit: 2026-12-03
+- Homepage: n/a
+
+## Agentic Awesome Skills
+- Page: https://drcintas.github.io/forkable/tools/agentic-awesome-skills/
+- Repository: https://github.com/sickn33/agentic-awesome-skills
+- Use case: Skill collections
+- What it does: Thousands of reusable skills for Claude Code, Codex, Cursor and Gemini CLI.
+- GitHub description: 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- Stars: 51364
+- Stars gained this week: 488
+- Average stars per day since launch: 155
+- License: MIT
+- Language: Python
+- Created: 2026-01-14
+- Last commit: 2026-12-12
+- Homepage: https://aaskills.tech/
+
+## Cursor Plugins
+- Page: https://drcintas.github.io/forkable/tools/cursor-plugins/
+- Repository: https://github.com/cursor/plugins
+- Use case: Skill collections
+- What it does: Cursor's plugin specification and official plugins.
+- GitHub description: Cursor plugin specification and official plugins
+- Stars: 23376
+- Stars gained this week: 1752
+- Average stars per day since launch: 72
+- License: not a standard SPDX license (check the repo)
+- Language: TypeScript
+- Created: 2026-01-23
+- Last commit: 2026-12-12
+- Homepage: n/a
+
+## Gemini Skills
+- Page: https://drcintas.github.io/forkable/tools/gemini-skills/
+- Repository: https://github.com/google-gemini/gemini-skills
+- Use case: Skill collections
+- What it does: Google's skills for the Gemini API and SDKs.
+- GitHub description: Skills for the Gemini API, SDK and model/agent interactions
+- Stars: 5275
+- Stars gained this week: 218
+- Average stars per day since launch: 17
+- License: Apache-2.0
+- Language: Python
+- Created: 2026-02-06
+- Last commit: 2026-12-10
+- Homepage: https://ai.google.dev/gemini-api/docs
+
+## OhMyGame
+- Page: https://drcintas.github.io/forkable/tools/ohmygame/
+- Repository: https://github.com/WhiteTowerAI/ohmygame
+- Use case: Skills for developers
+- What it does: An open-source studio for making games with AI, built for one-person studios.
+- GitHub description: The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.
+- Stars: 6201
+- Stars gained this week: 729
+- Average stars per day since launch: 50
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2026-08-11
+- Last commit: 2026-12-11
+- Homepage: https://ohmygame.ai/
+
+## Three.js Game Skills
+- Page: https://drcintas.github.io/forkable/tools/three-js-game-skills/
+- Repository: https://github.com/majidmanzarpour/threejs-game-skills
+- Use case: Skills for developers
+- What it does: Agent skills for building playable, polished Three.js browser games.
+- GitHub description: Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+- Stars: 3687
+- Stars gained this week: 255
+- Average stars per day since launch: 20
+- License: MIT
+- Language: Python
+- Created: 2026-06-14
+- Last commit: 2026-12-10
+- Homepage: n/a
+
+## Nightshift
+- Page: https://drcintas.github.io/forkable/tools/nightshift/
+- Repository: https://github.com/orwa-mahmoud/nightshift
+- Use case: Skills for developers
+- What it does: Brainstorm and agree on a plan with your agent, then let it run as an autonomous shift.
+- GitHub description: Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an autonomous shift with automatic recovery. Get reviewable results with a receipt for each item showing what changed, which checks ran, and what needs your attention. Available for Claude Code, Codex, and Cursor.
+- Stars: 609
+- Stars gained this week: -85
+- Average stars per day since launch: 4
+- License: MIT
+- Language: Shell
+- Created: 2026-07-14
+- Last commit: 2026-12-11
+- Homepage: https://nightshift.orwamahmoud.com
+
+## Reversa
+- Page: https://drcintas.github.io/forkable/tools/reversa/
+- Repository: https://github.com/sandeco/reversa
+- Use case: Skills for developers
+- What it does: Turn legacy systems into executable specs that coding agents can work from.
+- GitHub description: Transform legacy systems into executable specifications for AI coding agents
+- Stars: 2300
+- Stars gained this week: 70
+- Average stars per day since launch: 10
+- License: MIT
+- Language: JavaScript
+- Created: 2026-04-26
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## Gortex
+- Page: https://drcintas.github.io/forkable/tools/gortex/
+- Repository: https://github.com/zzet/gortex
+- Use case: Agent memory and context
+- What it does: A fast code-intelligence engine for agents and IDEs that understands many languages and repos at once.
+- GitHub description: High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d
+- Stars: 2912
+- Stars gained this week: 81
+- Average stars per day since launch: 12
+- License: Apache-2.0
+- Language: Go
+- Created: 2026-04-06
+- Last commit: 2026-12-12
+- Homepage: https://gortex.dev/
+
+## AutoRAG
+- Page: https://drcintas.github.io/forkable/tools/autorag/
+- Repository: https://github.com/Marker-Inc-Korea/AutoRAG
+- Use case: Personal AI agents
+- What it does: A personal librarian agent that answers questions about your files and keeps them organized.
+- GitHub description: Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
+- Stars: 6777
+- Stars gained this week: 249
+- Average stars per day since launch: 6
+- License: Apache-2.0
+- Language: TypeScript
+- Created: 2024-01-10
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## Happy
+- Page: https://drcintas.github.io/forkable/tools/happy/
+- Repository: https://github.com/slopus/happy
+- Use case: Coding agents and harnesses
+- What it does: Run Claude, Codex and Grok from one app, using the subscriptions you already pay for.
+- GitHub description: Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.
+- Stars: 25049
+- Stars gained this week: 66
+- Average stars per day since launch: 49
+- License: MIT
+- Language: Swift
+- Created: 2025-07-18
+- Last commit: 2026-12-12
+- Homepage: https://happy.engineering/
+
+## CodexBar
+- Page: https://drcintas.github.io/forkable/tools/codexbar/
+- Repository: https://github.com/steipete/CodexBar
+- Use case: Coding agents and harnesses
+- What it does: A menu bar app that shows your Codex and Claude Code usage.
+- GitHub description: Show usage stats for OpenAI Codex and Claude Code, without having to login.
+- Stars: 23697
+- Stars gained this week: 93
+- Average stars per day since launch: 61
+- License: MIT
+- Language: Swift
+- Created: 2025-11-16
+- Last commit: 2026-12-12
+- Homepage: https://codex.bar
+
+## Monty
+- Page: https://drcintas.github.io/forkable/tools/monty/
+- Repository: https://github.com/pydantic/monty
+- Use case: Build agents and automations
+- What it does: A secure Python sandbox, written in Rust, for running code that AI wrote.
+- GitHub description: A secure Python sandbox, written in Rust, for code written by AI.
+- Stars: 9301
+- Stars gained this week: 45
+- Average stars per day since launch: 7
+- License: MIT
+- Language: Rust
+- Created: 2023-05-28
+- Last commit: 2026-12-11
+- Homepage: https://pydantic.dev/docs/monty/
+
+## LLMs from Scratch
+- Page: https://drcintas.github.io/forkable/tools/llms-from-scratch/
+- Repository: https://github.com/rasbt/LLMs-from-scratch
+- Use case: Learn AI
+- What it does: Sebastian Raschka builds a ChatGPT-like model in PyTorch, step by step. Companion code to his book.
+- GitHub description: Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
+- Stars: 109853
+- Stars gained this week: 258
+- Average stars per day since launch: 89
+- License: not a standard SPDX license (check the repo)
+- Language: Jupyter Notebook
+- Created: 2023-07-23
+- Last commit: 2026-12-10
+- Homepage: https://amzn.to/4fqvn0D
+
+## Prompt Engineering Tutorial
+- Page: https://drcintas.github.io/forkable/tools/prompt-engineering-tutorial/
+- Repository: https://github.com/anthropics/prompt-eng-interactive-tutorial
+- Use case: Learn AI
+- What it does: Anthropic's interactive, hands-on course on writing better prompts.
+- GitHub description: Anthropic's Interactive Prompt Engineering Tutorial
+- Stars: 40447
+- Stars gained this week: 202
+- Average stars per day since launch: 41
+- License: not a standard SPDX license (check the repo)
+- Language: Jupyter Notebook
+- Created: 2024-04-02
+- Last commit: 2026-08-28
+- Homepage: n/a
+
+## AI for Beginners
+- Page: https://drcintas.github.io/forkable/tools/ai-for-beginners/
+- Repository: https://github.com/microsoft/AI-For-Beginners
+- Use case: Learn AI
+- What it does: Microsoft's free 12-week curriculum covering the basics of AI.
+- GitHub description: 12 Weeks, 24 Lessons, AI for All!
+- Stars: 71746
+- Stars gained this week: 163
+- Average stars per day since launch: 34
+- License: MIT
+- Language: Jupyter Notebook
+- Created: 2021-03-03
+- Last commit: 2026-12-12
+- Homepage: n/a
+
+## Hands-On LLMs
+- Page: https://drcintas.github.io/forkable/tools/hands-on-llms/
+- Repository: https://github.com/HandsOnLLM/Hands-On-Large-Language-Models
+- Use case: Learn AI
+- What it does: Code and notebooks for the O'Reilly book Hands-On Large Language Models.
+- GitHub description: Official code repo for the O'Reilly Book - "Hands-On Large Language Models"
+- Stars: 30652
+- Stars gained this week: 68
+- Average stars per day since launch: 34
+- License: Apache-2.0
+- Language: Jupyter Notebook
+- Created: 2024-06-28
+- Last commit: 2026-04-24
+- Homepage: https://www.llm-book.com/
+
+## AI Engineering
+- Page: https://drcintas.github.io/forkable/tools/ai-engineering/
+- Repository: https://github.com/chiphuyen/aie-book
+- Use case: Learn AI
+- What it does: Chip Huyen's resources for AI engineers, from her book AI Engineering.
+- GitHub description: [WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)
+- Stars: 18611
+- Stars gained this week: 99
+- Average stars per day since launch: 25
+- License: not a standard SPDX license (check the repo)
+- Language: Jupyter Notebook
+- Created: 2024-12-03
+- Last commit: 2026-07-03
+- Homepage: n/a
+
+## LLM Engineering
+- Page: https://drcintas.github.io/forkable/tools/llm-engineering/
+- Repository: https://github.com/ed-donner/llm_engineering
+- Use case: Learn AI
+- What it does: Code for Ed Donner's course on mastering LLM engineering.
+- GitHub description: Repo to accompany my mastering LLM engineering course
+- Stars: 8223
+- Stars gained this week: 75
+- Average stars per day since launch: 10
+- License: MIT
+- Language: Jupyter Notebook
+- Created: 2024-08-31
+- Last commit: 2026-12-11
+- Homepage: n/a
+
+## Gemini Cookbook
+- Page: https://drcintas.github.io/forkable/tools/gemini-cookbook/
+- Repository: https://github.com/google-gemini/cookbook
+- Use case: Learn AI
+- What it does: Google's examples and guides for building with the Gemini API.
+- GitHub description: Examples and guides for using the Gemini API
+- Stars: 18194
+- Stars gained this week: 69
+- Average stars per day since launch: 18
+- License: Apache-2.0
+- Language: Jupyter Notebook
+- Created: 2024-03-13
+- Last commit: 2026-12-11
+- Homepage: https://ai.google.dev/gemini-api/docs
+
+## Claude Cookbooks
+- Page: https://drcintas.github.io/forkable/tools/claude-cookbooks/
+- Repository: https://github.com/anthropics/claude-cookbooks
+- Use case: Learn AI
+- What it does: Anthropic's notebooks for building with Claude: tool use, RAG, agents and more.
+- GitHub description: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
+- Stars: 56150
+- Stars gained this week: 490
+- Average stars per day since launch: 46
+- License: MIT
+- Language: Jupyter Notebook
+- Created: 2023-08-15
+- Last commit: 2026-12-10
+- Homepage: n/a
+
+## MiniMind
+- Page: https://drcintas.github.io/forkable/tools/minimind/
+- Repository: https://github.com/jingyaogong/minimind
+- Use case: Learn AI
+- What it does: Train your own small LLM from scratch in about two hours.
+- GitHub description: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+- Stars: 76632
+- Stars gained this week: 977
+- Average stars per day since launch: 88
+- License: Apache-2.0
+- Language: Python
+- Created: 2024-07-27
+- Last commit: 2026-11-26
+- Homepage: https://jingyaogong.github.io/minimind
+
+## Segment Anything
+- Page: https://drcintas.github.io/forkable/tools/segment-anything/
+- Repository: https://github.com/facebookresearch/segment-anything
+- Use case: Image, voice and audio
+- What it does: Meta's model that cuts out any object in an image from a click or a box.
+- GitHub description: The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
+- Stars: 55244
+- Stars gained this week: 51
+- Average stars per day since launch: 41
+- License: Apache-2.0
+- Language: Jupyter Notebook
+- Created: 2023-03-23
+- Last commit: 2024-09-18
+- Homepage: n/a
