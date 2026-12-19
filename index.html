@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geeking AI: The best AI tools for every job, open source first</title>
+<meta name="description" content="Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.">
+<link rel="canonical" href="https://geeking.ai/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Geeking">
+<meta property="og:title" content="Geeking AI: The best AI tools for every job, open source first">
+<meta property="og:description" content="Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.">
+<meta property="og:url" content="https://geeking.ai/">
+<meta property="og:image" content="https://geeking.ai/og/geekingai.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="geekingAI: the best AI tools for every job, open source first">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://geeking.ai/og/geekingai.png?v=3">
+<meta name="twitter:site" content="@dr_cintas">
+<meta name="twitter:creator" content="@dr_cintas">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23d4ff3f%22%20stroke%3D%22%23111%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2217%22%20r%3D%224.7%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2217%22%20r%3D%224.7%22%2F%3E%3Cpath%20d%3D%22M14.7%2016c.8-.8%201.8-.8%202.6%200M5.4%2015.5%204.6%2011.5M26.6%2015.5l.8-4%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="alternate" type="text/plain" title="LLM-readable index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=1797714460945">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geeking.ai/#org","name":"Geeking","alternateName":["Geeking AI","geeking.ai"],"url":"https://geeking.ai/","logo":"https://geeking.ai/logo.png","description":"Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.","founder":{"@id":"https://geeking.ai/about/#author"},"sameAs":["https://github.com/DrCintas/forkable"]},{"@type":"Person","@id":"https://geeking.ai/about/#author","name":"Dr. Alvaro Cintas","url":"https://geeking.ai/about/","jobTitle":"Professor","description":"Professor with a PhD in Computer Science & Engineering. Writes the Simplifying AI newsletter.","sameAs":["https://x.com/dr_cintas","https://www.simplifyingai.co/"]},{"@type":"WebSite","@id":"https://geeking.ai/#website","url":"https://geeking.ai/","name":"Geeking","alternateName":["Geeking AI","geeking.ai"],"description":"Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.","publisher":{"@id":"https://geeking.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://geeking.ai/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"ItemList","name":"Top 10 open-source AI tools this week","itemListElement":[{"@type":"ListItem","position":1,"url":"https://geeking.ai/tools/orca/","name":"Orca"},{"@type":"ListItem","position":2,"url":"https://geeking.ai/tools/hyperframes/","name":"HyperFrames"},{"@type":"ListItem","position":3,"url":"https://github.com/BitterSecurity/Decepticon","name":"BitterSecurity/Decepticon"},{"@type":"ListItem","position":4,"url":"https://github.com/BaaRai/ARTEX","name":"BaaRai/ARTEX"},{"@type":"ListItem","position":5,"url":"https://geeking.ai/tools/matt-pococks-skills/","name":"Matt Pocock's Skills"},{"@type":"ListItem","position":6,"url":"https://geeking.ai/tools/ponytail/","name":"Ponytail"},{"@type":"ListItem","position":7,"url":"https://geeking.ai/tools/context-mode/","name":"Context Mode"},{"@type":"ListItem","position":8,"url":"https://github.com/hindsightai/hindsight","name":"hindsightai/hindsight"},{"@type":"ListItem","position":9,"url":"https://geeking.ai/tools/magnitude/","name":"Magnitude"},{"@type":"ListItem","position":10,"url":"https://geeking.ai/tools/archify/","name":"Archify"}]}]}</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" aria-label="Geeking home"><span class="mark" aria-hidden="true"><svg viewBox="2 8 28 16" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="17" r="4.7"/><circle cx="22" cy="17" r="4.7"/><path d="M14.7 16c.8-.8 1.8-.8 2.6 0M5.4 15.5 4.6 11.5M26.6 15.5l.8-4"/></g></svg></span><span class="logo-word">geekingAI</span></a>
+  <nav class="nav">
+    <div class="nav-links"><a href="/category/">Browse</a><a href="/alternatives/">Alternatives</a><a href="/#news">News</a><a href="/advertise/">Sponsor</a></div>
+    <button class="kbd-btn" type="button" data-open-search aria-label="Search"><span>Search</span><kbd>/</kbd></button>
+    <a class="btn small lime" href="/academy/"><span class="ac-e" aria-hidden="true">🎓 </span>Academy</a>
+  </nav>
+</header>
+<div class="ticker" aria-label="Live updates">
+  <span class="ticker-label"><span class="live-dot"></span>Live</span>
+  <div class="ticker-track"><div class="ticker-move" id="ticker"><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news own" href="https://www.simplifyingai.co/p/anthropic-launches-quick-write-for-claude" target="_blank" rel="noopener"><span class="tk-src">Simplifying AI</span>🎙️ Anthropic Launches Quick Write For Claude <small><time datetime="2026-12-18T16:07:49.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ <small><time datetime="2026-12-19T20:43:28.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? <small><time datetime="2026-12-19T20:05:57.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>OpenAI&#39;s AI agents took on more research decisions while humans lost track <small><time datetime="2026-12-19T18:46:58.000Z" data-ago></time></small></a><a class="tk tk-ad" href="/advertise/"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Your tool here</b>, seen by everyone who visits</a><a class="tk news" href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>The year AI got better, and the backlash got worse <small><time datetime="2026-12-19T15:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>OpenAI launches Skydive to let ChatGPT control computers via live video <small><time datetime="2026-12-19T14:30:32.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level <small><time datetime="2026-12-19T14:17:14.000Z" data-ago></time></small></a><a class="tk news" href="https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Of course AI can’t make GTA VI <small><time datetime="2026-12-19T14:00:00.000Z" data-ago></time></small></a><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news" href="https://www.theverge.com/tech/1059462/best-things-installer-2026" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Our favorite Installer things of 2026 <small><time datetime="2026-12-19T13:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>Celebrities Aren’t the Worst Part of the Border Control Data Exposures <small><time datetime="2026-12-19T13:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/dune-ai-weapons-warfare/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>The ‘Dune’ Universe Hates AI Weapons. We All Should <small><time datetime="2026-12-19T11:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse <small><time datetime="2026-12-18T23:43:27.000Z" data-ago></time></small></a><a class="tk tk-ad" href="/advertise/"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Your tool here</b>, seen by everyone who visits</a><a class="tk news" href="https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>Mom sues Google, says Gemini urged teen daughter to run away <small><time datetime="2026-12-18T21:59:31.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>Drone swarm talks like dolphins to hide military comms while hunting subs <small><time datetime="2026-12-18T17:59:32.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>Anthropic wants to solve biology. It needs scientists’ help. <small><time datetime="2026-12-18T17:00:22.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>A Kill Switch for AI Chips Is a Security Nightmare <small><time datetime="2026-12-18T16:00:00.000Z" data-ago></time></small></a><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news" href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener"><span class="tk-src">Google</span>Google’s 2026 year in review: Research breakthroughs for the agentic era <small><time datetime="2026-12-18T16:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener"><span class="tk-src">OpenAI</span>Staying in the loop: Measuring human oversight of agent-mediated AI research <small><time datetime="2026-12-18T11:30:00.000Z" data-ago></time></small></a><a class="tk news" href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener"><span class="tk-src">OpenAI</span>How we built Intelligent UI in ChatGPT <small><time datetime="2026-12-18T08:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener"><span class="tk-src">OpenAI</span>Introducing GPT-Live-1.2 with full-duplex video <small><time datetime="2026-12-18T08:00:00.000Z" data-ago></time></small></a></div></div>
+</div>
+<main>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-meta"><span class="pulse" title="Last refresh: 2026-12-19 21:07 UTC">Tracking AI tools and news 24/7</span></div>
+    <h1>The best AI tools for every job. <mark>Open source</mark> first.</h1>
+    <p class="sub">Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the best free, open-source ones trending right now.</p>
+    <div class="hero-nl">
+      <span class="tape">✉️ Free daily newsletter</span>
+      <h2 class="hero-nl-lead">Learn AI in 5 minutes a day.</h2>
+      <div class="nl-form inline">
+    <div class="nl-embed"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="ce95beb0-4063-4ea3-a93f-6f932a102a7e"></script></div>
+    <div class="nl-subbed" role="status">✓ You're subscribed. See you tomorrow!</div>
+    <a class="btn lime nl-fallback" href="https://www.simplifyingai.co/subscribe" target="_blank" rel="noopener">Subscribe free →</a>
+  </div>
+      <p class="hero-nl-proof">Join <b>39,000+</b> readers of <a href="https://www.simplifyingai.co/" target="_blank" rel="noopener">Simplifying AI</a> · Unsubscribe anytime</p>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="deck" id="deck" aria-label="This week's top 10">
+      <div class="deck-head"><span class="pulse">Top 10 this week</span><span class="deck-nav"><button type="button" data-deck="-1" aria-label="Previous">←</button><button type="button" data-deck="1" aria-label="Next">→</button></span></div>
+      <div class="deck-stage"><a class="dcard" href="/tools/orca/" data-pos="0" style="--c:#ff6a2b">
+          <span class="dcard-rank">#1</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/127256420?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">Orca</span><span class="dcard-repo">stablyai/orca</span></span></span>
+          <span class="dcard-gain"><b>+19,242</b><small>stars this week</small></span>
+          <span class="dcard-desc">Run a fleet of coding bots on the subscriptions you already pay for, like Claude Code and Codex.</span>
+          <span class="dcard-foot"><span class="sticker" style="--c:#141414">⌨️ Coding agents</span><span class="dcard-total">★ 196.5k total</span></span>
+        </a><a class="dcard" href="/tools/hyperframes/" data-pos="1" style="--c:#7c5cff">
+          <span class="dcard-rank">#2</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/65394575?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">HyperFrames</span><span class="dcard-repo">heygen-com/hyperframes</span></span></span>
+          <span class="dcard-gain"><b>+11,533</b><small>stars this week</small></span>
+          <span class="dcard-desc">HeyGen&#39;s open-source AI video editor: edit your own footage or create videos with Claude Code or Codex.</span>
+          <span class="dcard-foot"><span class="sticker" style="--c:#e5484d">🎬 Video</span><span class="dcard-total">★ 110.6k total</span></span>
+        </a><a class="dcard" href="https://github.com/BitterSecurity/Decepticon" data-pos="2" style="--c:#1fb36b" target="_blank" rel="noopener">
+          <span class="dcard-rank">#3</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/211282590?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">Decepticon</span><span class="dcard-repo">BitterSecurity/Decepticon</span></span></span>
+          <span class="dcard-gain"><b>+8,898</b><small>stars this week</small></span>
+          <span class="dcard-desc">Autonomous Hacking Agent for Red Team</span>
+          <span class="dcard-foot"><span class="sticker">🔥 Trending</span><span class="dcard-total">★ 20.5k total</span></span>
+        </a><a class="dcard" href="https://github.com/BaaRai/ARTEX" data-pos="x" style="--c:#0090ff" target="_blank" rel="noopener">
+          <span class="dcard-rank">#4</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/130491490?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">ARTEX</span><span class="dcard-repo">BaaRai/ARTEX</span></span></span>
+          <span class="dcard-gain"><b>+8,242</b><small>stars this week</small></span>
+          <span class="dcard-desc">ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</span>
+          <span class="dcard-foot"><span class="sticker">🔥 Trending</span><span class="dcard-total">★ 46.8k total</span></span>
+        </a><a class="dcard" href="/tools/matt-pococks-skills/" data-pos="x" style="--c:#d6409f">
+          <span class="dcard-rank">#5</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/28293365?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">Matt Pocock&#39;s Skills</span><span class="dcard-repo">mattpocock/skills</span></span></span>
+          <span class="dcard-gain"><b>+7,192</b><small>stars this week</small></span>
+          <span class="dcard-desc">Skills for real engineers, straight from Matt Pocock&#39;s own agents folder.</span>
+          <span class="dcard-foot"><span class="sticker" style="--c:#3e63dd">🛠️ Dev skills</span><span class="dcard-total">★ 352.9k total</span></span>
+        </a><a class="dcard" href="/tools/ponytail/" data-pos="x" style="--c:#d6a700">
+          <span class="dcard-rank">#6</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/137048761?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">Ponytail</span><span class="dcard-repo">DietrichGebert/ponytail</span></span></span>
+          <span class="dcard-gain"><b>+7,072</b><small>stars this week</small></span>
+          <span class="dcard-desc">Makes your agent think like the laziest senior dev in the room: the best code is code you never wrote.</span>
+          <span class="dcard-foot"><span class="sticker" style="--c:#3e63dd">🛠️ Dev skills</span><span class="dcard-total">★ 216.6k total</span></span>
+        </a><a class="dcard" href="/tools/context-mode/" data-pos="x" style="--c:#12a594">
+          <span class="dcard-rank">#7</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/6067714?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">Context Mode</span><span class="dcard-repo">mksglu/context-mode</span></span></span>
+          <span class="dcard-gain"><b>+6,346</b><small>stars this week</small></span>
+          <span class="dcard-desc">Keeps tool output out of your agent&#39;s context window to save tokens.</span>
+          <span class="dcard-foot"><span class="sticker" style="--c:#7c66dc">🗂️ Memory</span><span class="dcard-total">★ 42.8k total</span></span>
+        </a><a class="dcard" href="https://github.com/hindsightai/hindsight" data-pos="x" style="--c:#e5484d" target="_blank" rel="noopener">
+          <span class="dcard-rank">#8</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/255575677?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">hindsight</span><span class="dcard-repo">hindsightai/hindsight</span></span></span>
+          <span class="dcard-gain"><b>+5,110</b><small>stars this week</small></span>
+          <span class="dcard-desc">Hindsight: Agent Memory That Learns</span>
+          <span class="dcard-foot"><span class="sticker">🔥 Trending</span><span class="dcard-total">★ 75.1k total</span></span>
+        </a><a class="dcard" href="/tools/magnitude/" data-pos="x" style="--c:#3e63dd">
+          <span class="dcard-rank">#9</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/199500616?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">Magnitude</span><span class="dcard-repo">magnitudedev/magnitude</span></span></span>
+          <span class="dcard-gain"><b>+4,978</b><small>stars this week</small></span>
+          <span class="dcard-desc">Inference engine that spreads a model across GPU, RAM and SSD so it runs on everyday hardware.</span>
+          <span class="dcard-foot"><span class="sticker" style="--c:#4a4a4a">💻 Local AI</span><span class="dcard-total">★ 22.9k total</span></span>
+        </a><a class="dcard" href="/tools/archify/" data-pos="x" style="--c:#8e4ec6">
+          <span class="dcard-rank">#10</span>
+          <span class="dcard-top"><img class="av dcard-av" src="https://avatars.githubusercontent.com/u/53142663?v=4&amp;s=104" width="52" height="52" alt="" loading="lazy" decoding="async"><span><span class="dcard-name">Archify</span><span class="dcard-repo">tt-a1i/archify</span></span></span>
+          <span class="dcard-gain"><b>+4,421</b><small>stars this week</small></span>
+          <span class="dcard-desc">Turn any idea, plan or codebase into an interactive diagram or one-page answer.</span>
+          <span class="dcard-foot"><span class="sticker" style="--c:#8e4ec6">🎨 Design</span><span class="dcard-total">★ 112.4k total</span></span>
+        </a></div>
+      <div class="deck-dots"><button type="button" data-go="0" aria-label="Show #1" class="on"></button><button type="button" data-go="1" aria-label="Show #2"></button><button type="button" data-go="2" aria-label="Show #3"></button><button type="button" data-go="3" aria-label="Show #4"></button><button type="button" data-go="4" aria-label="Show #5"></button><button type="button" data-go="5" aria-label="Show #6"></button><button type="button" data-go="6" aria-label="Show #7"></button><button type="button" data-go="7" aria-label="Show #8"></button><button type="button" data-go="8" aria-label="Show #9"></button><button type="button" data-go="9" aria-label="Show #10"></button></div>
+    </div>
+    <div class="hero-strip">
+      <span><b data-count="143370">143,370</b> stars given to trending AI repos this week</span>
+      <span><b data-count="224">224</b> hand-picked tools</span>
+      <span><b data-count="85">85</b> AI repos trending</span>
+    </div>
+  </div>
+</section>
+
+<section class="sp-row" aria-label="Sponsors"><span class="sponsor-tag">Sponsors</span><div class="sp-tiles" style="--n:2"><a class="sp-tile" href="https://github.com/DrCintas/quantum-safe" rel="sponsored noopener" target="_blank"><img src="/sponsors/quantum-safe.svg" alt="" width="28" height="28" loading="lazy"><span><b>Quantum Safe</b><small>Post-quantum crypto for any codebase</small></span></a><a class="sp-tile sample" href="/advertise/"><i aria-hidden="true">+</i><span><b>Your tool here</b><small>Sponsor this spot →</small></span></a></div></section>
+<div class="duo">
+<section class="block lb-block" aria-label="Top 10 this week">
+  <div class="block-head" id="top10"><div><span class="tape hot">🔥 This week</span><h2 class="h2">Top 10 open-source AI tools</h2><p class="note">The projects everyone is trying right now, from GitHub Trending.</p></div><a class="more" href="/trending/">All 85 trending →</a></div>
+  <div class="lb" id="lb" data-mode="week">
+  <div class="lb-toggle" role="tablist"><button type="button" class="on" data-mode="week">Stars this week</button><button type="button" data-mode="total">All-time stars</button></div>
+  <ol><li style="--c:#141414;--w:1.000;--wt:0.557">
+      <a href="/tools/orca/">
+        <span class="lb-rank">1</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/127256420?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">Orca  <span class="sticker" style="--c:#141414">⌨️ Coding agents</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+19,242 ★" data-total="196.5k ★">+19,242 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#e5484d;--w:0.599;--wt:0.313">
+      <a href="/tools/hyperframes/">
+        <span class="lb-rank">2</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/65394575?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">HyperFrames  <span class="sticker" style="--c:#e5484d">🎬 Video</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+11,533 ★" data-total="110.6k ★">+11,533 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#111;--w:0.462;--wt:0.058">
+      <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">
+        <span class="lb-rank">3</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/211282590?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">Decepticon  <span class="sticker" style="--c:#999">Trending</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+8,898 ★" data-total="20.5k ★">+8,898 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#111;--w:0.428;--wt:0.132">
+      <a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener">
+        <span class="lb-rank">4</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/130491490?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">ARTEX  <span class="sticker" style="--c:#999">Trending</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+8,242 ★" data-total="46.8k ★">+8,242 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#3e63dd;--w:0.374;--wt:1.000">
+      <a href="/tools/matt-pococks-skills/">
+        <span class="lb-rank">5</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/28293365?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">Matt Pocock&#39;s Skills  <span class="sticker" style="--c:#3e63dd">🛠️ Dev skills</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+7,192 ★" data-total="352.9k ★">+7,192 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#3e63dd;--w:0.368;--wt:0.614">
+      <a href="/tools/ponytail/">
+        <span class="lb-rank">6</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/137048761?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">Ponytail  <span class="sticker" style="--c:#3e63dd">🛠️ Dev skills</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+7,072 ★" data-total="216.6k ★">+7,072 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#7c66dc;--w:0.330;--wt:0.121">
+      <a href="/tools/context-mode/">
+        <span class="lb-rank">7</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/6067714?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">Context Mode  <span class="sticker" style="--c:#7c66dc">🗂️ Memory</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+6,346 ★" data-total="42.8k ★">+6,346 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#111;--w:0.266;--wt:0.213">
+      <a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">
+        <span class="lb-rank">8</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/255575677?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">hindsight  <span class="sticker" style="--c:#999">Trending</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+5,110 ★" data-total="75.1k ★">+5,110 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#4a4a4a;--w:0.259;--wt:0.065">
+      <a href="/tools/magnitude/">
+        <span class="lb-rank">9</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/199500616?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">Magnitude  <span class="sticker" style="--c:#4a4a4a">💻 Local AI</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+4,978 ★" data-total="22.9k ★">+4,978 ★</span></span>
+        </span>
+        
+      </a></li><li style="--c:#8e4ec6;--w:0.230;--wt:0.318">
+      <a href="/tools/archify/">
+        <span class="lb-rank">10</span>
+        <img class="av" src="https://avatars.githubusercontent.com/u/53142663?v=4&amp;s=56" width="28" height="28" alt="" loading="lazy" decoding="async">
+        <span class="lb-body">
+          <span class="lb-name">Archify  <span class="sticker" style="--c:#8e4ec6">🎨 Design</span></span>
+          <span class="lb-bar"><span class="lb-fill"></span><span class="lb-val" data-week="+4,421 ★" data-total="112.4k ★">+4,421 ★</span></span>
+        </span>
+        
+      </a></li></ol>
+</div>
+</section>
+<section class="block nw-block" aria-label="AI news">
+  <div class="block-head" id="news"><div><span class="tape live"><span class="live-dot"></span>Live wire</span><h2 class="h2">AI news right now</h2><p class="note">Headlines from the labs and the press, every hour.</p></div></div>
+  <div class="newsroom">
+  <a class="nw-lead" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener"><span class="nw-tag">Top story</span><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>TechCrunch</span><time datetime="2026-12-19T20:43:28.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</span></a>
+  <ol class="nw-list"><li><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener"><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>TechCrunch</span><time datetime="2026-12-19T20:05:57.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</span></a></li><li><a href="https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/" target="_blank" rel="noopener"><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=the-decoder.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>The Decoder</span><time datetime="2026-12-19T18:46:58.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">OpenAI&#39;s AI agents took on more research decisions while humans lost track</span></a></li><li><a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener"><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=theverge.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>The Verge</span><time datetime="2026-12-19T15:00:00.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">The year AI got better, and the backlash got worse</span></a></li><li><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener"><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=the-decoder.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>The Decoder</span><time datetime="2026-12-19T14:30:32.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">OpenAI launches Skydive to let ChatGPT control computers via live video</span></a></li><li><a href="https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/" target="_blank" rel="noopener"><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=the-decoder.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>The Decoder</span><time datetime="2026-12-19T14:17:14.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level</span></a></li><li><a href="https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games" target="_blank" rel="noopener"><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=theverge.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>The Verge</span><time datetime="2026-12-19T14:00:00.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">Of course AI can’t make GTA VI</span></a></li><li><a href="https://www.theverge.com/tech/1059462/best-things-installer-2026" target="_blank" rel="noopener"><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=theverge.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>The Verge</span><time datetime="2026-12-19T13:00:00.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">Our favorite Installer things of 2026</span></a></li><li><a href="https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/" target="_blank" rel="noopener"><span class="nw-meta"><img class="fav" src="https://www.google.com/s2/favicons?domain=wired.com&amp;sz=64" width="18" height="18" alt="" loading="lazy"><span>Wired</span><time datetime="2026-12-19T13:00:00.000Z" data-ago>Dec 19, 2026</time></span><span class="nw-title">Celebrities Aren’t the Worst Part of the Border Control Data Exposures</span></a></li></ol>
+  </div>
+</section>
+</div>
+<section class="block" id="pick">
+  <div class="block-head"><div><span class="tape">Pick your job</span><h2 class="h2">What do you want AI to do for you?</h2></div></div>
+  <div class="goals" role="tablist">
+    <button type="button" class="goal on" data-goal="gems" style="--c:#111"><span class="goal-e">⭐</span><span>Show me the top picks</span></button>
+    <button type="button" class="goal" data-goal="marketing" style="--c:#ff6a2b"><span class="goal-e">📣</span><span>Market my product</span></button><button type="button" class="goal" data-goal="seo" style="--c:#1fb36b"><span class="goal-e">🔎</span><span>Rank on Google and in AI answers</span></button><button type="button" class="goal" data-goal="video" style="--c:#e5484d"><span class="goal-e">🎬</span><span>Make videos</span></button><button type="button" class="goal" data-goal="design" style="--c:#8e4ec6"><span class="goal-e">🎨</span><span>Design better interfaces</span></button><button type="button" class="goal" data-goal="writing" style="--c:#d6a700"><span class="goal-e">✍️</span><span>Write and present</span></button><button type="button" class="goal" data-goal="research" style="--c:#0090ff"><span class="goal-e">🧠</span><span>Research anything</span></button><button type="button" class="goal" data-goal="business" style="--c:#12a594"><span class="goal-e">💼</span><span>Run the business side</span></button><button type="button" class="goal" data-goal="assistants" style="--c:#f76b15"><span class="goal-e">🤖</span><span>Get a personal AI agent</span></button><button type="button" class="goal" data-goal="dev-skills" style="--c:#3e63dd"><span class="goal-e">🛠️</span><span>Make my coding agent better</span></button><button type="button" class="goal" data-goal="coding-agents" style="--c:#141414"><span class="goal-e">⌨️</span><span>Pick a coding agent</span></button><button type="button" class="goal" data-goal="memory" style="--c:#7c66dc"><span class="goal-e">🗂️</span><span>Give my agent memory</span></button><button type="button" class="goal" data-goal="browser-agents" style="--c:#0d74ce"><span class="goal-e">🖱️</span><span>Automate a browser or app</span></button><button type="button" class="goal" data-goal="mcp" style="--c:#2b9a66"><span class="goal-e">🔌</span><span>Connect my agent to tools</span></button><button type="button" class="goal" data-goal="security" style="--c:#cd2b31"><span class="goal-e">🛡️</span><span>Secure my code and agents</span></button><button type="button" class="goal" data-goal="build" style="--c:#5b5bd6"><span class="goal-e">🧩</span><span>Build my own agent or workflow</span></button><button type="button" class="goal" data-goal="local-ai" style="--c:#4a4a4a"><span class="goal-e">💻</span><span>Run AI on my own machine</span></button><button type="button" class="goal" data-goal="media-models" style="--c:#d6409f"><span class="goal-e">🎙️</span><span>Generate images or voices</span></button><button type="button" class="goal" data-goal="learn" style="--c:#0d9488"><span class="goal-e">🎓</span><span>Learn how AI works</span></button><button type="button" class="goal" data-goal="skill-libraries" style="--c:#946800"><span class="goal-e">📚</span><span>Browse huge skill libraries</span></button>
+  </div>
+  <div class="grid-bar">
+    <p id="grid-title" class="grid-title">⭐ Our top picks right now</p>
+    <div class="sorts" role="group" aria-label="Sort"><button type="button" class="on" data-sort="picks">⭐ Top picks</button><button type="button" data-sort="hot">🔥 Trending</button><button type="button" data-sort="new">✨ Newest</button></div>
+  </div>
+  <div id="grid-picks"></div>
+  <div class="grid" id="grid"><a class="card" href="/tools/marketing-skills/" style="--c:#ff6a2b">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/34802794?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Marketing Skills</span><span class="card-repo">coreyhaines31/marketingskills</span></div></div>
+  <p>Corey Haines&#39; marketing skills for Claude Code and other agents: CRO, copywriting, SEO, analytics and growth engineering.</p>
+  <span class="sticker" style="--c:#ff6a2b">📣 Marketing</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 67.2k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +1.3k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.5 12.0,19.3 18.0,17.5 24.0,16.1 30.0,13.9 36.0,13.3 42.0,11.5 48.0,11.0 54.0,9.1 60.0,7.2 66.0,5.7 72.0,4.5 78.0,3.2 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/claude-seo/" style="--c:#1fb36b">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/223140489?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Claude SEO</span><span class="card-repo">AgriciDaniel/claude-seo</span></div></div>
+  <p>A complete SEO skill for Claude Code with sub-agents for technical SEO, E-E-A-T, schema and AI search.</p>
+  <span class="sticker" style="--c:#1fb36b">🔎 SEO &amp; GEO</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 36.3k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +704/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.2 12.0,19.0 18.0,17.4 24.0,16.1 30.0,14.4 36.0,13.5 42.0,11.3 48.0,10.8 54.0,8.6 60.0,6.8 66.0,5.5 72.0,4.4 78.0,3.0 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/hyperframes/" style="--c:#e5484d">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/65394575?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">HyperFrames</span><span class="card-repo">heygen-com/hyperframes</span></div></div>
+  <p>HeyGen&#39;s open-source AI video editor: edit your own footage or create videos with Claude Code or Codex.</p>
+  <span class="sticker" style="--c:#e5484d">🎬 Video</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 110.6k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +11.5k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,21.4 12.0,21.0 18.0,20.3 24.0,19.7 30.0,19.0 36.0,18.7 42.0,18.0 48.0,15.5 54.0,11.8 60.0,7.5 66.0,4.8 72.0,3.3 78.0,2.6 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/open-design/" style="--c:#8e4ec6">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/263625318?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Open Design</span><span class="card-repo">nexu-io/open-design</span></div></div>
+  <p>Local-first collaborative AI design workspace for motion, prototypes and websites.</p>
+  <span class="sticker" style="--c:#8e4ec6">🎨 Design</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 112.8k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +753/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.4 12.0,19.2 18.0,17.6 24.0,15.9 30.0,13.7 36.0,12.9 42.0,11.1 48.0,10.7 54.0,9.1 60.0,7.6 66.0,5.9 72.0,4.5 78.0,3.1 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/humanizer/" style="--c:#d6a700">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/1672?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Humanizer</span><span class="card-repo">blader/humanizer</span></div></div>
+  <p>Agent skill that removes the tell-tale signs of AI-generated writing.</p>
+  <span class="sticker" style="--c:#d6a700">✍️ Writing</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 82.5k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +2.6k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.6 12.0,19.7 18.0,18.2 24.0,16.8 30.0,14.7 36.0,13.9 42.0,12.0 48.0,11.4 54.0,9.2 60.0,7.3 66.0,5.9 72.0,4.6 78.0,3.3 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/last30days/" style="--c:#0090ff">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/455140?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">last30days</span><span class="card-repo">mvanhorn/last30days-skill</span></div></div>
+  <p>Researches any topic across Reddit, X, YouTube, TikTok and more, then sums up what people said in the last 30 days.</p>
+  <span class="sticker" style="--c:#0090ff">🧠 Research</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 85.9k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +2.1k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.5 12.0,19.0 18.0,16.9 24.0,15.2 30.0,13.0 36.0,12.2 42.0,10.5 48.0,9.9 54.0,8.2 60.0,6.6 66.0,5.3 72.0,4.1 78.0,3.0 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/openoutreach/" style="--c:#12a594">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/3613943?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">OpenOutreach</span><span class="card-repo">eracle/OpenOutreach</span></div></div>
+  <p>AI agent for B2B lead generation: describe your product and it finds the people who fit.</p>
+  <span class="sticker" style="--c:#12a594">💼 Business</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 4.1k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +61/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.0 12.0,18.4 18.0,16.7 24.0,15.6 30.0,13.8 36.0,12.9 42.0,11.5 48.0,11.0 54.0,9.4 60.0,7.1 66.0,5.6 72.0,4.8 78.0,3.4 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/nod/" style="--c:#f76b15">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/45487711?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">nod</span><span class="card-repo">n8n-io/nod</span></div></div>
+  <p>n8n&#39;s open-source personal agent with its own computer: it chases invoices, preps calls and cancels things.</p>
+  <span class="sticker" style="--c:#f76b15">🤖 Assistants</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 7.8k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +321/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.0 12.0,18.4 18.0,15.7 24.0,13.9 30.0,11.8 36.0,11.2 42.0,9.2 48.0,8.9 54.0,7.5 60.0,6.5 66.0,5.4 72.0,4.2 78.0,2.9 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/superpowers/" style="--c:#3e63dd">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/45416?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Superpowers</span><span class="card-repo">obra/superpowers</span></div></div>
+  <p>Skills that make Claude Code plan, test and debug like a disciplined engineer.</p>
+  <span class="sticker" style="--c:#3e63dd">🛠️ Dev skills</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 340.9k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +4k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.5 12.0,19.4 18.0,17.8 24.0,16.6 30.0,14.8 36.0,14.2 42.0,12.6 48.0,12.1 54.0,10.2 60.0,8.3 66.0,6.4 72.0,4.9 78.0,3.2 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/claude-mem/" style="--c:#7c66dc">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/683968?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">claude-mem</span><span class="card-repo">thedotmack/claude-mem</span></div></div>
+  <p>Persistent memory across sessions: records what your agent does and feeds back the useful parts.</p>
+  <span class="sticker" style="--c:#7c66dc">🗂️ Memory</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 123.5k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +750/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.3 12.0,19.0 18.0,17.5 24.0,16.4 30.0,14.0 36.0,13.3 42.0,11.4 48.0,10.9 54.0,9.0 60.0,7.4 66.0,5.8 72.0,4.6 78.0,3.3 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/claude-bughunter/" style="--c:#cd2b31">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/49252733?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Claude BugHunter</span><span class="card-repo">elementalsouls/Claude-BugHunter</span></div></div>
+  <p>A Claude Code skill bundle for authorized bug hunting and external red-team work.</p>
+  <span class="sticker" style="--c:#cd2b31">🛡️ Security</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 39.7k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +1.8k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.6 12.0,19.1 18.0,16.8 24.0,15.4 30.0,13.3 36.0,12.7 42.0,10.9 48.0,10.3 54.0,8.5 60.0,6.8 66.0,5.4 72.0,4.3 78.0,3.0 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/llms-from-scratch/" style="--c:#0d9488">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/5618407?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">LLMs from Scratch</span><span class="card-repo">rasbt/LLMs-from-scratch</span></div></div>
+  <p>Sebastian Raschka builds a ChatGPT-like model in PyTorch, step by step. Companion code to his book.</p>
+  <span class="sticker" style="--c:#0d9488">🎓 Learn</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 110.2k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +313/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.8 12.0,19.5 18.0,18.1 24.0,16.8 30.0,15.3 36.0,14.3 42.0,12.2 48.0,11.7 54.0,9.7 60.0,7.9 66.0,6.4 72.0,4.7 78.0,3.0 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/marketing-engineering-skills/" style="--c:#ff6a2b">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/239315082?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Marketing Engineering Skills</span><span class="card-repo">Ryze-AI-Adgent/marketing-engineering-skills</span></div></div>
+  <p>Free marketing skills for Claude Code and claude.ai covering Google Ads, Meta Ads, SEO and more.</p>
+  <span class="sticker" style="--c:#ff6a2b">📣 Marketing</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 10k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +707/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,19.4 12.0,17.8 18.0,17.5 24.0,17.2 30.0,17.1 36.0,17.1 42.0,17.1 48.0,17.0 54.0,16.7 60.0,14.2 66.0,10.3 72.0,8.2 78.0,5.6 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/geo-seo-claude/" style="--c:#1fb36b">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/13802400?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">GEO SEO Claude</span><span class="card-repo">zubair-trabzada/geo-seo-claude</span></div></div>
+  <p>GEO-first SEO for Claude Code: scores how citable your pages are for AI search and fixes what&#39;s missing.</p>
+  <span class="sticker" style="--c:#1fb36b">🔎 SEO &amp; GEO</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 12.4k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +122/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,19.6 12.0,18.7 18.0,17.5 24.0,16.8 30.0,14.5 36.0,13.5 42.0,11.6 48.0,10.9 54.0,8.3 60.0,6.5 66.0,4.8 72.0,3.5 78.0,2.8 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/openmontage/" style="--c:#e5484d">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/332268629?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">OpenMontage</span><span class="card-repo">OpenMontageInc/OpenMontage</span></div></div>
+  <p>An agentic video production system with ready-made pipelines and a big toolbox of agent skills.</p>
+  <span class="sticker" style="--c:#e5484d">🎬 Video</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 89.7k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +2.5k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,21.0 12.0,20.2 18.0,18.8 24.0,17.7 30.0,16.2 36.0,15.7 42.0,14.5 48.0,14.1 54.0,12.7 60.0,7.6 66.0,5.4 72.0,4.1 78.0,3.1 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/diagram-design/" style="--c:#8e4ec6">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/50469282?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Diagram Design</span><span class="card-repo">cathrynlavery/diagram-design</span></div></div>
+  <p>Editorial-quality diagrams from Claude Code, Codex, Copilot and Cursor.</p>
+  <span class="sticker" style="--c:#8e4ec6">🎨 Design</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 83k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +1.3k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.0 12.0,18.1 18.0,15.1 24.0,13.3 30.0,11.6 36.0,10.9 42.0,9.4 48.0,8.9 54.0,7.3 60.0,6.0 66.0,4.8 72.0,3.8 78.0,2.8 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/avoid-ai-writing/" style="--c:#d6a700">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/120674402?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Avoid AI Writing</span><span class="card-repo">conorbronsdon/avoid-ai-writing</span></div></div>
+  <p>Audits and rewrites text to strip AI writing patterns.</p>
+  <span class="sticker" style="--c:#d6a700">✍️ Writing</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 6.8k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +131/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.3 12.0,19.4 18.0,18.0 24.0,16.7 30.0,14.2 36.0,13.2 42.0,11.3 48.0,10.9 54.0,9.6 60.0,8.0 66.0,6.1 72.0,5.2 78.0,3.6 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/agent-reach/" style="--c:#0090ff">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/73925474?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Agent Reach</span><span class="card-repo">Panniantong/Agent-Reach</span></div></div>
+  <p>Gives your agent eyes on the whole internet: Twitter, Reddit, YouTube, GitHub and more.</p>
+  <span class="sticker" style="--c:#0090ff">🧠 Research</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 122.2k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +2.3k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,21.0 12.0,20.2 18.0,16.8 24.0,15.4 30.0,13.8 36.0,13.1 42.0,11.7 48.0,11.3 54.0,9.9 60.0,8.5 66.0,5.4 72.0,4.0 78.0,3.1 84.0,2.0"/></svg>
+</div>
+</a></div>
+  <div class="grid-more"><button class="btn" type="button" id="grid-more">Show more</button><a class="btn" id="grid-cat" href="/category/" hidden>Open the full list →</a></div>
+</section>
+
+<section class="block">
+  <div class="block-head"><div><span class="tape">Swap it</span><h2 class="h2">Open-source alternatives to the apps you pay for</h2></div><a class="more" href="/alternatives/">See all 13 →</a></div>
+  <div class="swaps"><a href="/alternatives/claude-code/"><img class="app-logo" src="/logos/claude-code.svg" width="42" height="42" style="width:42px;height:42px;padding:5px" alt="Claude Code logo" loading="lazy"><span><b>Claude Code</b><small>Try opencode</small></span></a><a href="/alternatives/cursor/"><img class="app-logo full" src="/logos/cursor.png" width="42" height="42" style="width:42px;height:42px" alt="Cursor logo" loading="lazy"><span><b>Cursor</b><small>Try Cline</small></span></a><a href="/alternatives/github-copilot/"><img class="app-logo" src="/logos/github-copilot.svg" width="42" height="42" style="width:42px;height:42px;padding:5px" alt="GitHub Copilot logo" loading="lazy"><span><b>GitHub Copilot</b><small>Try Kilo Code</small></span></a><a href="/alternatives/chatgpt/"><img class="app-logo full" src="/logos/chatgpt.png" width="42" height="42" style="width:42px;height:42px" alt="ChatGPT logo" loading="lazy"><span><b>ChatGPT</b><small>Try Jan</small></span></a><a href="/alternatives/notebooklm/"><img class="app-logo" src="/logos/notebooklm.png" width="42" height="42" style="width:42px;height:42px;padding:5px" alt="NotebookLM logo" loading="lazy"><span><b>NotebookLM</b><small>Try Open Notebook</small></span></a><a href="/alternatives/perplexity/"><img class="app-logo full" src="/logos/perplexity.png" width="42" height="42" style="width:42px;height:42px" alt="Perplexity logo" loading="lazy"><span><b>Perplexity</b><small>Try GPT Researcher</small></span></a><a href="/alternatives/zapier/"><img class="app-logo full" src="/logos/zapier.png" width="42" height="42" style="width:42px;height:42px" alt="Zapier logo" loading="lazy"><span><b>Zapier</b><small>Try Activepieces</small></span></a><a href="/alternatives/capcut/"><img class="app-logo full" src="/logos/capcut.png" width="42" height="42" style="width:42px;height:42px" alt="CapCut logo" loading="lazy"><span><b>CapCut</b><small>Try Concat</small></span></a><a href="/alternatives/opusclip/"><img class="app-logo full" src="/logos/opusclip.png" width="42" height="42" style="width:42px;height:42px" alt="OpusClip logo" loading="lazy"><span><b>OpusClip</b><small>Try AutoClip</small></span></a><a href="/alternatives/granola/"><img class="app-logo full" src="/logos/granola.png" width="42" height="42" style="width:42px;height:42px" alt="Granola logo" loading="lazy"><span><b>Granola</b><small>Try Yogurt</small></span></a><a href="/alternatives/elevenlabs/"><img class="app-logo full" src="/logos/elevenlabs.png" width="42" height="42" style="width:42px;height:42px" alt="ElevenLabs logo" loading="lazy"><span><b>ElevenLabs</b><small>Try OmniVoice</small></span></a><a href="/alternatives/lm-studio/"><img class="app-logo full" src="/logos/lm-studio.png" width="42" height="42" style="width:42px;height:42px" alt="LM Studio logo" loading="lazy"><span><b>LM Studio</b><small>Try Jan</small></span></a><a href="/alternatives/gamma/"><img class="app-logo" src="/logos/gamma.png" width="42" height="42" style="width:42px;height:42px;padding:5px" alt="Gamma logo" loading="lazy"><span><b>Gamma</b><small>Try GenOffice</small></span></a></div>
+</section>
+
+<section class="block split">
+  <div>
+    <div class="block-head"><div><span class="tape">Under 15k stars</span><h2 class="h2">Hidden gems</h2></div></div>
+    <ol class="mini"><li><a href="/tools/locally-uncensored/" style="--c:#d6409f"><img class="av" src="https://avatars.githubusercontent.com/u/224399100?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Locally Uncensored</b><small>All-in-one local AI studio: chat, image and video generation in one app.</small></span><em>+1.7k/wk</em></a></li><li><a href="/tools/gemini-skills/" style="--c:#946800"><img class="av" src="https://avatars.githubusercontent.com/u/161781182?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Gemini Skills</b><small>Google&#39;s skills for the Gemini API and SDKs.</small></span><em>+1.2k/wk</em></a></li><li><a href="/tools/open-seo-mcp-skills/" style="--c:#1fb36b"><img class="av" src="https://avatars.githubusercontent.com/u/239315082?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Open SEO MCP Skills</b><small>Claude skills for SEO audits, keyword research, rank tracking and AI referral analysis.</small></span><em>+1.1k/wk</em></a></li><li><a href="/tools/meng-tos-skills/" style="--c:#8e4ec6"><img class="av" src="https://avatars.githubusercontent.com/u/1065452?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Meng To&#39;s Skills</b><small>Agent skills for designers and builders from the creator of Design+Code.</small></span><em>+714/wk</em></a></li><li><a href="/tools/marketing-engineering-skills/" style="--c:#ff6a2b"><img class="av" src="https://avatars.githubusercontent.com/u/239315082?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Marketing Engineering Skills</b><small>Free marketing skills for Claude Code and claude.ai covering Google Ads, Meta Ads, SEO and more.</small></span><em>+707/wk</em></a></li><li><a href="/tools/ads-analytics-mcp/" style="--c:#ff6a2b"><img class="av" src="https://avatars.githubusercontent.com/u/231318361?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Ads + Analytics MCP</b><small>One MCP server for Google Ads, Meta Ads, Google Analytics 4 and Search Console.</small></span><em>+673/wk</em></a></li><li><a href="/tools/claude-red/" style="--c:#cd2b31"><img class="av" src="https://avatars.githubusercontent.com/u/95986478?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Claude Red</b><small>A curated library of offensive security skills for Claude.</small></span><em>+603/wk</em></a></li><li><a href="/tools/logo-design-skill/" style="--c:#8e4ec6"><img class="av" src="https://avatars.githubusercontent.com/u/119437067?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Logo Design Skill</b><small>Logo design for AI agents: principles, process and SVG output.</small></span><em>+476/wk</em></a></li></ol>
+  </div>
+  <div>
+    <div class="block-head"><div><span class="tape">Last 60 days</span><h2 class="h2">Brand new and taking off</h2></div></div>
+    <ol class="mini"><li><a href="/tools/unslop/" style="--c:#8e4ec6"><img class="av" src="https://avatars.githubusercontent.com/u/97800728?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Unslop</b><small>A Claude skill that turns vibecoded, AI-looking UI into a designed interface.</small></span><em>623/day</em></a></li><li><a href="/tools/yogurt/" style="--c:#12a594"><img class="av" src="https://avatars.githubusercontent.com/u/117952255?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Yogurt</b><small>Private AI meeting notes with no meeting bot. Everything stays on your computer.</small></span><em>131/day</em></a></li><li><a href="/tools/boring-marketing-skills/" style="--c:#ff6a2b"><img class="av" src="https://avatars.githubusercontent.com/u/212546731?v=4&amp;s=52" width="26" height="26" alt="" loading="lazy" decoding="async"><span><b>Boring Marketing Skills</b><small>Free marketing skills your agent actually executes: research, positioning, copy, landing pages, SEO, ads and email.</small></span><em>33/day</em></a></li></ol>
+  </div>
+</section>
+
+<section class="block agentbox">
+  <div><span class="tape">For your agent</span><h2 class="h2">Let your agent shop for tools</h2><p class="note">Paste this into Claude Code, Codex, Cursor or Gemini CLI. It reads our index and picks the right tool for the job.</p></div>
+  <div class="agent-line"><code id="agent-text">Use the Geeking index of AI tools to pick the right one for my task: https://geeking.ai/llms.txt</code><button class="btn small" data-copy="#agent-text" type="button">Copy</button></div>
+</section>
+<section class="block academy">
+  <div><span class="tape">🎓 Learn it with me</span><h2 class="h2">Want to actually build with these tools?</h2><p class="note">Build your first AI agent in 7 days. Then use it to save hours at your job and sell AI automations to businesses as a consultant.</p></div>
+  <a class="academy-card" href="/academy/"><span class="academy-name">The AI Operator</span><span class="academy-sub">My academy on Skool, taught by Dr. Alvaro Cintas</span><span class="btn lime">Join The AI Operator →</span></a>
+</section>
+
+<section class="block">
+  <div class="block-head"><div><span class="tape">Free stuff</span><h2 class="h2">Free AI tiers and deals</h2></div><a class="more" href="/free/">See all →</a></div>
+  <div class="grid three"><a class="card" href="https://aistudio.google.com/" target="_blank" rel="noopener" style="--c:#12a594"><div class="card-top"><div class="card-id"><span class="card-name">Google AI Studio</span><span class="card-repo">Free API tier</span></div></div><p>Try Gemini models in the browser and get an API key with a free, rate-limited tier.</p></a><a class="card" href="https://console.groq.com/" target="_blank" rel="noopener" style="--c:#12a594"><div class="card-top"><div class="card-id"><span class="card-name">Groq</span><span class="card-repo">Free API tier</span></div></div><p>Very fast inference for open models like Llama and Qwen, with a free tier for developers.</p></a><a class="card" href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" style="--c:#12a594"><div class="card-top"><div class="card-id"><span class="card-name">OpenRouter free models</span><span class="card-repo">Free models</span></div></div><p>One API for hundreds of models. Some are offered free, with rate limits.</p></a></div>
+</section>
+
+<section class="block">
+  <div class="block-head"><div><span class="tape">You probably know these</span><h2 class="h2">The essentials</h2><p class="note">The big, established projects. Still great, just not news.</p></div></div>
+  <div class="ess"><a href="/tools/opencode/"><img class="av" src="https://avatars.githubusercontent.com/u/66570915?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">opencode <small>★ 234.5k</small></a><a href="/tools/firecrawl/"><img class="av" src="https://avatars.githubusercontent.com/u/135057108?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Firecrawl <small>★ 222k</small></a><a href="/tools/n8n/"><img class="av" src="https://avatars.githubusercontent.com/u/45487711?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">n8n <small>★ 214.7k</small></a><a href="/tools/anthropic-skills/"><img class="av" src="https://avatars.githubusercontent.com/u/76263028?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Anthropic Skills <small>★ 209.8k</small></a><a href="/tools/ollama/"><img class="av" src="https://avatars.githubusercontent.com/u/151674099?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Ollama <small>★ 190.8k</small></a><a href="/tools/dify/"><img class="av" src="https://avatars.githubusercontent.com/u/127165244?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Dify <small>★ 163.3k</small></a><a href="/tools/open-webui/"><img class="av" src="https://avatars.githubusercontent.com/u/158137808?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Open WebUI <small>★ 161.5k</small></a><a href="/tools/comfyui/"><img class="av" src="https://avatars.githubusercontent.com/u/166579949?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">ComfyUI <small>★ 152.1k</small></a><a href="/tools/llama-cpp/"><img class="av" src="https://avatars.githubusercontent.com/u/134263123?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">llama.cpp <small>★ 139.9k</small></a><a href="/tools/codex-cli/"><img class="av" src="https://avatars.githubusercontent.com/u/14957082?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Codex CLI <small>★ 139.2k</small></a><a href="/tools/browser-use/"><img class="av" src="https://avatars.githubusercontent.com/u/192012301?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Browser Use <small>★ 123.9k</small></a><a href="/tools/whisper/"><img class="av" src="https://avatars.githubusercontent.com/u/14957082?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Whisper <small>★ 115.2k</small></a><a href="/tools/gemini-cli/"><img class="av" src="https://avatars.githubusercontent.com/u/161781182?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Gemini CLI <small>★ 110.1k</small></a><a href="/tools/deepseek-v3/"><img class="av" src="https://avatars.githubusercontent.com/u/148330874?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">DeepSeek-V3 <small>★ 105k</small></a><a href="/tools/vllm/"><img class="av" src="https://avatars.githubusercontent.com/u/136984999?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">vLLM <small>★ 99.2k</small></a><a href="/tools/openhands/"><img class="av" src="https://avatars.githubusercontent.com/u/225919603?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">OpenHands <small>★ 95.9k</small></a><a href="/tools/ragflow/"><img class="av" src="https://avatars.githubusercontent.com/u/69962740?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">RAGFlow <small>★ 95.7k</small></a><a href="/tools/paddleocr/"><img class="av" src="https://avatars.githubusercontent.com/u/23534030?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">PaddleOCR <small>★ 94.7k</small></a><a href="/tools/mcp-reference-servers/"><img class="av" src="https://avatars.githubusercontent.com/u/182288589?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">MCP Reference Servers <small>★ 93k</small></a><a href="/tools/unsloth/"><img class="av" src="https://avatars.githubusercontent.com/u/150920049?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Unsloth <small>★ 84.7k</small></a><a href="/tools/cline/"><img class="av" src="https://avatars.githubusercontent.com/u/184127137?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Cline <small>★ 72.2k</small></a><a href="/tools/mem0/"><img class="av" src="https://avatars.githubusercontent.com/u/137054526?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Mem0 <small>★ 70.7k</small></a><a href="/tools/crewai/"><img class="av" src="https://avatars.githubusercontent.com/u/170677839?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">CrewAI <small>★ 62.1k</small></a><a href="/tools/goose/"><img class="av" src="https://avatars.githubusercontent.com/u/271095942?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">goose <small>★ 57.9k</small></a><a href="/tools/segment-anything/"><img class="av" src="https://avatars.githubusercontent.com/u/16943930?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Segment Anything <small>★ 55.3k</small></a><a href="/tools/aider/"><img class="av" src="https://avatars.githubusercontent.com/u/172139148?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Aider <small>★ 50.5k</small></a><a href="/tools/jan/"><img class="av" src="https://avatars.githubusercontent.com/u/102363196?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Jan <small>★ 46.8k</small></a><a href="/tools/langgraph/"><img class="av" src="https://avatars.githubusercontent.com/u/126733545?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">LangGraph <small>★ 46.5k</small></a><a href="/tools/smolagents/"><img class="av" src="https://avatars.githubusercontent.com/u/25720743?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">smolagents <small>★ 30.9k</small></a><a href="/tools/mastra/"><img class="av" src="https://avatars.githubusercontent.com/u/149120496?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Mastra <small>★ 30.3k</small></a><a href="/tools/qwen3/"><img class="av" src="https://avatars.githubusercontent.com/u/141221163?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Qwen3 <small>★ 27.8k</small></a><a href="/tools/pydantic-ai/"><img class="av" src="https://avatars.githubusercontent.com/u/110818415?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">Pydantic AI <small>★ 21.8k</small></a><a href="/tools/gpt-oss/"><img class="av" src="https://avatars.githubusercontent.com/u/14957082?v=4&amp;s=40" width="20" height="20" alt="" loading="lazy" decoding="async">gpt-oss <small>★ 20.6k</small></a></div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-grid">
+    <div><a class="logo" href="/"><span class="mark" aria-hidden="true"><svg viewBox="2 8 28 16" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="17" r="4.7"/><circle cx="22" cy="17" r="4.7"/><path d="M14.7 16c.8-.8 1.8-.8 2.6 0M5.4 15.5 4.6 11.5M26.6 15.5l.8-4"/></g></svg></span><span class="logo-word">geekingAI</span></a>
+      <p>Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.</p>
+      <p class="fine">Made by <a href="https://x.com/dr_cintas" target="_blank" rel="noopener">Dr. Alvaro Cintas</a>. GitHub data refreshed Dec 19, 2026.</p></div>
+    <div><h3>Use cases</h3><a href="/category/marketing/">📣 Marketing</a><a href="/category/seo/">🔎 SEO &amp; GEO</a><a href="/category/video/">🎬 Video</a><a href="/category/design/">🎨 Design</a><a href="/category/writing/">✍️ Writing</a><a href="/category/research/">🧠 Research</a><a href="/category/business/">💼 Business</a><a href="/category/assistants/">🤖 Assistants</a><a href="/category/dev-skills/">🛠️ Dev skills</a><a href="/category/coding-agents/">⌨️ Coding agents</a></div>
+    <div><h3>&nbsp;</h3><a href="/category/memory/">🗂️ Memory</a><a href="/category/browser-agents/">🖱️ Computer use</a><a href="/category/mcp/">🔌 MCP</a><a href="/category/security/">🛡️ Security</a><a href="/category/build/">🧩 Build</a><a href="/category/local-ai/">💻 Local AI</a><a href="/category/media-models/">🎙️ Image &amp; voice</a><a href="/category/learn/">🎓 Learn</a><a href="/category/skill-libraries/">📚 Collections</a></div>
+    <div><h3>Site</h3><a href="/trending/">This week's top AI repos</a><a href="/alternatives/">Open-source alternatives</a><a href="/compare/">Comparisons</a><a href="/free/">Free AI tools</a><a href="/advertise/">Sponsor</a><a href="/academy/">Academy</a><a href="/submit/">Submit a tool</a><a href="/about/">About &amp; contact</a><a href="/llms.txt">llms.txt</a></div>
+  </div>
+</footer>
+<div class="palette" id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-label="Search tools">
+    <input id="pq" type="search" placeholder="Search 224 tools… try “seo”, “video”, “memory”" autocomplete="off">
+    <ul id="pr"></ul>
+    <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div>
+<script id="fk-data" type="application/json">{"base":"","v":1797714460945}</script>
+<script src="/app.js?v=1797714460945" defer></script>
+</body>
+</html>

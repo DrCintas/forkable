@@ -1,0 +1,411 @@
+# Geeking
+
+> Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.
+
+The best AI apps for each use case plus 224 hand-picked open-source AI tools, ordered by hand with the best first. GitHub data refreshed 2026-12-19. Full details: https://geeking.ai/llms-full.txt (Markdown) or https://geeking.ai/tools.json (JSON).
+
+## Top AI repos this week (stars gained in 7 days, from GitHub Trending)
+1. [Orca](https://geeking.ai/tools/orca/): Run a fleet of coding bots on the subscriptions you already pay for, like Claude Code and Codex. (+19242 stars)
+2. [HyperFrames](https://geeking.ai/tools/hyperframes/): HeyGen's open-source AI video editor: edit your own footage or create videos with Claude Code or Codex. (+11533 stars)
+3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon): Autonomous Hacking Agent for Red Team (+8898 stars)
+4. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (+8242 stars)
+5. [Matt Pocock's Skills](https://geeking.ai/tools/matt-pococks-skills/): Skills for real engineers, straight from Matt Pocock's own agents folder. (+7192 stars)
+6. [Ponytail](https://geeking.ai/tools/ponytail/): Makes your agent think like the laziest senior dev in the room: the best code is code you never wrote. (+7072 stars)
+7. [Context Mode](https://geeking.ai/tools/context-mode/): Keeps tool output out of your agent's context window to save tokens. (+6346 stars)
+8. [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns (+5110 stars)
+9. [Magnitude](https://geeking.ai/tools/magnitude/): Inference engine that spreads a model across GPU, RAM and SSD so it runs on everyday hardware. (+4978 stars)
+10. [Archify](https://geeking.ai/tools/archify/): Turn any idea, plan or codebase into an interactive diagram or one-page answer. (+4421 stars)
+
+## Marketing and growth
+Skills and agents that do real marketing work: copy, positioning, ads, CRO, launches, email and social. Most plug straight into Claude Code or Codex.
+
+Best-known apps (paid or free): [Claude](https://claude.ai): A strong writing partner for positioning, copy and campaign plans. [Jasper](https://www.jasper.ai): Marketing copy and campaigns that stick to your brand voice. [Canva](https://www.canva.com): Design social posts, ads and decks with AI help built in. [Copy.ai](https://www.copy.ai): AI workflows for marketing and sales content.
+
+Open-source picks:
+
+- [Marketing Skills](https://geeking.ai/tools/marketing-skills/): Corey Haines' marketing skills for Claude Code and other agents: CRO, copywriting, SEO, analytics and growth engineering. (67,238 stars, +1275 this week, MIT, github.com/coreyhaines31/marketingskills)
+- [Marketing Engineering Skills](https://geeking.ai/tools/marketing-engineering-skills/): Free marketing skills for Claude Code and claude.ai covering Google Ads, Meta Ads, SEO and more. (9,995 stars, +707 this week, custom license, github.com/Ryze-AI-Adgent/marketing-engineering-skills)
+- [AI Marketing Suite](https://geeking.ai/tools/ai-marketing-suite/): A marketing suite for Claude Code that runs parallel subagents to audit a website and produce marketing assets. (3,051 stars, +32 this week, MIT, github.com/zubair-trabzada/ai-marketing-claude)
+- [Founder Skill](https://geeking.ai/tools/founder-skill/): Claude skills that stress-test a business idea before you launch, including a mock board of famous founders. (6,854 stars, +333 this week, MIT, github.com/Jakeschincariol/founder-skill)
+- [Reverse Engineer Marketing](https://geeking.ai/tools/reverse-engineer-marketing/): Paste a link and get the marketing machine behind it: paid ads, organic social, SEO, Reddit and funnels. (1,643 stars, +77 this week, MIT, github.com/dansugc/reverse-engineer-marketing)
+- [Boring Marketing Skills](https://geeking.ai/tools/boring-marketing-skills/): Free marketing skills your agent actually executes: research, positioning, copy, landing pages, SEO, ads and email. (1,103 stars, +59 this week, MIT, github.com/boringmarketer/boring-marketing-skills)
+- [Goose Skills](https://geeking.ai/tools/goose-skills/): Growth and go-to-market skills plus data APIs, so Claude Code or Codex can run ads, social, content and lead gen. (1,421 stars, +25 this week, MIT, github.com/gooseworks-ai/goose-skills)
+- [Wondel Skills](https://geeking.ai/tools/wondel-skills/): Business, marketing and UX frameworks from bestselling books, packaged as agent skills. (3,604 stars, +245 this week, MIT, github.com/wondelai/skills)
+- [ASO Skills](https://geeking.ai/tools/aso-skills/): App Store Optimization and app marketing skills for indie developers and app marketers. (2,438 stars, +29 this week, MIT, github.com/appeeky/aso-skills)
+- [App Store Screenshots](https://geeking.ai/tools/app-store-screenshots/): End-to-end App Store screenshot creation with AI. (8,332 stars, +69 this week, MIT, github.com/ParthJadhav/app-store-screenshots)
+- [Instagram Skills](https://geeking.ai/tools/instagram-skills/): Instagram skills for Claude Code and Codex: captions, carousels, hooks, hashtags and a weekly content plan. (1,064 stars, +27 this week, MIT, github.com/sergebulaev/instagram-skills)
+- [Affiliate Skills](https://geeking.ai/tools/affiliate-skills/): Agent skills for affiliate marketing: find trending content, write data-backed posts and make infographics. (856 stars, +16 this week, MIT, github.com/Affitor/affiliate-skills)
+- [Marketing OS](https://geeking.ai/tools/marketing-os/): A whole marketing department in one Claude skill, from scored audits to a hook engine. (592 stars, +2 this week, MIT, github.com/Yuzzyuk/marketing-os)
+- [OpenClaudia Skills](https://geeking.ai/tools/openclaudia-skills/): Open marketing skills for coding agents: SEO, GEO, content, email and more. (775 stars, +5 this week, MIT, github.com/OpenClaudia/openclaudia-skills)
+- [Ads + Analytics MCP](https://geeking.ai/tools/ads-analytics-mcp/): One MCP server for Google Ads, Meta Ads, Google Analytics 4 and Search Console. (9,715 stars, +673 this week, MIT, github.com/irinabuht12-oss/google-ads-meta-ads-mcp)
+
+## SEO and AI search
+Audit sites, research keywords, write pages that rank and get cited by ChatGPT, Perplexity and Google's AI answers. Open-source SEO, GEO and AEO tools.
+
+Best-known apps (paid or free): [Ahrefs](https://ahrefs.com): Keyword research, backlinks and site audits, with AI features on top. [Semrush](https://www.semrush.com): All-in-one SEO and content suite with AI writing tools. [Surfer](https://surferseo.com): Write and optimize content against what already ranks.
+
+Open-source picks:
+
+- [Claude SEO](https://geeking.ai/tools/claude-seo/): A complete SEO skill for Claude Code with sub-agents for technical SEO, E-E-A-T, schema and AI search. (36,313 stars, +704 this week, MIT, github.com/AgriciDaniel/claude-seo)
+- [GEO SEO Claude](https://geeking.ai/tools/geo-seo-claude/): GEO-first SEO for Claude Code: scores how citable your pages are for AI search and fixes what's missing. (12,393 stars, +122 this week, MIT, github.com/zubair-trabzada/geo-seo-claude)
+- [Open SEO MCP Skills](https://geeking.ai/tools/open-seo-mcp-skills/): Claude skills for SEO audits, keyword research, rank tracking and AI referral analysis. (12,903 stars, +1055 this week, MIT, github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)
+- [SEO Machine](https://geeking.ai/tools/seo-machine/): A Claude Code workspace built for writing long-form, SEO-optimized blog content for any business. (7,690 stars, +14 this week, MIT, github.com/TheCraigHewitt/seomachine)
+- [Claude Blog](https://geeking.ai/tools/claude-blog/): Open-source blog writer for Claude Code that researches current sources and writes answer-first posts for Google and AI search. (3,158 stars, +82 this week, MIT, github.com/AgriciDaniel/claude-blog)
+- [SEO Skills](https://geeking.ai/tools/seo-skills/): Open SEO skills for Claude Code, Cursor and Codex, from technical SEO roasts to backlink work. (2,639 stars, +257 this week, MIT, github.com/Illyism/seo-skills)
+- [Search Console MCP](https://geeking.ai/tools/search-console-mcp/): Talk to your Google Search Console data through Claude. (2,443 stars, +53 this week, MIT, github.com/AminForou/mcp-gsc)
+- [NotFair](https://geeking.ai/tools/notfair/): Open-source SEO, GEO and marketing skills for AI agents. (4,424 stars, +25 this week, MIT, github.com/nowork-studio/notfair-plugin)
+- [Fire Your SEO Agency](https://geeking.ai/tools/fire-your-seo-agency/): A Claude Code skill that audits and optimizes for SEO, AEO and GEO on its own. (1,044 stars, +10 this week, MIT, github.com/leopard627/fire-your-seo-agency)
+- [SEO for Agents](https://geeking.ai/tools/seo-for-agents/): Gives your agent your real Search Console, Analytics, Bing and crawl data so it can do SEO with facts. (691 stars, +6 this week, Apache-2.0, github.com/iannuttall/seo)
+- [SquirrelScan](https://geeking.ai/tools/squirrelscan/): Website QA for your coding agent: hundreds of audit rules across SEO, performance, security and accessibility. (352 stars, +6 this week, MIT, github.com/squirrelscan/squirrelscan)
+- [Global SEO Skills](https://geeking.ai/tools/global-seo-skills/): Free SEO and GEO skill for Claude Code, Codex and other agents, with market-specific portals. (1,818 stars, +434 this week, Apache-2.0, github.com/everyinfra/seo-skills)
+- [Agentic SEO Skill](https://geeking.ai/tools/agentic-seo-skill/): An LLM-first SEO analysis skill with specialist sub-skills and agents. (1,166 stars, +28 this week, MIT, github.com/Bhanunamikaze/Agentic-SEO-Skill)
+- [OpenSERP](https://geeking.ai/tools/openserp/): Self-hosted web search for agents and SEO across Google, Bing, DuckDuckGo and more. (1,688 stars, +26 this week, MIT, github.com/karust/openserp)
+
+## Video and motion
+Open-source tools that edit footage, clip long videos into shorts, and turn scripts into explainers and motion graphics, often driven by your coding agent.
+
+Best-known apps (paid or free): [Runway](https://runwayml.com): Generate and edit video with AI models. [HeyGen](https://www.heygen.com): AI avatars and video translation for talking-head videos. [Descript](https://www.descript.com): Edit video and podcasts by editing the transcript. [CapCut](https://www.capcut.com): Fast social edits with AI captions and effects.
+
+Open-source picks:
+
+- [HyperFrames](https://geeking.ai/tools/hyperframes/): HeyGen's open-source AI video editor: edit your own footage or create videos with Claude Code or Codex. (110,551 stars, +11533 this week, Apache-2.0, github.com/heygen-com/hyperframes)
+- [OpenMontage](https://geeking.ai/tools/openmontage/): An agentic video production system with ready-made pipelines and a big toolbox of agent skills. (89,724 stars, +2521 this week, AGPL-3.0, github.com/OpenMontageInc/OpenMontage)
+- [AutoClip](https://geeking.ai/tools/autoclip/): Open-source OpusClip alternative: local-first AI clipping of long videos into shorts, with an MCP server. (24,594 stars, +639 this week, MIT, github.com/zhouxiaoka/autoclip)
+- [Video Shotcraft](https://geeking.ai/tools/video-shotcraft/): A video skill for Claude Code and Codex that makes cinematic, editable product promos with Remotion. (27,970 stars, +1277 this week, Apache-2.0, github.com/Vincentwei1021/video-shotcraft)
+- [OpenFilm](https://geeking.ai/tools/openfilm/): Turns any coding agent into a video agent, with editors to change anything it makes. (10,930 stars, +164 this week, MIT, github.com/openfilm/openfilm)
+- [Stickman Video Director](https://geeking.ai/tools/stickman-video-director/): Turn any script into an animated stickman video for faceless YouTube channels. (12,716 stars, MIT, github.com/doorlessai/stickman-video-director)
+- [Brag](https://geeking.ai/tools/brag/): Turn the project you just built into a short launch video with one command. (24,533 stars, +448 this week, MIT, github.com/latent-spaces/brag)
+- [OpenMotion](https://geeking.ai/tools/openmotion/): Open alternative to CapCut-style motion tools: turn a reference video into editable motion graphics. (20,363 stars, +636 this week, Apache-2.0, github.com/nexu-io/openmotion)
+- [Hypit](https://geeking.ai/tools/hypit/): Clone the full workflow of a viral video with AI agents: face, words and B-roll. (33,164 stars, +25 this week, custom license, github.com/hypit-ai/hypit)
+- [Concat](https://geeking.ai/tools/concat/): The open-source CapCut alternative. (28,559 stars, +1715 this week, AGPL-3.0, github.com/jub0t/Concat)
+- [FFmpeg Skill](https://geeking.ai/tools/ffmpeg-skill/): A local video editor for coding agents: FFmpeg tools behind a clean contract and an MCP server. (17,881 stars, +1674 this week, MIT, github.com/kajisho5/ffmpeg-skill)
+- [OpenChatCut](https://geeking.ai/tools/openchatcut/): Local-first conversational video editor with a real multi-track timeline. (3,682 stars, +86 this week, AGPL-3.0, github.com/0xsline/OpenChatCut)
+- [Pireel](https://geeking.ai/tools/pireel/): AI video editor for captions, cuts and B-roll that exports to Premiere and DaVinci. (1,595 stars, +18 this week, AGPL-3.0, github.com/pireel/pireel)
+- [YouTube Automation Agent](https://geeking.ai/tools/youtube-automation-agent/): Self-hosted agent that runs a YouTube channel end to end, from topic research to scripts. (5,713 stars, +102 this week, MIT, github.com/darkzOGx/youtube-automation-agent)
+- [OpenCreator](https://geeking.ai/tools/opencreator/): Video translation and dubbing for creators, formerly KrillinAI. (15,137 stars, +77 this week, Apache-2.0, github.com/krillinai/OpenCreator)
+- [Lemo Opuscar](https://geeking.ai/tools/lemo-opuscar/): A toolbox of film styles made in code for Claude Code. (31,088 stars, +2167 this week, custom license, github.com/lemomo-ai/lemo-opuscar)
+- [Motion Skills](https://geeking.ai/tools/motion-skills/): Skills that teach your coding agent motion graphics, kinetic type and animation. (3,380 stars, +396 this week, MIT, github.com/iart-ai/motion-skills)
+
+## Design and UI
+Skills that give AI agents taste: design systems, anti-slop rules, diagrams, logos and UI reviews, plus open AI design workspaces.
+
+Best-known apps (paid or free): [Figma](https://www.figma.com): The standard design tool, now with AI features built in. [Midjourney](https://www.midjourney.com): Image generation known for its striking style. [v0](https://v0.app): Vercel's tool that turns a prompt into working UI. [Canva](https://www.canva.com): Quick graphics, presentations and brand kits with AI help.
+
+Open-source picks:
+
+- [Open Design](https://geeking.ai/tools/open-design/): Local-first collaborative AI design workspace for motion, prototypes and websites. (112,812 stars, +753 this week, Apache-2.0, github.com/nexu-io/open-design)
+- [Diagram Design](https://geeking.ai/tools/diagram-design/): Editorial-quality diagrams from Claude Code, Codex, Copilot and Cursor. (83,008 stars, +1292 this week, MIT, github.com/cathrynlavery/diagram-design)
+- [Impeccable](https://geeking.ai/tools/impeccable/): A design vocabulary for your coding agent: steer it toward polish, then critique and audit the result. (128,506 stars, +2732 this week, Apache-2.0, github.com/pbakaus/impeccable)
+- [Taste Skill](https://geeking.ai/tools/taste-skill/): Gives coding agents taste: art direction, reference images and a browser check instead of generic UI. (131,339 stars, +2667 this week, MIT, github.com/Leonxlnx/taste-skill)
+- [Hallmark](https://geeking.ai/tools/hallmark/): Anti-AI-slop design skill for Claude Code, Cursor and Codex. (71,468 stars, +1707 this week, MIT, github.com/Nutlope/hallmark)
+- [Unslop](https://geeking.ai/tools/unslop/): A Claude skill that turns vibecoded, AI-looking UI into a designed interface. (31,905 stars, +2394 this week, CC-BY-4.0, github.com/heydamir/unslop)
+- [Emil Kowalski's Skills](https://geeking.ai/tools/emil-kowalskis-skills/): Skills for designers and engineers from the creator of Sonner and Vaul. (66,813 stars, +1852 this week, MIT, github.com/emilkowalski/skills)
+- [Huashu Design](https://geeking.ai/tools/huashu-design/): Type one line to your agent and get deliverable designs: web pages, app prototypes, slides, animations and infographics. (32,556 stars, +392 this week, MIT, github.com/alchaincyf/huashu-design)
+- [Stitch Skills](https://geeking.ai/tools/stitch-skills/): Google's agent skills for its Stitch design MCP server. (18,489 stars, +582 this week, Apache-2.0, github.com/google-labs-code/stitch-skills)
+- [Awesome DESIGN.md](https://geeking.ai/tools/awesome-design-md/): DESIGN.md files reverse-engineered from popular brands. Drop one into your project to match the style. (142,832 stars, +3208 this week, MIT, github.com/VoltAgent/awesome-design-md)
+- [Archify](https://geeking.ai/tools/archify/): Turn any idea, plan or codebase into an interactive diagram or one-page answer. (112,379 stars, +4421 this week, Apache-2.0, github.com/tt-a1i/archify)
+- [Logo Design Skill](https://geeking.ai/tools/logo-design-skill/): Logo design for AI agents: principles, process and SVG output. (9,664 stars, +476 this week, MIT, github.com/kaankiziltug/logo-design-skill)
+- [Oil UI](https://geeking.ai/tools/oil-ui/): Explore several distinct UI directions with your agent and compare them side by side. (4,737 stars, +172 this week, MIT, github.com/oil-oil/oil-ui)
+- [Draw.io Skill](https://geeking.ai/tools/draw-io-skill/): Turn plain language, code, Terraform, SQL or OpenAPI specs into draw.io diagrams. (11,341 stars, +89 this week, MIT, github.com/Agents365-ai/drawio-skill)
+- [Design Extract](https://geeking.ai/tools/design-extract/): Extract any website's full design system as tokens with one command. (5,363 stars, +46 this week, MIT, github.com/Manavarya09/design-extract)
+- [Meng To's Skills](https://geeking.ai/tools/meng-tos-skills/): Agent skills for designers and builders from the creator of Design+Code. (11,209 stars, +714 this week, MIT, github.com/MengTo/Skills)
+- [OpenUI](https://geeking.ai/tools/openui/): An open standard for generative UI. (24,545 stars, +1454 this week, MIT, github.com/thesysdev/openui)
+
+## Writing, slides and social
+Make AI text sound human, write papers and posts, and generate slide decks and social carousels that look designed.
+
+Best-known apps (paid or free): [Claude](https://claude.ai): Long-form writing and editing that sounds like a person. [ChatGPT](https://chatgpt.com): The all-rounder for drafts, rewrites and ideas. [Gamma](https://gamma.app): Decks, docs and one-pagers from a prompt. [Grammarly](https://www.grammarly.com): Grammar and tone fixes everywhere you type.
+
+Open-source picks:
+
+- [Humanizer](https://geeking.ai/tools/humanizer/): Agent skill that removes the tell-tale signs of AI-generated writing. (82,498 stars, +2585 this week, MIT, github.com/blader/humanizer)
+- [Avoid AI Writing](https://geeking.ai/tools/avoid-ai-writing/): Audits and rewrites text to strip AI writing patterns. (6,823 stars, +131 this week, MIT, github.com/conorbronsdon/avoid-ai-writing)
+- [Sepia](https://geeking.ai/tools/sepia/): A de-AI writing skill that works across most agents that support skills. (4,118 stars, +30 this week, MIT, github.com/Nanako0129/sepia)
+- [Academic Humanizer](https://geeking.ai/tools/academic-humanizer/): Strips AI-writing tells from papers and grant proposals while keeping a scholarly voice. (7,785 stars, +265 this week, custom license, github.com/AIScientists-Dev/academic-humanizer)
+- [Guizang PPT](https://geeking.ai/tools/guizang-ppt/): Polished HTML slide decks in editorial magazine and Swiss layouts. (31,515 stars, +267 this week, AGPL-3.0, github.com/op7418/guizang-ppt-skill)
+- [Dashi PPT](https://geeking.ai/tools/dashi-ppt/): Browser-editable presentations from several visual themes, exportable to HTML. (11,957 stars, +163 this week, AGPL-3.0, github.com/chuspeeism/dashi-ppt-skill)
+- [Oh My PPT](https://geeking.ai/tools/oh-my-ppt/): Describe a presentation, lesson or story and get clean HTML slides. (2,893 stars, +19 this week, Apache-2.0, github.com/arcsin1/oh-my-ppt)
+- [Guizang Social Cards](https://geeking.ai/tools/guizang-social-cards/): Generate social carousels and cover images in an editorial Swiss style. (8,577 stars, +77 this week, AGPL-3.0, github.com/op7418/guizang-social-card-skill)
+- [Kami](https://geeking.ai/tools/kami/): Layout rules and templates that let agents export good-looking PDFs and images. (12,867 stars, +49 this week, MIT, github.com/tw93/Kami)
+- [Paper Writing Skills](https://geeking.ai/tools/paper-writing-skills/): A skill pack for writing ML, CV and NLP research papers. (9,124 stars, +140 this week, MIT, github.com/Master-cai/Research-Paper-Writing-Skills)
+- [Prompt Master](https://geeking.ai/tools/prompt-master/): A Claude skill that writes accurate prompts for any AI tool. (17,229 stars, +370 this week, MIT, github.com/nidhinjs/prompt-master)
+- [GenOffice](https://geeking.ai/tools/genoffice/): Free, open-source AI office suite: docs, sheets, slides and PDF with a built-in agent. (15,434 stars, +822 this week, Apache-2.0, github.com/genspark-ai/genoffice)
+
+## Research and knowledge
+Deep research agents, social listening, second brains and Obsidian setups that keep what you learn and find what you need.
+
+Best-known apps (paid or free): [Perplexity](https://www.perplexity.ai): An answer engine that cites its sources. [Gemini Notebook](https://notebooklm.google.com): Google's tool formerly called NotebookLM. Chat with your own documents and turn them into audio overviews. [Elicit](https://elicit.com): A research assistant for academic papers. [ChatGPT](https://chatgpt.com): Deep research mode for long, sourced reports.
+
+Open-source picks:
+
+- [last30days](https://geeking.ai/tools/last30days/): Researches any topic across Reddit, X, YouTube, TikTok and more, then sums up what people said in the last 30 days. (85,879 stars, +2061 this week, MIT, github.com/mvanhorn/last30days-skill)
+- [Agent Reach](https://geeking.ai/tools/agent-reach/): Gives your agent eyes on the whole internet: Twitter, Reddit, YouTube, GitHub and more. (122,201 stars, +2348 this week, MIT, github.com/Panniantong/Agent-Reach)
+- [GPT Researcher](https://geeking.ai/tools/gpt-researcher/): An autonomous agent that runs deep research on any topic with any LLM. (31,248 stars, +93 this week, Apache-2.0, github.com/assafelovic/gpt-researcher)
+- [Hyperresearch](https://geeking.ai/tools/hyperresearch/): Turns Claude Code or Codex into a deep research agent that collects and synthesizes sources. (5,405 stars, +79 this week, MIT, github.com/jordan-gibbs/hyperresearch)
+- [Scientific Agent Skills](https://geeking.ai/tools/scientific-agent-skills/): Agent skills for science that turn your agent into a research assistant. (61,020 stars, +653 this week, MIT, github.com/K-Dense-AI/scientific-agent-skills)
+- [Academic Research Skills](https://geeking.ai/tools/academic-research-skills/): Claude Code skills for the full academic loop: research, write, review, revise. (61,212 stars, +666 this week, custom license, github.com/Imbad0202/academic-research-skills)
+- [notebooklm-py](https://geeking.ai/tools/notebooklm-py/): Unofficial Python API and agent skill for Google's NotebookLM, now called Gemini Notebook. (20,619 stars, +48 this week, MIT, github.com/teng-lin/notebooklm-py)
+- [Open Notebook](https://geeking.ai/tools/open-notebook/): Private, open-source NotebookLM alternative that chats with your sources and turns them into podcasts. (43,013 stars, MIT, github.com/lfnovo/open-notebook)
+- [SurfSense](https://geeking.ai/tools/surfsense/): Private, open-source NotebookLM alternative that runs on your computer. (17,522 stars, +38 this week, Apache-2.0, github.com/MODSetter/SurfSense)
+- [Claude Obsidian](https://geeking.ai/tools/claude-obsidian/): A self-organizing second brain for Obsidian and Claude Code that reads, links and files what you drop in. (17,229 stars, +113 this week, MIT, github.com/AgriciDaniel/claude-obsidian)
+- [Claudian](https://geeking.ai/tools/claudian/): An Obsidian plugin that puts Claude Code, Codex and other agents inside your vault. (16,331 stars, +71 this week, MIT, github.com/YishenTu/claudian)
+- [Obsidian Skills](https://geeking.ai/tools/obsidian-skills/): Official skills that teach agents to use Obsidian, Markdown, Bases and JSON Canvas. (59,330 stars, +981 this week, MIT, github.com/obsidianmd/obsidian-skills)
+- [Khoj](https://geeking.ai/tools/khoj/): Self-hostable AI second brain that answers from the web or your own docs. (38,497 stars, +65 this week, AGPL-3.0, github.com/khoj-ai/khoj)
+- [Social Media Research](https://geeking.ai/tools/social-media-research/): Skills for outlier posts, comment mining, competitor teardowns and ad libraries. (9,787 stars, +409 this week, MIT, github.com/ScrapeCreators/social-media-research-skills)
+- [Geo Sleuth](https://geeking.ai/tools/geo-sleuth/): An agent skill that works out where a photo was taken using maps, elevation and satellite imagery. (8,749 stars, +276 this week, MIT, github.com/Oldcircle/geo-sleuth)
+- [AFFiNE](https://geeking.ai/tools/affine/): Open-source knowledge base that mixes docs, whiteboards and databases, with AI built in. (83,105 stars, +259 this week, custom license, github.com/toeverything/AFFiNE)
+
+## Sales, finance and careers
+AI-native CRMs, lead generation, finance and trading skills, meeting notes and job search agents.
+
+Best-known apps (paid or free): [Clay](https://www.clay.com): Enrich leads and personalize outreach at scale. [Apollo](https://www.apollo.io): Prospecting database with AI-written emails. [Granola](https://www.granola.ai): An AI notepad that turns meetings into clean notes. [Otter](https://otter.ai): Meeting transcripts and summaries.
+
+Open-source picks:
+
+- [OpenOutreach](https://geeking.ai/tools/openoutreach/): AI agent for B2B lead generation: describe your product and it finds the people who fit. (4,082 stars, +61 this week, Apache-2.0, github.com/eracle/OpenOutreach)
+- [Comp AI CRM](https://geeking.ai/tools/comp-ai-crm/): An open-source CRM designed for AI agents first. (12,490 stars, +55 this week, MIT, github.com/trycompai/crm)
+- [Relaticle](https://geeking.ai/tools/relaticle/): Open-source CRM your agents can read and update. (1,980 stars, +8 this week, AGPL-3.0, github.com/relaticle/relaticle)
+- [Deskcomm CRM](https://geeking.ai/tools/deskcomm-crm/): Self-hosted AI sales CRM with WhatsApp built in. (5,778 stars, +49 this week, MIT, github.com/melgarafael/DeskcommCRM)
+- [Career Ops](https://geeking.ai/tools/career-ops/): AI job search agent that scans job boards and scores each role against your CV. (89,512 stars, +1411 this week, MIT, github.com/career-ops-hq/career-ops)
+- [Resume Skills](https://geeking.ai/tools/resume-skills/): Agent skills for resumes, job applications and career moves. (3,692 stars, +100 this week, MIT, github.com/Paramchoudhary/ResumeSkills)
+- [Dexter](https://geeking.ai/tools/dexter/): An autonomous agent for deep financial research. (28,094 stars, +15 this week, custom license, github.com/virattt/dexter)
+- [AlphaGBM Skills](https://geeking.ai/tools/alphagbm-skills/): Agent skills for stock analysis, options research and financial research. (3,458 stars, +45 this week, MIT, github.com/AlphaGBM/skills)
+- [Trading Skills](https://geeking.ai/tools/trading-skills/): Trading, DeFi and quantitative finance skills for Claude Code and friends. (653 stars, +17 this week, MIT, github.com/agiprolabs/claude-trading-skills)
+- [Meetily](https://geeking.ai/tools/meetily/): Privacy-first AI meeting notes for Mac, Windows and Linux, processed on your device. (33,583 stars, +124 this week, MIT, github.com/Zackriya-Solutions/meetily)
+- [Yogurt](https://geeking.ai/tools/yogurt/): Private AI meeting notes with no meeting bot. Everything stays on your computer. (5,103 stars, +400 this week, MIT, github.com/FrigadeHQ/yogurt)
+- [App Store Compliance](https://geeking.ai/tools/app-store-compliance/): A playbook and pre-submission check to avoid common App Store and Google Play rejections. (12,060 stars, +227 this week, custom license, github.com/mjmirza/app-store-compliance)
+
+## Personal AI agents
+Always-on, self-hosted assistants that handle chores for you: inbox, calendar, files and errands.
+
+Best-known apps (paid or free): [ChatGPT](https://chatgpt.com): OpenAI's assistant, with agents, voice and memory. [Claude](https://claude.ai): Anthropic's assistant, great at writing, analysis and code. [Gemini](https://gemini.google.com): Google's assistant, tied into Gmail, Docs and Drive.
+
+Open-source picks:
+
+- [nod](https://geeking.ai/tools/nod/): n8n's open-source personal agent with its own computer: it chases invoices, preps calls and cancels things. (7,788 stars, +321 this week, Apache-2.0, github.com/n8n-io/nod)
+- [NanoClaw](https://geeking.ai/tools/nanoclaw/): Your own lightweight, always-on AI assistant, self-hosted, with each agent in its own container. (31,320 stars, +53 this week, MIT, github.com/nanocoai/nanoclaw)
+- [LifeOS](https://geeking.ai/tools/lifeos/): Daniel Miessler's AI-powered life operating system for working toward your goals. (21,001 stars, +84 this week, MIT, github.com/danielmiessler/LifeOS)
+- [Cindy](https://geeking.ai/tools/cindy/): An open-source AI agent that works out of the box. (11,327 stars, +123 this week, Apache-2.0, github.com/makecindy/cindy)
+- [OpenBot](https://geeking.ai/tools/openbot/): Self-hostable, customizable alternative to closed AI bots. (16,454 stars, +962 this week, MIT, github.com/CopilotKit/OpenBot)
+- [COG Second Brain](https://geeking.ai/tools/cog-second-brain/): A self-evolving second brain with skills, agents and a people CRM. (1,598 stars, +18 this week, MIT, github.com/huytieu/COG-second-brain)
+- [AutoRAG](https://geeking.ai/tools/autorag/): Finds and reads files anywhere on your computer and links each answer to its source. (6,401 stars, +-348 this week, Apache-2.0, github.com/Marker-Inc-Korea/AutoRAG)
+
+## Skills for developers
+Skills and playbooks that make coding agents plan, test, review and ship like senior engineers.
+
+- [Superpowers](https://geeking.ai/tools/superpowers/): Skills that make Claude Code plan, test and debug like a disciplined engineer. (340,859 stars, +4020 this week, MIT, github.com/obra/superpowers)
+- [Matt Pocock's Skills](https://geeking.ai/tools/matt-pococks-skills/): Skills for real engineers, straight from Matt Pocock's own agents folder. (352,948 stars, +7192 this week, MIT, github.com/mattpocock/skills)
+- [gstack](https://geeking.ai/tools/gstack/): Garry Tan's setup for agent-written code you can trust: review, QA, a destructive-command guard and evidence-backed PRs. (144,995 stars, +1358 this week, MIT, github.com/garrytan/gstack)
+- [Addy Osmani's Agent Skills](https://geeking.ai/tools/addy-osmanis-agent-skills/): Production-grade engineering skills for AI coding agents. (125,778 stars, +1418 this week, MIT, github.com/addyosmani/agent-skills)
+- [Ponytail](https://geeking.ai/tools/ponytail/): Makes your agent think like the laziest senior dev in the room: the best code is code you never wrote. (216,561 stars, +7072 this week, MIT, github.com/DietrichGebert/ponytail)
+- [i-have-adhd](https://geeking.ai/tools/i-have-adhd/): Stops your coding agent from burying the answer. Short, scannable output. (67,128 stars, +916 this week, MIT, github.com/ayghri/i-have-adhd)
+- [Planning with Files](https://geeking.ai/tools/planning-with-files/): Crash-proof Markdown plans that keep long agent tasks on track. (28,685 stars, +177 this week, MIT, github.com/OthmanAdi/planning-with-files)
+- [Elephant Goldfish](https://geeking.ai/tools/elephant-goldfish/): Google's open plugin for designing and reviewing software with agents. (27,646 stars, +713 this week, Apache-2.0, github.com/google/elephant-goldfish-model)
+- [wshobson/agents](https://geeking.ai/tools/wshobson-agents/): Plugins, agents, skills and commands for Claude Code, Codex, Cursor and more. (43,954 stars, +490 this week, MIT, github.com/wshobson/agents)
+- [ECC](https://geeking.ai/tools/ecc/): A performance system for agent harnesses: skills, memory, security and research-first development. (325,079 stars, +3288 this week, MIT, github.com/affaan-m/ECC)
+- [Unlazy](https://geeking.ai/tools/unlazy/): Anti-laziness skill that makes agents go layers deep on every task. (4,712 stars, +98 this week, MIT, github.com/Leonxlnx/unlazy)
+- [Cloudflare Skills](https://geeking.ai/tools/cloudflare-skills/): Cloudflare's skills for teaching agents to build on its platform. (3,739 stars, +75 this week, Apache-2.0, github.com/cloudflare/skills)
+- [Claude Code Game Studios](https://geeking.ai/tools/claude-code-game-studios/): Turns Claude Code into a full game studio with specialist agents and workflows. (43,752 stars, +717 this week, MIT, github.com/Donchitos/Claude-Code-Game-Studios)
+- [Game Dev Agent Skills](https://geeking.ai/tools/game-dev-agent-skills/): Game-dev skills for Godot, Unity, Unreal, Roblox and three.js. (16,589 stars, +1721 this week, Apache-2.0, github.com/gamedev-skills/awesome-gamedev-agent-skills)
+- [OhMyGame](https://geeking.ai/tools/ohmygame/): An open-source studio for making games with AI, built for one-person studios. (6,536 stars, +292 this week, Apache-2.0, github.com/WhiteTowerAI/ohmygame)
+- [Three.js Game Skills](https://geeking.ai/tools/three-js-game-skills/): Agent skills for building playable, polished Three.js browser games. (3,874 stars, +143 this week, MIT, github.com/majidmanzarpour/threejs-game-skills)
+- [Nightshift](https://geeking.ai/tools/nightshift/): Brainstorm and agree on a plan with your agent, then let it run as an autonomous shift. (399 stars, +-157 this week, MIT, github.com/orwa-mahmoud/nightshift)
+- [Reversa](https://geeking.ai/tools/reversa/): Turn legacy systems into executable specs that coding agents can work from. (2,336 stars, +32 this week, MIT, github.com/sandeco/reversa)
+
+## Coding agents and harnesses
+Open-source coding agents and the harnesses that run fleets of them, in your terminal, editor or browser.
+
+Best-known apps (paid or free): [Claude Code](https://www.claude.com/product/claude-code): Anthropic's coding agent for your terminal and IDE. [Cursor](https://cursor.com): An AI-first code editor with agents built in. [GitHub Copilot](https://github.com/features/copilot): AI pair programmer inside your editor and GitHub. [Windsurf](https://windsurf.com): An agentic IDE that works across your whole codebase.
+
+Open-source picks:
+
+- [opencode](https://geeking.ai/tools/opencode/): The open-source coding agent for your terminal, with any model. (234,502 stars, +1845 this week, MIT, github.com/anomalyco/opencode)
+- [Codex CLI](https://geeking.ai/tools/codex-cli/): OpenAI's lightweight coding agent that runs in your terminal. (139,191 stars, +1253 this week, Apache-2.0, github.com/openai/codex)
+- [OpenHands](https://geeking.ai/tools/openhands/): A self-hosted control center for coding agents. Runs its own agent, Claude Code, Codex and others in one place. (95,888 stars, +454 this week, MIT, github.com/OpenHands/OpenHands)
+- [goose](https://geeking.ai/tools/goose/): General-purpose agent for code, research and automation, with a desktop app, a CLI and any model. (57,892 stars, Apache-2.0, github.com/aaif-goose/goose)
+- [Cline](https://geeking.ai/tools/cline/): Coding agent for VS Code, JetBrains, the terminal and desktop that asks before it changes anything. (72,245 stars, +38 this week, Apache-2.0, github.com/cline/cline)
+- [Aider](https://geeking.ai/tools/aider/): AI pair programming in your terminal that commits each change to git. (50,534 stars, +81 this week, Apache-2.0, github.com/Aider-AI/aider)
+- [Orca](https://geeking.ai/tools/orca/): Run a fleet of coding bots on the subscriptions you already pay for, like Claude Code and Codex. (196,508 stars, +19242 this week, MIT, github.com/stablyai/orca)
+- [Paperclip](https://geeking.ai/tools/paperclip/): An open-source app for managing your AI agents at work. (123,093 stars, +1885 this week, MIT, github.com/paperclipai/paperclip)
+- [CLI-Anything](https://geeking.ai/tools/cli-anything/): Makes any software agent-native by giving it a command line your agent can drive. (74,755 stars, +1805 this week, Apache-2.0, github.com/HKUDS/CLI-Anything)
+- [Magpie](https://geeking.ai/tools/magpie/): Pool every AI plan you pay for, from Claude to ChatGPT to Copilot, and use them in one place. (50,477 stars, +2339 this week, MIT, github.com/yetone/magpie)
+- [Omnigent](https://geeking.ai/tools/omnigent/): A meta-harness that orchestrates Claude Code, Codex, Cursor and other agents together. (11,867 stars, +102 this week, Apache-2.0, github.com/omnigent-ai/omnigent)
+- [qm](https://geeking.ai/tools/qm/): Y Combinator's multiplayer agent harness for teams. (16,682 stars, +77 this week, MIT, github.com/yc-software/qm)
+- [Kilo Code](https://geeking.ai/tools/kilo-code/): Open-source coding agent for VS Code, JetBrains and the CLI. (28,348 stars, +55 this week, MIT, github.com/Kilo-Org/kilocode)
+- [Gemini CLI](https://geeking.ai/tools/gemini-cli/): Google's open-source terminal agent. Since June 2026 it's for companies with a Gemini Code Assist licence. (110,092 stars, +169 this week, Apache-2.0, github.com/google-gemini/gemini-cli)
+- [Oh My OpenAgent](https://geeking.ai/tools/oh-my-openagent/): Plugin pack that turns opencode into a multi-agent powerhouse. (71,592 stars, +94 this week, custom license, github.com/code-yeongyu/oh-my-openagent)
+- [Happy](https://geeking.ai/tools/happy/): Run Claude, Codex and Grok from one app, using the subscriptions you already pay for. (25,129 stars, +71 this week, MIT, github.com/slopus/happy)
+- [CodexBar](https://geeking.ai/tools/codexbar/): A menu bar app that shows your Codex and Claude Code usage. (23,839 stars, +126 this week, MIT, github.com/steipete/CodexBar)
+
+## Agent memory and context
+Persistent memory, codebase knowledge graphs and context savers that stop your agent forgetting and burning tokens.
+
+- [claude-mem](https://geeking.ai/tools/claude-mem/): Persistent memory across sessions: records what your agent does and feeds back the useful parts. (123,452 stars, +750 this week, Apache-2.0, github.com/thedotmack/claude-mem)
+- [Context Mode](https://geeking.ai/tools/context-mode/): Keeps tool output out of your agent's context window to save tokens. (42,849 stars, +6346 this week, custom license, github.com/mksglu/context-mode)
+- [Codebase Memory MCP](https://geeking.ai/tools/codebase-memory-mcp/): Local code intelligence that links code, docs and infra in a persistent graph your agent can query. (50,178 stars, +226 this week, MIT, github.com/DeusData/codebase-memory-mcp)
+- [Graphify](https://geeking.ai/tools/graphify/): Turn a codebase, docs, schemas and PDFs into a queryable knowledge graph. (162,777 stars, +2525 this week, Apache-2.0, github.com/Graphify-Labs/graphify)
+- [Understand Anything](https://geeking.ai/tools/understand-anything/): Turn any codebase into an interactive knowledge graph you can explore. (97,060 stars, MIT, github.com/KnowifyLab/Understand-Anything)
+- [Mem0](https://geeking.ai/tools/mem0/): Long-term memory layer for AI agents and assistants. (70,729 stars, +323 this week, Apache-2.0, github.com/mem0ai/mem0)
+- [Skill Seekers](https://geeking.ai/tools/skill-seekers/): Converts docs sites, GitHub repos and PDFs into Claude skills automatically. (15,529 stars, +38 this week, MIT, github.com/yusufkaraaslan/Skill_Seekers)
+- [Gortex](https://geeking.ai/tools/gortex/): A fast code-intelligence engine for agents and IDEs that understands many languages and repos at once. (2,978 stars, +58 this week, Apache-2.0, github.com/zzet/gortex)
+
+## Browser and computer use
+Let an agent drive a real browser, desktop or phone: click, type, fill forms and pull data from sites with no API.
+
+- [Browser Use](https://geeking.ai/tools/browser-use/): Make websites usable for AI agents: click, type and navigate in a real browser. (123,918 stars, +601 this week, MIT, github.com/browser-use/browser-use)
+- [BrowserSkill](https://geeking.ai/tools/browserskill/): Lets agents use your real, logged-in browser without interrupting your work. (11,159 stars, +99 this week, MIT, github.com/Tencent/BrowserSkill)
+- [Cua](https://geeking.ai/tools/cua/): Open-source drivers and sandboxes for computer-use agents across operating systems. (36,426 stars, +861 this week, MIT, github.com/trycua/cua)
+- [Moli](https://geeking.ai/tools/moli/): A lightweight, fast headless browser for AI agents, built in Rust. (25,272 stars, +140 this week, Apache-2.0, github.com/lexmount/moli)
+- [ARTEMIS](https://geeking.ai/tools/artemis/): Google's tool that turns plain instructions into reliable Android automation. (19,202 stars, +212 this week, Apache-2.0, github.com/google/artemis)
+- [OmniGet](https://geeking.ai/tools/omniget/): Local MCP server that lets your coding agent use your own computer and logged-in accounts. (15,009 stars, +67 this week, GPL-3.0, github.com/tonhowtf/omniget)
+- [Skyvern](https://geeking.ai/tools/skyvern/): Automate browser workflows with LLMs and computer vision instead of brittle selectors. (23,720 stars, +59 this week, AGPL-3.0, github.com/Skyvern-AI/skyvern)
+- [Manina](https://geeking.ai/tools/manina/): Let an AI model use a real iPhone through a cheap ESP32 board. (6,284 stars, +151 this week, MIT, github.com/onehumanbeing/esp32-iphone-agent)
+
+## MCP servers
+Model Context Protocol servers and SDKs for plugging tools and data into Claude, Cursor, Codex and other clients.
+
+- [MCP Reference Servers](https://geeking.ai/tools/mcp-reference-servers/): The official reference MCP servers: filesystem, Git, fetch, memory and more. (93,015 stars, +219 this week, custom license, github.com/modelcontextprotocol/servers)
+- [Playwright MCP](https://geeking.ai/tools/playwright-mcp/): Gives agents a real browser through Playwright. (41,237 stars, +282 this week, Apache-2.0, github.com/microsoft/playwright-mcp)
+- [GitHub MCP Server](https://geeking.ai/tools/github-mcp-server/): GitHub's official MCP server for issues, PRs and code search. (35,405 stars, +182 this week, MIT, github.com/github/github-mcp-server)
+- [FastMCP](https://geeking.ai/tools/fastmcp/): The fast, Pythonic way to build MCP servers and clients. (29,061 stars, +100 this week, Apache-2.0, github.com/PrefectHQ/fastmcp)
+- [Apify MCP](https://geeking.ai/tools/apify-mcp/): Lets agents pull data from social media, search engines, maps and e-commerce sites. (21,614 stars, +1110 this week, MIT, github.com/apify/apify-mcp-server)
+- [World Monitor](https://geeking.ai/tools/world-monitor/): Real-time global intelligence dashboard and MCP server for geopolitics and world events. (95,721 stars, +2963 this week, AGPL-3.0, github.com/koala73/worldmonitor)
+- [Wigolo](https://geeking.ai/tools/wigolo/): Local-first search, fetch and crawl for your coding agent over MCP, with no API keys. (5,725 stars, +120 this week, custom license, github.com/KnockOutEZ/wigolo)
+- [Firecrawl](https://geeking.ai/tools/firecrawl/): Turn any website into clean, LLM-ready data for your agents. (221,963 stars, +2215 this week, AGPL-3.0, github.com/firecrawl/firecrawl)
+- [Crawl4AI](https://geeking.ai/tools/crawl4ai/): Web crawler and scraper that outputs LLM-ready Markdown. (89,189 stars, +273 this week, Apache-2.0, github.com/unclecode/crawl4ai)
+
+## Security and red team
+Skills and scanners for bug hunting, authorized pentesting and checking agent skills for malicious behavior.
+
+- [Claude BugHunter](https://geeking.ai/tools/claude-bughunter/): A Claude Code skill bundle for authorized bug hunting and external red-team work. (39,677 stars, +1836 this week, MIT, github.com/elementalsouls/Claude-BugHunter)
+- [SkillSpector](https://geeking.ai/tools/skillspector/): NVIDIA's scanner that checks agent skills for vulnerabilities, prompt injection and malicious patterns. (30,066 stars, +503 this week, Apache-2.0, github.com/NVIDIA/SkillSpector)
+- [Claude Red](https://geeking.ai/tools/claude-red/): A curated library of offensive security skills for Claude. (12,707 stars, +603 this week, MIT, github.com/SnailSploit/Claude-Red)
+- [Open Code Review](https://geeking.ai/tools/open-code-review/): Alibaba's hybrid code review tool that mixes deterministic checks with AI. (59,674 stars, +365 this week, Apache-2.0, github.com/alibaba/open-code-review)
+
+## Build agents and automations
+Frameworks, visual builders and automation platforms for building your own agents, RAG apps and workflows.
+
+Best-known apps (paid or free): [Lovable](https://lovable.dev): Build full web apps by chatting. [Replit](https://replit.com): Build and deploy apps with an AI agent in the browser. [Zapier](https://zapier.com): Connect your apps and automate work, now with AI agents. [Make](https://www.make.com): A visual builder for automations and AI workflows.
+
+Open-source picks:
+
+- [n8n](https://geeking.ai/tools/n8n/): Fair-code workflow automation with AI nodes and hundreds of integrations. (214,687 stars, +731 this week, custom license, github.com/n8n-io/n8n)
+- [Dify](https://geeking.ai/tools/dify/): Build agent workflows and RAG pipelines visually, then self-host them. (163,349 stars, +433 this week, custom license, github.com/langgenius/dify)
+- [LangGraph](https://geeking.ai/tools/langgraph/): Build agents as graphs with state, loops and human checkpoints. (46,523 stars, +288 this week, MIT, github.com/langchain-ai/langgraph)
+- [CrewAI](https://geeking.ai/tools/crewai/): Give agents roles and goals and let the crew work through tasks. (62,052 stars, +263 this week, MIT, github.com/crewAIInc/crewAI)
+- [Pydantic AI](https://geeking.ai/tools/pydantic-ai/): Type-safe agent framework from the Pydantic team. (21,801 stars, +133 this week, MIT, github.com/pydantic/pydantic-ai)
+- [smolagents](https://geeking.ai/tools/smolagents/): Hugging Face's tiny agent library where agents think in code. (30,903 stars, +110 this week, Apache-2.0, github.com/huggingface/smolagents)
+- [Mastra](https://geeking.ai/tools/mastra/): TypeScript framework for agents, workflows and RAG. (30,294 stars, +132 this week, custom license, github.com/mastra-ai/mastra)
+- [Activepieces](https://geeking.ai/tools/activepieces/): Open-source Zapier alternative with AI agents and MCP support. (26,194 stars, +149 this week, custom license, github.com/activepieces/activepieces)
+- [n8n Templates](https://geeking.ai/tools/n8n-templates/): Free, ready-to-use n8n workflows for Gmail, Slack, Telegram, WhatsApp and more. (26,899 stars, +105 this week, custom license, github.com/enescingoz/awesome-n8n-templates)
+- [RAGFlow](https://geeking.ai/tools/ragflow/): RAG engine with deep document understanding for messy PDFs and scans. (95,701 stars, +221 this week, Apache-2.0, github.com/infiniflow/ragflow)
+- [Monty](https://geeking.ai/tools/monty/): A secure Python sandbox, written in Rust, for running code that AI wrote. (9,360 stars, +57 this week, MIT, github.com/pydantic/monty)
+
+## Run AI locally
+Engines, apps and open-weight models that run on your laptop or server, with no API bill and no data leaving the machine.
+
+Best-known apps (paid or free): [LM Studio](https://lmstudio.ai): A desktop app to download and run models on your own machine.
+
+Open-source picks:
+
+- [Ollama](https://geeking.ai/tools/ollama/): One command to download and run open models on your own machine. (190,759 stars, +776 this week, MIT, github.com/ollama/ollama)
+- [llama.cpp](https://geeking.ai/tools/llama-cpp/): The C/C++ engine behind most local LLM apps. (139,879 stars, +902 this week, MIT, github.com/ggml-org/llama.cpp)
+- [vLLM](https://geeking.ai/tools/vllm/): High-throughput serving engine for LLMs. (99,154 stars, +420 this week, Apache-2.0, github.com/vllm-project/vllm)
+- [Open WebUI](https://geeking.ai/tools/open-webui/): Self-hosted ChatGPT-style interface for Ollama and any OpenAI-compatible API. (161,517 stars, +608 this week, custom license, github.com/open-webui/open-webui)
+- [Jan](https://geeking.ai/tools/jan/): Desktop app that runs models fully offline. (46,759 stars, +130 this week, custom license, github.com/janhq/jan)
+- [Magnitude](https://geeking.ai/tools/magnitude/): Inference engine that spreads a model across GPU, RAM and SSD so it runs on everyday hardware. (22,885 stars, +4978 this week, Apache-2.0, github.com/magnitudedev/magnitude)
+- [Unsloth](https://geeking.ai/tools/unsloth/): Fine-tune open models faster and with much less GPU memory. (84,712 stars, +1074 this week, Apache-2.0, github.com/unslothai/unsloth)
+- [gpt-oss](https://geeking.ai/tools/gpt-oss/): OpenAI's open-weight reasoning models. (20,632 stars, +25 this week, Apache-2.0, github.com/openai/gpt-oss)
+- [Qwen3](https://geeking.ai/tools/qwen3/): Alibaba's family of open models, from tiny to very large. (27,823 stars, +12 this week, custom license, github.com/QwenLM/Qwen3)
+- [DeepSeek-V3](https://geeking.ai/tools/deepseek-v3/): DeepSeek's open mixture-of-experts model. (105,050 stars, +28 this week, MIT, github.com/deepseek-ai/DeepSeek-V3)
+
+## Image, voice and audio
+Open models and studios for image generation, speech-to-text, text-to-speech and voice cloning.
+
+Best-known apps (paid or free): [ElevenLabs](https://elevenlabs.io): Lifelike AI voices, dubbing and sound effects. [Midjourney](https://www.midjourney.com): Image generation known for its striking style. [Suno](https://suno.com): Make full songs from a prompt.
+
+Open-source picks:
+
+- [ComfyUI](https://geeking.ai/tools/comfyui/): Node-based studio for image and video models. The power user's choice. (152,065 stars, +1011 this week, GPL-3.0, github.com/Comfy-Org/ComfyUI)
+- [Whisper](https://geeking.ai/tools/whisper/): OpenAI's speech recognition model for dozens of languages. (115,150 stars, +549 this week, MIT, github.com/openai/whisper)
+- [OmniVoice](https://geeking.ai/tools/omnivoice/): High-quality voice cloning text-to-speech for a huge range of languages. (18,592 stars, +522 this week, Apache-2.0, github.com/k2-fsa/OmniVoice)
+- [Fish Speech](https://geeking.ai/tools/fish-speech/): Multilingual text-to-speech and voice cloning from a few seconds of audio. (34,234 stars, +108 this week, custom license, github.com/fishaudio/fish-speech)
+- [Kokoro](https://geeking.ai/tools/kokoro/): Small text-to-speech model that sounds far better than its size suggests. (10,904 stars, +140 this week, Apache-2.0, github.com/hexgrad/kokoro)
+- [PaddleOCR](https://geeking.ai/tools/paddleocr/): Turn PDFs and images into structured data for AI. (94,696 stars, +415 this week, Apache-2.0, github.com/PaddlePaddle/PaddleOCR)
+- [Locally Uncensored](https://geeking.ai/tools/locally-uncensored/): All-in-one local AI studio: chat, image and video generation in one app. (9,909 stars, +1730 this week, AGPL-3.0, github.com/PurpleDoubleD/locally-uncensored)
+- [Chatterbox](https://geeking.ai/tools/chatterbox/): Open text-to-speech with emotion control and voice cloning. Retired by its makers in August 2026. (28,969 stars, +263 this week, MIT, github.com/resemble-ai/chatterbox)
+- [Segment Anything](https://geeking.ai/tools/segment-anything/): Meta's model that cuts out any object in an image from a click or a box. (55,267 stars, +21 this week, Apache-2.0, github.com/facebookresearch/segment-anything)
+
+## Learn AI
+Free courses, books and tutorials from people who build this stuff, from prompt basics to training an LLM from scratch.
+
+Best-known apps (paid or free): [The AI Operator](https://www.skool.com/ai-operator): Build your first AI agent in 7 days, then use it at work or sell automations to clients. [DeepLearning.AI](https://www.deeplearning.ai): Short courses on building with AI, from Andrew Ng's team. [fast.ai](https://www.fast.ai): A free, practical deep learning course.
+
+Open-source picks:
+
+- [LLMs from Scratch](https://geeking.ai/tools/llms-from-scratch/): Sebastian Raschka builds a ChatGPT-like model in PyTorch, step by step. Companion code to his book. (110,209 stars, +313 this week, custom license, github.com/rasbt/LLMs-from-scratch)
+- [Prompt Engineering Tutorial](https://geeking.ai/tools/prompt-engineering-tutorial/): Anthropic's interactive, hands-on course on writing better prompts. (40,855 stars, +416 this week, custom license, github.com/anthropics/prompt-eng-interactive-tutorial)
+- [AI for Beginners](https://geeking.ai/tools/ai-for-beginners/): Microsoft's free 12-week curriculum covering the basics of AI. (72,042 stars, +282 this week, MIT, github.com/microsoft/AI-For-Beginners)
+- [Hands-On LLMs](https://geeking.ai/tools/hands-on-llms/): Code and notebooks for the O'Reilly book Hands-On Large Language Models. (30,698 stars, +44 this week, Apache-2.0, github.com/HandsOnLLM/Hands-On-Large-Language-Models)
+- [AI Engineering](https://geeking.ai/tools/ai-engineering/): Chip Huyen's resources for AI engineers, from her book AI Engineering. (18,706 stars, +87 this week, custom license, github.com/chiphuyen/aie-book)
+- [LLM Engineering](https://geeking.ai/tools/llm-engineering/): Code for Ed Donner's course on mastering LLM engineering. (8,293 stars, +61 this week, MIT, github.com/ed-donner/llm_engineering)
+- [Gemini Cookbook](https://geeking.ai/tools/gemini-cookbook/): Google's examples and guides for building with the Gemini API. (18,287 stars, +87 this week, Apache-2.0, github.com/google-gemini/cookbook)
+- [Claude Cookbooks](https://geeking.ai/tools/claude-cookbooks/): Anthropic's notebooks for building with Claude: tool use, RAG, agents and more. (56,519 stars, +361 this week, MIT, github.com/anthropics/claude-cookbooks)
+- [MiniMind](https://geeking.ai/tools/minimind/): Train your own small LLM from scratch in about two hours. (77,515 stars, +802 this week, Apache-2.0, github.com/jingyaogong/minimind)
+
+## Skill collections
+Big directories and curated lists of agent skills, plugins, prompts and templates to raid for your own setup.
+
+- [Anthropic Skills](https://geeking.ai/tools/anthropic-skills/): Anthropic's official skills for Claude, plus the spec for writing your own. (209,849 stars, +2451 this week, custom license, github.com/anthropics/skills)
+- [Claude Plugins (Official)](https://geeking.ai/tools/claude-plugins-official/): Anthropic's managed directory of high-quality Claude Code plugins. (50,239 stars, +535 this week, Apache-2.0, github.com/anthropics/claude-plugins-official)
+- [Awesome Agent Skills](https://geeking.ai/tools/awesome-agent-skills/): A curated collection of agent skills from official teams and the community. (38,236 stars, MIT, github.com/VoltAgent/claude-code-skills)
+- [Awesome Claude Code](https://geeking.ai/tools/awesome-claude-code/): Hand-picked resources for Claude Code. (60,354 stars, +432 this week, custom license, github.com/hesreallyhim/awesome-claude-code)
+- [Claude Skills (Rezvani)](https://geeking.ai/tools/claude-skills-rezvani/): A huge pack of Claude Code skills, agents and plugins. (31,440 stars, +237 this week, MIT, github.com/alirezarezvani/claude-skills)
+- [Awesome Claude Skills](https://geeking.ai/tools/awesome-claude-skills/): Curated list of Claude skills and resources. (81,915 stars, +379 this week, custom license, github.com/ComposioHQ/awesome-claude-skills)
+- [Claude Code Templates](https://geeking.ai/tools/claude-code-templates/): Registry and CLI for Claude Code agents, commands, skills, hooks and MCPs. (35,129 stars, +154 this week, MIT, github.com/davila7/claude-code-templates)
+- [Agency Agents](https://geeking.ai/tools/agency-agents/): A full AI agency of specialist agents, from frontend to community management. (176,927 stars, +2749 this week, MIT, github.com/msitarzewski/agency-agents)
+- [Agentic Awesome Skills](https://geeking.ai/tools/agentic-awesome-skills/): Thousands of reusable skills for Claude Code, Codex, Cursor and Gemini CLI. (52,078 stars, +677 this week, MIT, github.com/sickn33/agentic-awesome-skills)
+- [Cursor Plugins](https://geeking.ai/tools/cursor-plugins/): Cursor's plugin specification and official plugins. (26,408 stars, +2786 this week, custom license, github.com/cursor/plugins)
+- [Gemini Skills](https://geeking.ai/tools/gemini-skills/): Google's skills for the Gemini API and SDKs. (7,030 stars, +1173 this week, Apache-2.0, github.com/google-gemini/gemini-skills)
+
+## Open-source alternatives
+- [Claude Code alternatives](https://geeking.ai/alternatives/claude-code/): The best open-source alternative to Claude Code is opencode: it works the same way in your terminal and isn't tied to one company's models. Pick Codex CLI if you already pay for ChatGPT, Cline if you'd rather stay in your editor, and Aider if you want every change saved to git.
+- [Cursor alternatives](https://geeking.ai/alternatives/cursor/): The best open-source alternative to Cursor is Cline if you use VS Code: you keep your editor and add the agent as an extension. Kilo Code is the better choice if you want a big list of models without setting up API keys.
+- [GitHub Copilot alternatives](https://geeking.ai/alternatives/github-copilot/): The best open-source alternative to GitHub Copilot is Kilo Code, because it covers the same places: VS Code, JetBrains and the terminal. For automatic reviews on your code changes, add Open Code Review.
+- [ChatGPT alternatives](https://geeking.ai/alternatives/chatgpt/): The best open-source alternative to ChatGPT is Jan if you want an app you just download, and Open WebUI if you want a ChatGPT-style site for yourself or your team. Both can run fully offline with open models.
+- [NotebookLM alternatives](https://geeking.ai/alternatives/notebooklm/): The best open-source alternative to NotebookLM is Open Notebook. It does the same core job, answering questions from your sources and turning them into podcasts, and it works with 20+ AI providers. SurfSense is the better pick if you want a normal desktop app for confidential files.
+- [Perplexity alternatives](https://geeking.ai/alternatives/perplexity/): The best open-source alternative to Perplexity for deep questions is GPT Researcher, which searches the web and writes a report with citations. If what you want is people's real opinions, last30days searches Reddit, X and YouTube instead.
+- [Zapier alternatives](https://geeking.ai/alternatives/zapier/): The best open-source alternative to Zapier is Activepieces: it's simple enough for non-technical people and its community edition is MIT licensed. n8n is more powerful and has far more integrations, but its licence is fair-code, not open source.
+- [CapCut alternatives](https://geeking.ai/alternatives/capcut/): The best open-source alternative to CapCut is Concat. It's a normal video editor with auto-captions, background removal, effects and 4K export, with no watermark, account or paywall, and it runs on your own computer.
+- [OpusClip alternatives](https://geeking.ai/alternatives/opusclip/): The best open-source alternative to OpusClip is AutoClip. Give it a link, a video file or a live stream replay and it finds the best moments, follows the speaker, adds captions and exports clips ready to post.
+- [Granola and Otter alternatives](https://geeking.ai/alternatives/granola/): The best open-source alternative to Granola and Otter is Yogurt. It records your calls without a bot joining, writes the transcript and summary on your own computer, and names who said what, for free. Meetily is a strong second if you want to choose which AI writes the summary.
+- [ElevenLabs alternatives](https://geeking.ai/alternatives/elevenlabs/): The best open-source alternative to ElevenLabs is OmniVoice. It clones voices, supports more than 600 languages and has an Apache 2.0 license. Kokoro is better if you need something small and fast and don't need voice cloning.
+- [LM Studio alternatives](https://geeking.ai/alternatives/lm-studio/): The best open-source alternative to LM Studio is Jan, because it's also a desktop app where you download models and chat. If you mostly want to run models for other apps, use Ollama.
+- [Gamma alternatives](https://geeking.ai/alternatives/gamma/): The best open-source alternative to Gamma depends on the file you need. GenOffice creates real PowerPoint files you can edit, and Dashi PPT is better if you want designed web slides from a coding agent.
+
+## Comparisons
+- [opencode vs Codex CLI](https://geeking.ai/compare/opencode-vs-codex-cli/): Choose opencode if you want to switch between AI models from different companies. Choose Codex CLI if you pay for ChatGPT, since you can sign in with that plan.
+- [Aider vs opencode](https://geeking.ai/compare/aider-vs-opencode/): Choose Aider if you want small, controlled edits with a git commit for each one. Choose opencode if you want an agent that works through a bigger task on its own.
+- [Cline vs Kilo Code](https://geeking.ai/compare/cline-vs-kilo-code/): They're very close. Choose Cline if you want a well-known agent that asks before each step, and Kilo Code if you want to start without API keys or need an open-source JetBrains plugin.
+- [Ollama vs llama.cpp](https://geeking.ai/compare/ollama-vs-llama-cpp/): Choose Ollama if you just want a model running with one command. Choose llama.cpp if you want to control the details, like quantization, GPU use and server settings.
+- [Ollama vs vLLM](https://geeking.ai/compare/ollama-vs-vllm/): Choose Ollama for your own computer. Choose vLLM for a server that has to answer many people at once.
+- [n8n vs Activepieces](https://geeking.ai/compare/n8n-vs-activepieces/): Choose n8n if you want the most integrations and don't mind a steeper start. Choose Activepieces if non-technical people will use it or you need a true open-source license.
+- [n8n vs Dify](https://geeking.ai/compare/n8n-vs-dify/): Choose n8n to connect apps and automate tasks. Choose Dify to build an AI app or chatbot that answers from your documents. Plenty of teams use both.
+- [LangGraph vs CrewAI](https://geeking.ai/compare/langgraph-vs-crewai/): Choose LangGraph if you need control over every step. Choose CrewAI if you want several agents with roles working together and a faster first version.
+- [LangGraph vs Pydantic AI](https://geeking.ai/compare/langgraph-vs-pydantic-ai/): Choose Pydantic AI for most Python apps, because it's simpler and checks your types. Choose LangGraph when your agent has many branches, long runs or saved state.
+- [Firecrawl vs Crawl4AI](https://geeking.ai/compare/firecrawl-vs-crawl4ai/): Choose Crawl4AI if you want a free Python crawler you run yourself under a permissive license. Choose Firecrawl if you'd rather call an API, or need web search and SDKs on top of scraping.
+- [Browser Use vs Skyvern](https://geeking.ai/compare/browser-use-vs-skyvern/): Choose Browser Use if you're a developer adding a browser to an agent. Choose Skyvern if you want to automate the same business task, like filling forms, across many websites without code.
+- [claude-mem vs Mem0](https://geeking.ai/compare/claude-mem-vs-mem0/): They solve different problems. Choose claude-mem to give your own coding agent a memory. Choose Mem0 if you're building an app that has to remember its users.
+- [Open Notebook vs SurfSense](https://geeking.ai/compare/open-notebook-vs-surfsense/): Choose Open Notebook if you want the closest thing to NotebookLM and are comfortable with Docker. Choose SurfSense if you want a regular desktop app that also edits your documents.
+- [Yogurt vs Meetily](https://geeking.ai/compare/yogurt-vs-meetily/): Choose Yogurt if you want speaker names for free and nothing to set up. Choose Meetily if you want to pick which AI writes your summaries.
+
+## Free AI tiers and deals
+- [Google AI Studio](https://aistudio.google.com/): Try Gemini models in the browser and get an API key with a free, rate-limited tier.
+- [Groq](https://console.groq.com/): Very fast inference for open models like Llama and Qwen, with a free tier for developers.
+- [OpenRouter free models](https://openrouter.ai/models?max_price=0): One API for hundreds of models. Some are offered free, with rate limits.
+- [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/): Run open models on Cloudflare's network with a free daily allocation.
+- [Hugging Face Spaces](https://huggingface.co/spaces): Host Gradio and Streamlit AI demos for free on basic CPU hardware.
+- [Google Colab](https://colab.research.google.com/): Notebooks with free access to GPUs, subject to availability. Good for trying fine-tuning scripts.
+- [Kaggle Notebooks](https://www.kaggle.com/code): Free notebooks with a weekly GPU quota and lots of public datasets.
+- [GitHub Copilot Free](https://github.com/features/copilot/plans): A free Copilot plan with a monthly limit on completions and chat messages.
+- [GitHub Student Developer Pack](https://education.github.com/pack): Verified students get Copilot Pro and a long list of developer tools at no cost.

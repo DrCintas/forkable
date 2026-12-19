@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini Skills: agent skill library, install and alternatives</title>
+<meta name="description" content="Google&#39;s skills for the Gemini API and SDKs. See how to install it, its license and the best alternatives.">
+<link rel="canonical" href="https://geeking.ai/tools/gemini-skills/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Geeking">
+<meta property="og:title" content="Gemini Skills: agent skill library, install and alternatives">
+<meta property="og:description" content="Google&#39;s skills for the Gemini API and SDKs. See how to install it, its license and the best alternatives.">
+<meta property="og:url" content="https://geeking.ai/tools/gemini-skills/">
+<meta property="og:image" content="https://geeking.ai/og/geekingai.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="geekingAI: the best AI tools for every job, open source first">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://geeking.ai/og/geekingai.png?v=3">
+<meta name="twitter:site" content="@dr_cintas">
+<meta name="twitter:creator" content="@dr_cintas">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23d4ff3f%22%20stroke%3D%22%23111%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2217%22%20r%3D%224.7%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2217%22%20r%3D%224.7%22%2F%3E%3Cpath%20d%3D%22M14.7%2016c.8-.8%201.8-.8%202.6%200M5.4%2015.5%204.6%2011.5M26.6%2015.5l.8-4%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="alternate" type="text/plain" title="LLM-readable index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=1797714460945">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geeking.ai/#org","name":"Geeking","alternateName":["Geeking AI","geeking.ai"],"url":"https://geeking.ai/","logo":"https://geeking.ai/logo.png","description":"Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.","founder":{"@id":"https://geeking.ai/about/#author"},"sameAs":["https://github.com/DrCintas/forkable"]},{"@type":"Person","@id":"https://geeking.ai/about/#author","name":"Dr. Alvaro Cintas","url":"https://geeking.ai/about/","jobTitle":"Professor","description":"Professor with a PhD in Computer Science & Engineering. Writes the Simplifying AI newsletter.","sameAs":["https://x.com/dr_cintas","https://www.simplifyingai.co/"]},{"@type":"WebSite","@id":"https://geeking.ai/#website","url":"https://geeking.ai/","name":"Geeking","alternateName":["Geeking AI","geeking.ai"],"description":"Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.","publisher":{"@id":"https://geeking.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://geeking.ai/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"SoftwareSourceCode","name":"Gemini Skills","description":"Google's skills for the Gemini API and SDKs.","url":"https://geeking.ai/tools/gemini-skills/","codeRepository":"https://github.com/google-gemini/gemini-skills","programmingLanguage":"Python","license":"https://spdx.org/licenses/Apache-2.0.html","dateCreated":"2026-02-06T04:17:28Z","dateModified":"2026-12-18T16:38:38Z","author":{"@type":"Organization","name":"google-gemini","url":"https://github.com/google-gemini"},"keywords":"Skill collections, gemini, gemini-api, skills","interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/LikeAction","userInteractionCount":7030}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://geeking.ai/"},{"@type":"ListItem","position":2,"name":"Skill collections","item":"https://geeking.ai/category/skill-libraries/"},{"@type":"ListItem","position":3,"name":"Gemini Skills","item":"https://geeking.ai/tools/gemini-skills/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Gemini Skills?","acceptedAnswer":{"@type":"Answer","text":"Google&#39;s skills for the Gemini API and SDKs. The code is on GitHub (google-gemini/gemini-skills), where it has 7,030 stars."}},{"@type":"Question","name":"How do I install Gemini Skills?","acceptedAnswer":{"@type":"Answer","text":"In your terminal, run npx skills add google-gemini/gemini-skills. The README covers other systems and setup."}},{"@type":"Question","name":"Is Gemini Skills free and open source?","acceptedAnswer":{"@type":"Answer","text":"Yes. Gemini Skills is free to use, and its source code is on GitHub under the Apache License 2.0."}},{"@type":"Question","name":"How popular is Gemini Skills right now?","acceptedAnswer":{"@type":"Answer","text":"It gained 1,173 GitHub stars in the last 7 days, #29 among AI repos on GitHub Trending this week. Since it launched on Feb 6, 2026 it has averaged 22 stars a day. Its last commit was on Dec 18, 2026."}},{"@type":"Question","name":"What are good alternatives to Gemini Skills?","acceptedAnswer":{"@type":"Answer","text":"Other agent skill libraries we list: Anthropic Skills, Claude Plugins (Official), Awesome Agent Skills, Awesome Claude Code."}}]}]}</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" aria-label="Geeking home"><span class="mark" aria-hidden="true"><svg viewBox="2 8 28 16" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="17" r="4.7"/><circle cx="22" cy="17" r="4.7"/><path d="M14.7 16c.8-.8 1.8-.8 2.6 0M5.4 15.5 4.6 11.5M26.6 15.5l.8-4"/></g></svg></span><span class="logo-word">geekingAI</span></a>
+  <nav class="nav">
+    <div class="nav-links"><a href="/category/">Browse</a><a href="/alternatives/">Alternatives</a><a href="/#news">News</a><a href="/advertise/">Sponsor</a></div>
+    <button class="kbd-btn" type="button" data-open-search aria-label="Search"><span>Search</span><kbd>/</kbd></button>
+    <a class="btn small lime" href="/academy/"><span class="ac-e" aria-hidden="true">🎓 </span>Academy</a>
+  </nav>
+</header>
+<div class="ticker" aria-label="Live updates">
+  <span class="ticker-label"><span class="live-dot"></span>Live</span>
+  <div class="ticker-track"><div class="ticker-move" id="ticker"><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news own" href="https://www.simplifyingai.co/p/anthropic-launches-quick-write-for-claude" target="_blank" rel="noopener"><span class="tk-src">Simplifying AI</span>🎙️ Anthropic Launches Quick Write For Claude <small><time datetime="2026-12-18T16:07:49.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ <small><time datetime="2026-12-19T20:43:28.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? <small><time datetime="2026-12-19T20:05:57.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>OpenAI&#39;s AI agents took on more research decisions while humans lost track <small><time datetime="2026-12-19T18:46:58.000Z" data-ago></time></small></a><a class="tk tk-ad" href="/advertise/"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Your tool here</b>, seen by everyone who visits</a><a class="tk news" href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>The year AI got better, and the backlash got worse <small><time datetime="2026-12-19T15:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>OpenAI launches Skydive to let ChatGPT control computers via live video <small><time datetime="2026-12-19T14:30:32.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level <small><time datetime="2026-12-19T14:17:14.000Z" data-ago></time></small></a><a class="tk news" href="https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Of course AI can’t make GTA VI <small><time datetime="2026-12-19T14:00:00.000Z" data-ago></time></small></a><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news" href="https://www.theverge.com/tech/1059462/best-things-installer-2026" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Our favorite Installer things of 2026 <small><time datetime="2026-12-19T13:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>Celebrities Aren’t the Worst Part of the Border Control Data Exposures <small><time datetime="2026-12-19T13:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/dune-ai-weapons-warfare/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>The ‘Dune’ Universe Hates AI Weapons. We All Should <small><time datetime="2026-12-19T11:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse <small><time datetime="2026-12-18T23:43:27.000Z" data-ago></time></small></a><a class="tk tk-ad" href="/advertise/"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Your tool here</b>, seen by everyone who visits</a><a class="tk news" href="https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>Mom sues Google, says Gemini urged teen daughter to run away <small><time datetime="2026-12-18T21:59:31.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>Drone swarm talks like dolphins to hide military comms while hunting subs <small><time datetime="2026-12-18T17:59:32.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>Anthropic wants to solve biology. It needs scientists’ help. <small><time datetime="2026-12-18T17:00:22.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>A Kill Switch for AI Chips Is a Security Nightmare <small><time datetime="2026-12-18T16:00:00.000Z" data-ago></time></small></a><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news" href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener"><span class="tk-src">Google</span>Google’s 2026 year in review: Research breakthroughs for the agentic era <small><time datetime="2026-12-18T16:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener"><span class="tk-src">OpenAI</span>Staying in the loop: Measuring human oversight of agent-mediated AI research <small><time datetime="2026-12-18T11:30:00.000Z" data-ago></time></small></a><a class="tk news" href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener"><span class="tk-src">OpenAI</span>How we built Intelligent UI in ChatGPT <small><time datetime="2026-12-18T08:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener"><span class="tk-src">OpenAI</span>Introducing GPT-Live-1.2 with full-duplex video <small><time datetime="2026-12-18T08:00:00.000Z" data-ago></time></small></a></div></div>
+</div>
+<main>
+
+<article class="tool" style="--c:#946800">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/category/skill-libraries/">Skill collections</a><span>/</span><span aria-current="page">Gemini Skills</span></nav>
+  <header class="tool-head">
+    <img class="av big" src="https://avatars.githubusercontent.com/u/161781182?v=4&amp;s=144" width="72" height="72" alt="" loading="lazy" decoding="async">
+    <div>
+      <div class="tool-tags"><span class="sticker" style="--c:#946800">📚 Collections</span><span class="sticker hotsticker">🔥 #29 this week</span></div>
+      <h1 class="h1">Gemini Skills</h1>
+      <p class="repo">google-gemini/gemini-skills</p>
+    </div>
+  </header>
+  <p class="lede">Google&#39;s skills for the Gemini API and SDKs.</p>
+  
+  <div class="tiles">
+    <div class="tile"><span class="tile-n">7,030</span><span class="tile-l">GitHub stars</span></div>
+    <div class="tile hot"><span class="tile-n">+1,173</span><span class="tile-l">Stars this week</span></div>
+    <div class="tile"><span class="tile-n">22</span><span class="tile-l">Stars per day since launch</span></div>
+    <div class="tile"><span class="tile-n small">Dec 18, 2026</span><span class="tile-l">Last commit</span></div>
+  </div>
+  <figure class="chart"><figcaption>Stars over the last 15 days</figcaption><svg viewBox="0 0 560 120" preserveAspectRatio="none"><polygon points="0,120 0.0,112.0 40.0,111.0 80.0,110.0 120.0,108.3 160.0,106.2 200.0,103.2 240.0,102.8 280.0,101.8 320.0,101.2 360.0,99.5 400.0,98.1 440.0,90.3 480.0,67.9 520.0,33.8 560.0,8.0 560,120"/><polyline points="0.0,112.0 40.0,111.0 80.0,110.0 120.0,108.3 160.0,106.2 200.0,103.2 240.0,102.8 280.0,101.8 320.0,101.2 360.0,99.5 400.0,98.1 440.0,90.3 480.0,67.9 520.0,33.8 560.0,8.0"/></svg><div class="chart-ends"><span>5,096</span><span>7,030</span></div></figure>
+  <section class="use">
+    <h2 class="h2">Use it</h2>
+    <div class="tabs" data-tabs>
+      <div class="tab-btns"><button type="button" class="on">Ask your agent</button><button type="button">Install it</button><button type="button">Clone it</button></div>
+      <div class="tab-panel"><code id="cmd-agent">Install and set up Gemini Skills from https://github.com/google-gemini/gemini-skills. Read the README first, then walk me through it.</code><button class="btn small" type="button" data-copy="#cmd-agent">Copy</button></div>
+      <div class="tab-panel" hidden><code id="cmd-install">npx skills add google-gemini/gemini-skills</code><button class="btn small" type="button" data-copy="#cmd-install">Copy</button></div>
+      <div class="tab-panel" hidden><code id="cmd-git">git clone https://github.com/google-gemini/gemini-skills.git</code><button class="btn small" type="button" data-copy="#cmd-git">Copy</button></div>
+    </div>
+    <div class="actions"><a class="btn lime" href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener">Open on GitHub ↗</a><a class="btn" href="https://ai.google.dev/gemini-api/docs" target="_blank" rel="noopener">Website ↗</a><button class="btn" type="button" data-share>Share</button></div>
+  </section>
+  <dl class="facts">
+    <div><dt>License</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Language</dt><dd>Python</dd></div>
+    <div><dt>Forks</dt><dd>714</dd></div>
+    <div><dt>Created</dt><dd>Feb 6, 2026</dd></div>
+    <div><dt>Rank in Collections</dt><dd>#11 of 11</dd></div>
+  </dl>
+  <p class="ghdesc"><span>In the repo's own words</span>Skills for the Gemini API, SDK and model/agent interactions</p>
+  <p class="topics"><span>gemini</span><span>gemini-api</span><span>skills</span></p>
+  
+  <section class="faq"><h2 class="h2">Quick answers</h2><details open><summary><h3>What is Gemini Skills?</h3></summary><p>Google&#39;s skills for the Gemini API and SDKs. The code is on GitHub (google-gemini/gemini-skills), where it has 7,030 stars.</p></details><details open><summary><h3>How do I install Gemini Skills?</h3></summary><p>In your terminal, run <code>npx skills add google-gemini/gemini-skills</code>. The <a href="https://github.com/google-gemini/gemini-skills#readme" target="_blank" rel="noopener">README</a> covers other systems and setup.</p></details><details open><summary><h3>Is Gemini Skills free and open source?</h3></summary><p>Yes. Gemini Skills is free to use, and its source code is on GitHub under the Apache License 2.0.</p></details><details open><summary><h3>How popular is Gemini Skills right now?</h3></summary><p>It gained 1,173 GitHub stars in the last 7 days, #29 among AI repos on GitHub Trending this week. Since it launched on Feb 6, 2026 it has averaged 22 stars a day. Its last commit was on Dec 18, 2026.</p></details><details open><summary><h3>What are good alternatives to Gemini Skills?</h3></summary><p>Other agent skill libraries we list: <a href="/tools/anthropic-skills/">Anthropic Skills</a>, <a href="/tools/claude-plugins-official/">Claude Plugins (Official)</a>, <a href="/tools/awesome-agent-skills/">Awesome Agent Skills</a>, <a href="/tools/awesome-claude-code/">Awesome Claude Code</a>.</p></details></section>
+</article>
+<section class="block"><div class="block-head"><div><span class="tape">Same job</span><h2 class="h2">More for skill collections</h2></div><a class="more" href="/category/skill-libraries/">All 11 →</a></div><div class="grid"><a class="card" href="/tools/anthropic-skills/" style="--c:#946800">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/76263028?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Anthropic Skills</span><span class="card-repo">anthropics/skills</span></div></div>
+  <p>Anthropic&#39;s official skills for Claude, plus the spec for writing your own.</p>
+  <span class="sticker" style="--c:#946800">📚 Collections</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 209.8k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +2.5k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.5 12.0,19.4 18.0,17.8 24.0,16.2 30.0,14.1 36.0,13.3 42.0,11.5 48.0,10.9 54.0,9.2 60.0,7.6 66.0,6.4 72.0,5.0 78.0,3.4 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/claude-plugins-official/" style="--c:#946800">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/76263028?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Claude Plugins (Official)</span><span class="card-repo">anthropics/claude-plugins-official</span></div></div>
+  <p>Anthropic&#39;s managed directory of high-quality Claude Code plugins.</p>
+  <span class="sticker" style="--c:#946800">📚 Collections</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 50.2k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +535/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.6 12.0,19.3 18.0,18.0 24.0,16.5 30.0,14.6 36.0,14.0 42.0,12.5 48.0,11.5 54.0,9.3 60.0,7.7 66.0,6.1 72.0,4.5 78.0,3.2 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/awesome-agent-skills/" style="--c:#946800">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/201282378?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Awesome Agent Skills</span><span class="card-repo">VoltAgent/claude-code-skills</span></div></div>
+  <p>A curated collection of agent skills from official teams and the community.</p>
+  <span class="sticker" style="--c:#946800">📚 Collections</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 38.2k</span>
+  <span class="chip" title="Average stars per day since the repo was created">⚡ 92/day</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 14.0,17.7 28.0,13.5 42.0,10.5 56.0,7.2 70.0,3.9 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/awesome-claude-code/" style="--c:#946800">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/172150522?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Awesome Claude Code</span><span class="card-repo">hesreallyhim/awesome-claude-code</span></div></div>
+  <p>Hand-picked resources for Claude Code.</p>
+  <span class="sticker" style="--c:#946800">📚 Collections</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 60.4k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +432/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.4 12.0,19.3 18.0,17.4 24.0,15.9 30.0,14.0 36.0,13.5 42.0,11.4 48.0,10.8 54.0,9.2 60.0,7.6 66.0,6.1 72.0,4.5 78.0,3.1 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/claude-skills-rezvani/" style="--c:#946800">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/5697919?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Claude Skills (Rezvani)</span><span class="card-repo">alirezarezvani/claude-skills</span></div></div>
+  <p>A huge pack of Claude Code skills, agents and plugins.</p>
+  <span class="sticker" style="--c:#946800">📚 Collections</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 31.4k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +237/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.5 12.0,19.1 18.0,17.5 24.0,15.7 30.0,13.5 36.0,12.9 42.0,11.5 48.0,10.9 54.0,8.7 60.0,6.7 66.0,5.3 72.0,4.5 78.0,3.0 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/awesome-claude-skills/" style="--c:#946800">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/128464815?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Awesome Claude Skills</span><span class="card-repo">ComposioHQ/awesome-claude-skills</span></div></div>
+  <p>Curated list of Claude skills and resources.</p>
+  <span class="sticker" style="--c:#946800">📚 Collections</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 81.9k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +379/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 6.0,20.2 12.0,19.0 18.0,17.6 24.0,15.9 30.0,14.0 36.0,13.1 42.0,10.8 48.0,10.3 54.0,8.4 60.0,6.8 66.0,5.3 72.0,4.3 78.0,3.2 84.0,2.0"/></svg>
+</div>
+</a></div></section>
+<section class="nl" aria-label="Newsletter">
+  <div class="nl-text">
+    <span class="tape">Daily · Free</span>
+    <h2>Learn AI in 5 minutes a day.</h2>
+    <p>The latest open-source tools and how to actually use them. Join 39,000+ readers of <a href="https://www.simplifyingai.co/" target="_blank" rel="noopener">Simplifying AI</a>.</p>
+  </div>
+  <div class="nl-form ">
+    <div class="nl-embed"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="ce95beb0-4063-4ea3-a93f-6f932a102a7e"></script></div>
+    <div class="nl-subbed" role="status">✓ You're subscribed. See you tomorrow!</div>
+    <a class="btn lime nl-fallback" href="https://www.simplifyingai.co/subscribe" target="_blank" rel="noopener">Subscribe free →</a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-grid">
+    <div><a class="logo" href="/"><span class="mark" aria-hidden="true"><svg viewBox="2 8 28 16" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="17" r="4.7"/><circle cx="22" cy="17" r="4.7"/><path d="M14.7 16c.8-.8 1.8-.8 2.6 0M5.4 15.5 4.6 11.5M26.6 15.5l.8-4"/></g></svg></span><span class="logo-word">geekingAI</span></a>
+      <p>Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.</p>
+      <p class="fine">Made by <a href="https://x.com/dr_cintas" target="_blank" rel="noopener">Dr. Alvaro Cintas</a>. GitHub data refreshed Dec 19, 2026.</p></div>
+    <div><h3>Use cases</h3><a href="/category/marketing/">📣 Marketing</a><a href="/category/seo/">🔎 SEO &amp; GEO</a><a href="/category/video/">🎬 Video</a><a href="/category/design/">🎨 Design</a><a href="/category/writing/">✍️ Writing</a><a href="/category/research/">🧠 Research</a><a href="/category/business/">💼 Business</a><a href="/category/assistants/">🤖 Assistants</a><a href="/category/dev-skills/">🛠️ Dev skills</a><a href="/category/coding-agents/">⌨️ Coding agents</a></div>
+    <div><h3>&nbsp;</h3><a href="/category/memory/">🗂️ Memory</a><a href="/category/browser-agents/">🖱️ Computer use</a><a href="/category/mcp/">🔌 MCP</a><a href="/category/security/">🛡️ Security</a><a href="/category/build/">🧩 Build</a><a href="/category/local-ai/">💻 Local AI</a><a href="/category/media-models/">🎙️ Image &amp; voice</a><a href="/category/learn/">🎓 Learn</a><a href="/category/skill-libraries/">📚 Collections</a></div>
+    <div><h3>Site</h3><a href="/trending/">This week's top AI repos</a><a href="/alternatives/">Open-source alternatives</a><a href="/compare/">Comparisons</a><a href="/free/">Free AI tools</a><a href="/advertise/">Sponsor</a><a href="/academy/">Academy</a><a href="/submit/">Submit a tool</a><a href="/about/">About &amp; contact</a><a href="/llms.txt">llms.txt</a></div>
+  </div>
+</footer>
+<div class="palette" id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-label="Search tools">
+    <input id="pq" type="search" placeholder="Search 224 tools… try “seo”, “video”, “memory”" autocomplete="off">
+    <ul id="pr"></ul>
+    <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div>
+<script id="fk-data" type="application/json">{"base":"","v":1797714460945}</script>
+<script src="/app.js?v=1797714460945" defer></script>
+</body>
+</html>
