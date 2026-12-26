@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FastMCP: MCP tool, install and alternatives · Geeking</title>
+<meta name="description" content="The fast, Pythonic way to build MCP servers and clients. See how to install it, its license and the best alternatives.">
+<link rel="canonical" href="https://geeking.ai/tools/fastmcp/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Geeking">
+<meta property="og:title" content="FastMCP: MCP tool, install and alternatives · Geeking">
+<meta property="og:description" content="The fast, Pythonic way to build MCP servers and clients. See how to install it, its license and the best alternatives.">
+<meta property="og:url" content="https://geeking.ai/tools/fastmcp/">
+<meta property="og:image" content="https://geeking.ai/og/geekingai.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="geekingAI: the best AI tools for every job, open source first">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://geeking.ai/og/geekingai.png?v=3">
+<meta name="twitter:site" content="@dr_cintas">
+<meta name="twitter:creator" content="@dr_cintas">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23d4ff3f%22%20stroke%3D%22%23111%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2217%22%20r%3D%224.7%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2217%22%20r%3D%224.7%22%2F%3E%3Cpath%20d%3D%22M14.7%2016c.8-.8%201.8-.8%202.6%200M5.4%2015.5%204.6%2011.5M26.6%2015.5l.8-4%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="alternate" type="text/plain" title="LLM-readable index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=1798304864944">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geeking.ai/#org","name":"Geeking","alternateName":["Geeking AI","geeking.ai"],"url":"https://geeking.ai/","logo":"https://geeking.ai/logo.png","description":"Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.","founder":{"@id":"https://geeking.ai/about/#author"},"sameAs":["https://github.com/DrCintas/forkable"]},{"@type":"Person","@id":"https://geeking.ai/about/#author","name":"Dr. Alvaro Cintas","url":"https://geeking.ai/about/","jobTitle":"Professor","description":"Professor with a PhD in Computer Science & Engineering. Writes the Simplifying AI newsletter.","sameAs":["https://x.com/dr_cintas","https://www.simplifyingai.co/"]},{"@type":"WebSite","@id":"https://geeking.ai/#website","url":"https://geeking.ai/","name":"Geeking","alternateName":["Geeking AI","geeking.ai"],"description":"Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.","publisher":{"@id":"https://geeking.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://geeking.ai/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"SoftwareSourceCode","name":"FastMCP","description":"The fast, Pythonic way to build MCP servers and clients.","url":"https://geeking.ai/tools/fastmcp/","codeRepository":"https://github.com/PrefectHQ/fastmcp","programmingLanguage":"Python","license":"https://spdx.org/licenses/Apache-2.0.html","dateCreated":"2024-11-30T01:47:40Z","dateModified":"2026-12-26T16:42:11Z","author":{"@type":"Organization","name":"PrefectHQ","url":"https://github.com/PrefectHQ"},"keywords":"MCP servers, agents, fastmcp, llms, mcp, mcp-clients, mcp-servers, mcp-tools, model-context-protocol","interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/LikeAction","userInteractionCount":29131}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://geeking.ai/"},{"@type":"ListItem","position":2,"name":"MCP servers","item":"https://geeking.ai/category/mcp/"},{"@type":"ListItem","position":3,"name":"FastMCP","item":"https://geeking.ai/tools/fastmcp/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is FastMCP?","acceptedAnswer":{"@type":"Answer","text":"The fast, Pythonic way to build MCP servers and clients. The code is on GitHub (PrefectHQ/fastmcp), where it has 29,131 stars."}},{"@type":"Question","name":"How do I install FastMCP?","acceptedAnswer":{"@type":"Answer","text":"In your terminal, run uv add fastmcp. The README covers other systems and setup."}},{"@type":"Question","name":"Is FastMCP free and open source?","acceptedAnswer":{"@type":"Answer","text":"Yes. FastMCP is free to use, and its source code is on GitHub under the Apache License 2.0."}},{"@type":"Question","name":"How popular is FastMCP right now?","acceptedAnswer":{"@type":"Answer","text":"It gained 68 GitHub stars in the last 7 days. Since it launched on Nov 30, 2024 it has averaged 39 stars a day. Its last commit was on Dec 26, 2026."}},{"@type":"Question","name":"What are good alternatives to FastMCP?","acceptedAnswer":{"@type":"Answer","text":"Other MCP servers we list: MCP Reference Servers, Playwright MCP, GitHub MCP Server, Apify MCP."}}]}]}</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" aria-label="Geeking home"><span class="mark" aria-hidden="true"><svg viewBox="2 8 28 16" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="17" r="4.7"/><circle cx="22" cy="17" r="4.7"/><path d="M14.7 16c.8-.8 1.8-.8 2.6 0M5.4 15.5 4.6 11.5M26.6 15.5l.8-4"/></g></svg></span><span class="logo-word">geekingAI</span></a>
+  <nav class="nav">
+    <div class="nav-links"><a href="/category/">Browse</a><a href="/alternatives/">Alternatives</a><a href="/#news">News</a><a href="/advertise/">Sponsor</a></div>
+    <button class="kbd-btn" type="button" data-open-search aria-label="Search"><span>Search</span><kbd>/</kbd></button>
+    <a class="btn small lime" href="/academy/"><span class="ac-e" aria-hidden="true">🎓 </span>Academy</a>
+  </nav>
+</header>
+<div class="ticker" aria-label="Live updates">
+  <span class="ticker-label"><span class="live-dot"></span>Live</span>
+  <div class="ticker-track"><div class="ticker-move" id="ticker"><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news own" href="https://www.simplifyingai.co/p/xai-brings-grok-bot-to-imessage" target="_blank" rel="noopener"><span class="tk-src">Simplifying AI</span>💬 xAI Brings Grok Bot To iMessage <small><time datetime="2026-12-23T14:34:21.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>Don&#39;t push ChatGPT and other chatbots too hard on medical advice, study warns <small><time datetime="2026-12-26T13:36:24.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half <small><time datetime="2026-12-26T11:32:50.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use <small><time datetime="2026-12-26T10:30:00.000Z" data-ago></time></small></a><a class="tk tk-ad" href="/advertise/"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Your tool here</b>, seen by everyone who visits</a><a class="tk news" href="https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&#39;s voice, accent and all <small><time datetime="2026-12-26T10:19:36.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>You’ll Need to Update Your Phone More Often Now <small><time datetime="2026-12-26T10:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>2026 was the year AI pace-quitting became a thing <small><time datetime="2026-12-25T23:25:29.000Z" data-ago></time></small></a><a class="tk news" href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Jensen Huang and the dark side of the founder myth <small><time datetime="2026-12-25T12:00:00.000Z" data-ago></time></small></a><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news" href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>In defense of OpenAI’s anti-capitalist poet AI agents <small><time datetime="2026-12-24T22:32:42.000Z" data-ago></time></small></a><a class="tk news" href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul <small><time datetime="2026-12-24T18:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>Why tech made us feel insane this year <small><time datetime="2026-12-24T16:01:28.000Z" data-ago></time></small></a><a class="tk news" href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Meta employees knew AI answers might ‘drive traffic away from publishers’ <small><time datetime="2026-12-24T13:08:03.000Z" data-ago></time></small></a><a class="tk tk-ad" href="/advertise/"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Your tool here</b>, seen by everyone who visits</a><a class="tk news" href="https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>The Year the Internet Learned to Stop Worrying and Love Fake Content <small><time datetime="2026-12-24T11:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" target="_blank" rel="noopener"><span class="tk-src">MIT Tech Review</span>AI is giving people an extreme case of future shock <small><time datetime="2026-12-24T10:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts <small><time datetime="2026-12-23T18:30:32.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” <small><time datetime="2026-12-23T17:22:03.000Z" data-ago></time></small></a><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news" href="https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/" target="_blank" rel="noopener"><span class="tk-src">MIT Tech Review</span>See the data behind our investigation of deaths at the border <small><time datetime="2026-12-23T17:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/" target="_blank" rel="noopener"><span class="tk-src">MIT Tech Review</span>Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it. <small><time datetime="2026-12-23T17:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>US AI regulations, from principles to (a lack of) actions <small><time datetime="2026-12-23T16:01:07.000Z" data-ago></time></small></a><a class="tk news" href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener"><span class="tk-src">OpenAI</span>Animating worlds <small><time datetime="2026-12-23T00:00:00.000Z" data-ago></time></small></a></div></div>
+</div>
+<main>
+
+<article class="tool" style="--c:#2b9a66">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/category/mcp/">MCP servers</a><span>/</span><span aria-current="page">FastMCP</span></nav>
+  <header class="tool-head">
+    <img class="av big" src="https://avatars.githubusercontent.com/u/39270919?v=4&amp;s=144" width="72" height="72" alt="" loading="lazy" decoding="async">
+    <div>
+      <div class="tool-tags"><span class="sticker" style="--c:#2b9a66">🔌 MCP</span></div>
+      <h1 class="h1">FastMCP</h1>
+      <p class="repo">PrefectHQ/fastmcp</p>
+    </div>
+  </header>
+  <p class="lede">The fast, Pythonic way to build MCP servers and clients.</p>
+  
+  <div class="tiles">
+    <div class="tile"><span class="tile-n">29,131</span><span class="tile-l">GitHub stars</span></div>
+    <div class="tile hot"><span class="tile-n">+68</span><span class="tile-l">Stars this week</span></div>
+    <div class="tile"><span class="tile-n">39</span><span class="tile-l">Stars per day since launch</span></div>
+    <div class="tile"><span class="tile-n small">Dec 26, 2026</span><span class="tile-l">Last commit</span></div>
+  </div>
+  <figure class="chart"><figcaption>Stars over the last 22 days</figcaption><svg viewBox="0 0 560 120" preserveAspectRatio="none"><polygon points="0,120 0.0,112.0 26.7,106.9 53.3,103.0 80.0,97.1 106.7,90.9 133.3,83.5 160.0,81.1 186.7,74.5 213.3,71.7 240.0,65.9 266.7,58.4 293.3,49.4 320.0,40.8 346.7,35.4 373.3,34.6 400.0,32.2 426.7,29.1 453.3,25.6 480.0,20.5 506.7,15.8 533.3,11.1 560.0,8.0 560,120"/><polyline points="0.0,112.0 26.7,106.9 53.3,103.0 80.0,97.1 106.7,90.9 133.3,83.5 160.0,81.1 186.7,74.5 213.3,71.7 240.0,65.9 266.7,58.4 293.3,49.4 320.0,40.8 346.7,35.4 373.3,34.6 400.0,32.2 426.7,29.1 453.3,25.6 480.0,20.5 506.7,15.8 533.3,11.1 560.0,8.0"/></svg><div class="chart-ends"><span>28,865</span><span>29,131</span></div></figure>
+  <section class="use">
+    <h2 class="h2">Use it</h2>
+    <div class="tabs" data-tabs>
+      <div class="tab-btns"><button type="button" class="on">Ask your agent</button><button type="button">Install it</button><button type="button">Clone it</button></div>
+      <div class="tab-panel"><code id="cmd-agent">Install and set up FastMCP from https://github.com/PrefectHQ/fastmcp. Read the README first, then walk me through it.</code><button class="btn small" type="button" data-copy="#cmd-agent">Copy</button></div>
+      <div class="tab-panel" hidden><code id="cmd-install">uv add fastmcp</code><button class="btn small" type="button" data-copy="#cmd-install">Copy</button></div>
+      <div class="tab-panel" hidden><code id="cmd-git">git clone https://github.com/PrefectHQ/fastmcp.git</code><button class="btn small" type="button" data-copy="#cmd-git">Copy</button></div>
+    </div>
+    <div class="actions"><a class="btn lime" href="https://github.com/PrefectHQ/fastmcp" target="_blank" rel="noopener">Open on GitHub ↗</a><a class="btn" href="https://gofastmcp.com" target="_blank" rel="noopener">Website ↗</a><button class="btn" type="button" data-share>Share</button></div>
+  </section>
+  <dl class="facts">
+    <div><dt>License</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Language</dt><dd>Python</dd></div>
+    <div><dt>Forks</dt><dd>2,824</dd></div>
+    <div><dt>Created</dt><dd>Nov 30, 2024</dd></div>
+    <div><dt>Rank in MCP</dt><dd>#4 of 9</dd></div>
+  </dl>
+  <p class="ghdesc"><span>In the repo's own words</span>🚀 The fast, Pythonic way to build MCP servers and clients.</p>
+  <p class="topics"><span>agents</span><span>fastmcp</span><span>llms</span><span>mcp</span><span>mcp-clients</span><span>mcp-servers</span><span>mcp-tools</span><span>model-context-protocol</span><span>python</span></p>
+  
+  <section class="faq"><h2 class="h2">Quick answers</h2><details open><summary><h3>What is FastMCP?</h3></summary><p>The fast, Pythonic way to build MCP servers and clients. The code is on GitHub (PrefectHQ/fastmcp), where it has 29,131 stars.</p></details><details open><summary><h3>How do I install FastMCP?</h3></summary><p>In your terminal, run <code>uv add fastmcp</code>. The <a href="https://github.com/PrefectHQ/fastmcp#readme" target="_blank" rel="noopener">README</a> covers other systems and setup.</p></details><details open><summary><h3>Is FastMCP free and open source?</h3></summary><p>Yes. FastMCP is free to use, and its source code is on GitHub under the Apache License 2.0.</p></details><details open><summary><h3>How popular is FastMCP right now?</h3></summary><p>It gained 68 GitHub stars in the last 7 days. Since it launched on Nov 30, 2024 it has averaged 39 stars a day. Its last commit was on Dec 26, 2026.</p></details><details open><summary><h3>What are good alternatives to FastMCP?</h3></summary><p>Other MCP servers we list: <a href="/tools/mcp-reference-servers/">MCP Reference Servers</a>, <a href="/tools/playwright-mcp/">Playwright MCP</a>, <a href="/tools/github-mcp-server/">GitHub MCP Server</a>, <a href="/tools/apify-mcp/">Apify MCP</a>.</p></details></section>
+</article>
+<section class="block"><div class="block-head"><div><span class="tape">Same job</span><h2 class="h2">More for MCP servers</h2></div><a class="more" href="/category/mcp/">All 9 →</a></div><div class="grid"><a class="card" href="/tools/mcp-reference-servers/" style="--c:#2b9a66">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/182288589?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">MCP Reference Servers</span><span class="card-repo">modelcontextprotocol/servers</span></div></div>
+  <p>The official reference MCP servers: filesystem, Git, fetch, memory and more.</p>
+  <span class="sticker" style="--c:#2b9a66">🔌 MCP</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 93.2k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +181/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,20.6 8.0,20.1 12.0,19.2 16.0,18.1 20.0,16.8 24.0,15.8 28.0,14.6 32.0,14.3 36.0,12.4 40.0,10.7 44.0,9.9 48.0,9.0 52.0,8.2 56.0,7.7 60.0,7.0 64.0,6.1 68.0,5.2 72.0,4.0 76.0,3.5 80.0,2.5 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/playwright-mcp/" style="--c:#2b9a66">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/6154722?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Playwright MCP</span><span class="card-repo">microsoft/playwright-mcp</span></div></div>
+  <p>Gives agents a real browser through Playwright.</p>
+  <span class="sticker" style="--c:#2b9a66">🔌 MCP</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 41.5k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +248/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,21.1 8.0,20.3 12.0,17.6 16.0,16.5 20.0,15.0 24.0,14.8 28.0,13.5 32.0,13.2 36.0,12.1 40.0,10.7 44.0,9.6 48.0,8.7 52.0,7.8 56.0,7.4 60.0,6.6 64.0,5.7 68.0,5.1 72.0,4.3 76.0,3.3 80.0,2.4 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/github-mcp-server/" style="--c:#2b9a66">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/9919?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">GitHub MCP Server</span><span class="card-repo">github/github-mcp-server</span></div></div>
+  <p>GitHub&#39;s official MCP server for issues, PRs and code search.</p>
+  <span class="sticker" style="--c:#2b9a66">🔌 MCP</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 35.6k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +157/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,20.9 8.0,20.4 12.0,19.3 16.0,18.5 20.0,17.5 24.0,16.3 28.0,14.0 32.0,13.4 36.0,12.3 40.0,11.3 44.0,10.3 48.0,9.5 52.0,8.8 56.0,7.5 60.0,6.6 64.0,5.8 68.0,4.9 72.0,4.0 76.0,3.5 80.0,2.5 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/apify-mcp/" style="--c:#2b9a66">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/24586296?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Apify MCP</span><span class="card-repo">apify/apify-mcp-server</span></div></div>
+  <p>Lets agents pull data from social media, search engines, maps and e-commerce sites.</p>
+  <span class="sticker" style="--c:#2b9a66">🔌 MCP</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 22.6k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +974/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,21.2 8.0,20.5 12.0,19.4 16.0,18.2 20.0,16.7 24.0,16.2 28.0,15.1 32.0,14.7 36.0,13.4 40.0,11.9 44.0,10.9 48.0,9.9 52.0,9.0 56.0,8.1 60.0,7.4 64.0,6.4 68.0,5.3 72.0,4.4 76.0,3.5 80.0,2.6 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/world-monitor/" style="--c:#2b9a66">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/996596?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">World Monitor</span><span class="card-repo">koala73/worldmonitor</span></div></div>
+  <p>Real-time global intelligence dashboard and MCP server for geopolitics and world events.</p>
+  <span class="sticker" style="--c:#2b9a66">🔌 MCP</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 96.2k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +490/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,21.8 8.0,21.7 12.0,21.4 16.0,21.0 20.0,18.9 24.0,17.3 28.0,13.7 32.0,12.6 36.0,8.5 40.0,7.3 44.0,6.3 48.0,5.5 52.0,4.7 56.0,4.1 60.0,3.5 64.0,3.2 68.0,2.8 72.0,2.6 76.0,2.3 80.0,2.1 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/wigolo/" style="--c:#2b9a66">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/70368615?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Wigolo</span><span class="card-repo">KnockOutEZ/wigolo</span></div></div>
+  <p>Local-first search, fetch and crawl for your coding agent over MCP, with no API keys.</p>
+  <span class="sticker" style="--c:#2b9a66">🔌 MCP</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 5.7k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +23/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,21.8 8.0,21.5 12.0,21.7 16.0,21.5 20.0,21.3 24.0,21.2 28.0,18.6 32.0,17.8 36.0,16.3 40.0,14.8 44.0,8.9 48.0,6.7 52.0,5.5 56.0,4.7 60.0,3.8 64.0,4.0 68.0,3.5 72.0,2.9 76.0,2.2 80.0,2.1 84.0,2.0"/></svg>
+</div>
+</a></div></section>
+<section class="nl" aria-label="Newsletter">
+  <div class="nl-text">
+    <span class="tape">Daily · Free</span>
+    <h2>Learn AI in 5 minutes a day.</h2>
+    <p>The latest open-source tools and how to actually use them. Join 39,000+ readers of <a href="https://www.simplifyingai.co/" target="_blank" rel="noopener">Simplifying AI</a>.</p>
+  </div>
+  <div class="nl-form ">
+    <div class="nl-embed"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="ce95beb0-4063-4ea3-a93f-6f932a102a7e"></script></div>
+    <div class="nl-subbed" role="status">✓ You're subscribed. See you tomorrow!</div>
+    <a class="btn lime nl-fallback" href="https://www.simplifyingai.co/subscribe" target="_blank" rel="noopener">Subscribe free →</a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-grid">
+    <div><a class="logo" href="/"><span class="mark" aria-hidden="true"><svg viewBox="2 8 28 16" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="17" r="4.7"/><circle cx="22" cy="17" r="4.7"/><path d="M14.7 16c.8-.8 1.8-.8 2.6 0M5.4 15.5 4.6 11.5M26.6 15.5l.8-4"/></g></svg></span><span class="logo-word">geekingAI</span></a>
+      <p>Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.</p>
+      <p class="fine">Made by <a href="https://x.com/dr_cintas" target="_blank" rel="noopener">Dr. Alvaro Cintas</a>. GitHub data refreshed Dec 26, 2026.</p></div>
+    <div><h3>Use cases</h3><a href="/category/marketing/">📣 Marketing</a><a href="/category/seo/">🔎 SEO &amp; GEO</a><a href="/category/video/">🎬 Video</a><a href="/category/design/">🎨 Design</a><a href="/category/writing/">✍️ Writing</a><a href="/category/research/">🧠 Research</a><a href="/category/business/">💼 Business</a><a href="/category/assistants/">🤖 Assistants</a><a href="/category/dev-skills/">🛠️ Dev skills</a><a href="/category/coding-agents/">⌨️ Coding agents</a></div>
+    <div><h3>&nbsp;</h3><a href="/category/memory/">🗂️ Memory</a><a href="/category/browser-agents/">🖱️ Computer use</a><a href="/category/mcp/">🔌 MCP</a><a href="/category/security/">🛡️ Security</a><a href="/category/build/">🧩 Build</a><a href="/category/local-ai/">💻 Local AI</a><a href="/category/media-models/">🎙️ Image &amp; voice</a><a href="/category/learn/">🎓 Learn</a><a href="/category/skill-libraries/">📚 Collections</a></div>
+    <div><h3>Site</h3><a href="/trending/">This week's top AI repos</a><a href="/alternatives/">Open-source alternatives</a><a href="/compare/">Comparisons</a><a href="/free/">Free AI tools</a><a href="/advertise/">Sponsor</a><a href="/academy/">Academy</a><a href="/submit/">Submit a tool</a><a href="/about/">About &amp; contact</a><a href="/llms.txt">llms.txt</a></div>
+  </div>
+</footer>
+<div class="palette" id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-label="Search tools">
+    <input id="pq" type="search" placeholder="Search 224 tools… try “seo”, “video”, “memory”" autocomplete="off">
+    <ul id="pr"></ul>
+    <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div>
+<script id="fk-data" type="application/json">{"base":"","v":1798304864944}</script>
+<script src="/app.js?v=1798304864944" defer></script>
+</body>
+</html>

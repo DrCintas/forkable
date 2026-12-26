@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>llama.cpp: local AI tool, install and alternatives · Geeking</title>
+<meta name="description" content="The C/C++ engine behind most local LLM apps. See how to install it, its license and the best alternatives.">
+<link rel="canonical" href="https://geeking.ai/tools/llama-cpp/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Geeking">
+<meta property="og:title" content="llama.cpp: local AI tool, install and alternatives · Geeking">
+<meta property="og:description" content="The C/C++ engine behind most local LLM apps. See how to install it, its license and the best alternatives.">
+<meta property="og:url" content="https://geeking.ai/tools/llama-cpp/">
+<meta property="og:image" content="https://geeking.ai/og/geekingai.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="geekingAI: the best AI tools for every job, open source first">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://geeking.ai/og/geekingai.png?v=3">
+<meta name="twitter:site" content="@dr_cintas">
+<meta name="twitter:creator" content="@dr_cintas">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23d4ff3f%22%20stroke%3D%22%23111%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2217%22%20r%3D%224.7%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2217%22%20r%3D%224.7%22%2F%3E%3Cpath%20d%3D%22M14.7%2016c.8-.8%201.8-.8%202.6%200M5.4%2015.5%204.6%2011.5M26.6%2015.5l.8-4%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="alternate" type="text/plain" title="LLM-readable index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=1798304864944">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geeking.ai/#org","name":"Geeking","alternateName":["Geeking AI","geeking.ai"],"url":"https://geeking.ai/","logo":"https://geeking.ai/logo.png","description":"Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.","founder":{"@id":"https://geeking.ai/about/#author"},"sameAs":["https://github.com/DrCintas/forkable"]},{"@type":"Person","@id":"https://geeking.ai/about/#author","name":"Dr. Alvaro Cintas","url":"https://geeking.ai/about/","jobTitle":"Professor","description":"Professor with a PhD in Computer Science & Engineering. Writes the Simplifying AI newsletter.","sameAs":["https://x.com/dr_cintas","https://www.simplifyingai.co/"]},{"@type":"WebSite","@id":"https://geeking.ai/#website","url":"https://geeking.ai/","name":"Geeking","alternateName":["Geeking AI","geeking.ai"],"description":"Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.","publisher":{"@id":"https://geeking.ai/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://geeking.ai/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"SoftwareSourceCode","name":"llama.cpp","description":"The C/C++ engine behind most local LLM apps.","url":"https://geeking.ai/tools/llama-cpp/","codeRepository":"https://github.com/ggml-org/llama.cpp","programmingLanguage":"C++","license":"https://spdx.org/licenses/MIT.html","dateCreated":"2023-03-10T18:58:00Z","dateModified":"2026-12-26T16:56:29Z","author":{"@type":"Organization","name":"ggml-org","url":"https://github.com/ggml-org"},"keywords":"Run AI locally, ggml","interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/LikeAction","userInteractionCount":140798}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://geeking.ai/"},{"@type":"ListItem","position":2,"name":"Run AI locally","item":"https://geeking.ai/category/local-ai/"},{"@type":"ListItem","position":3,"name":"llama.cpp","item":"https://geeking.ai/tools/llama-cpp/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is llama.cpp?","acceptedAnswer":{"@type":"Answer","text":"The C/C++ engine behind most local LLM apps. The code is on GitHub (ggml-org/llama.cpp), where it has 140,798 stars."}},{"@type":"Question","name":"How do I install llama.cpp?","acceptedAnswer":{"@type":"Answer","text":"In your terminal, run curl -LsSf https://llama.app/install.sh | sh. The README covers other systems and setup."}},{"@type":"Question","name":"Is llama.cpp free and open source?","acceptedAnswer":{"@type":"Answer","text":"Yes. llama.cpp is free to use, and its source code is on GitHub under the MIT License."}},{"@type":"Question","name":"How popular is llama.cpp right now?","acceptedAnswer":{"@type":"Answer","text":"It gained 908 GitHub stars in the last 7 days. Since it launched on Mar 10, 2023 it has averaged 102 stars a day. Its last commit was on Dec 26, 2026."}},{"@type":"Question","name":"What are good alternatives to llama.cpp?","acceptedAnswer":{"@type":"Answer","text":"Other tools to run AI locally we list: Ollama, vLLM, Open WebUI, Jan."}}]}]}</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" aria-label="Geeking home"><span class="mark" aria-hidden="true"><svg viewBox="2 8 28 16" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="17" r="4.7"/><circle cx="22" cy="17" r="4.7"/><path d="M14.7 16c.8-.8 1.8-.8 2.6 0M5.4 15.5 4.6 11.5M26.6 15.5l.8-4"/></g></svg></span><span class="logo-word">geekingAI</span></a>
+  <nav class="nav">
+    <div class="nav-links"><a href="/category/">Browse</a><a href="/alternatives/">Alternatives</a><a href="/#news">News</a><a href="/advertise/">Sponsor</a></div>
+    <button class="kbd-btn" type="button" data-open-search aria-label="Search"><span>Search</span><kbd>/</kbd></button>
+    <a class="btn small lime" href="/academy/"><span class="ac-e" aria-hidden="true">🎓 </span>Academy</a>
+  </nav>
+</header>
+<div class="ticker" aria-label="Live updates">
+  <span class="ticker-label"><span class="live-dot"></span>Live</span>
+  <div class="ticker-track"><div class="ticker-move" id="ticker"><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news own" href="https://www.simplifyingai.co/p/xai-brings-grok-bot-to-imessage" target="_blank" rel="noopener"><span class="tk-src">Simplifying AI</span>💬 xAI Brings Grok Bot To iMessage <small><time datetime="2026-12-23T14:34:21.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>Don&#39;t push ChatGPT and other chatbots too hard on medical advice, study warns <small><time datetime="2026-12-26T13:36:24.000Z" data-ago></time></small></a><a class="tk news" href="https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half <small><time datetime="2026-12-26T11:32:50.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use <small><time datetime="2026-12-26T10:30:00.000Z" data-ago></time></small></a><a class="tk tk-ad" href="/advertise/"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Your tool here</b>, seen by everyone who visits</a><a class="tk news" href="https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/" target="_blank" rel="noopener"><span class="tk-src">The Decoder</span>Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&#39;s voice, accent and all <small><time datetime="2026-12-26T10:19:36.000Z" data-ago></time></small></a><a class="tk news" href="https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>You’ll Need to Update Your Phone More Often Now <small><time datetime="2026-12-26T10:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>2026 was the year AI pace-quitting became a thing <small><time datetime="2026-12-25T23:25:29.000Z" data-ago></time></small></a><a class="tk news" href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Jensen Huang and the dark side of the founder myth <small><time datetime="2026-12-25T12:00:00.000Z" data-ago></time></small></a><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news" href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>In defense of OpenAI’s anti-capitalist poet AI agents <small><time datetime="2026-12-24T22:32:42.000Z" data-ago></time></small></a><a class="tk news" href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul <small><time datetime="2026-12-24T18:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/" target="_blank" rel="noopener"><span class="tk-src">TechCrunch</span>Why tech made us feel insane this year <small><time datetime="2026-12-24T16:01:28.000Z" data-ago></time></small></a><a class="tk news" href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener"><span class="tk-src">The Verge</span>Meta employees knew AI answers might ‘drive traffic away from publishers’ <small><time datetime="2026-12-24T13:08:03.000Z" data-ago></time></small></a><a class="tk tk-ad" href="/advertise/"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Your tool here</b>, seen by everyone who visits</a><a class="tk news" href="https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/" target="_blank" rel="noopener"><span class="tk-src">Wired</span>The Year the Internet Learned to Stop Worrying and Love Fake Content <small><time datetime="2026-12-24T11:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" target="_blank" rel="noopener"><span class="tk-src">MIT Tech Review</span>AI is giving people an extreme case of future shock <small><time datetime="2026-12-24T10:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts <small><time datetime="2026-12-23T18:30:32.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” <small><time datetime="2026-12-23T17:22:03.000Z" data-ago></time></small></a><a class="tk tk-ad" href="https://github.com/DrCintas/quantum-safe" target="_blank" rel="sponsored noopener"><span class="tk-e">⚡</span><span class="tk-sp">Sponsor</span><b>Quantum Safe</b> Move any codebase to post-quantum crypto without breaking it</a><a class="tk news" href="https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/" target="_blank" rel="noopener"><span class="tk-src">MIT Tech Review</span>See the data behind our investigation of deaths at the border <small><time datetime="2026-12-23T17:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/" target="_blank" rel="noopener"><span class="tk-src">MIT Tech Review</span>Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it. <small><time datetime="2026-12-23T17:00:00.000Z" data-ago></time></small></a><a class="tk news" href="https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/" target="_blank" rel="noopener"><span class="tk-src">Ars Technica</span>US AI regulations, from principles to (a lack of) actions <small><time datetime="2026-12-23T16:01:07.000Z" data-ago></time></small></a><a class="tk news" href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener"><span class="tk-src">OpenAI</span>Animating worlds <small><time datetime="2026-12-23T00:00:00.000Z" data-ago></time></small></a></div></div>
+</div>
+<main>
+
+<article class="tool" style="--c:#4a4a4a">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/category/local-ai/">Run AI locally</a><span>/</span><span aria-current="page">llama.cpp</span></nav>
+  <header class="tool-head">
+    <img class="av big" src="https://avatars.githubusercontent.com/u/134263123?v=4&amp;s=144" width="72" height="72" alt="" loading="lazy" decoding="async">
+    <div>
+      <div class="tool-tags"><span class="sticker" style="--c:#4a4a4a">💻 Local AI</span></div>
+      <h1 class="h1">llama.cpp</h1>
+      <p class="repo">ggml-org/llama.cpp</p>
+    </div>
+  </header>
+  <p class="lede">The C/C++ engine behind most local LLM apps.</p>
+  
+  <div class="tiles">
+    <div class="tile"><span class="tile-n">140,798</span><span class="tile-l">GitHub stars</span></div>
+    <div class="tile hot"><span class="tile-n">+908</span><span class="tile-l">Stars this week</span></div>
+    <div class="tile"><span class="tile-n">102</span><span class="tile-l">Stars per day since launch</span></div>
+    <div class="tile"><span class="tile-n small">Dec 26, 2026</span><span class="tile-l">Last commit</span></div>
+  </div>
+  <figure class="chart"><figcaption>Stars over the last 22 days</figcaption><svg viewBox="0 0 560 120" preserveAspectRatio="none"><polygon points="0,120 0.0,112.0 26.7,101.0 53.3,98.0 80.0,91.7 106.7,83.9 133.3,77.8 160.0,74.0 186.7,66.7 213.3,64.0 240.0,58.1 266.7,56.1 293.3,51.7 320.0,46.8 346.7,41.5 373.3,37.3 400.0,33.6 426.7,29.8 453.3,24.9 480.0,20.5 506.7,15.6 533.3,11.1 560.0,8.0 560,120"/><polyline points="0.0,112.0 26.7,101.0 53.3,98.0 80.0,91.7 106.7,83.9 133.3,77.8 160.0,74.0 186.7,66.7 213.3,64.0 240.0,58.1 266.7,56.1 293.3,51.7 320.0,46.8 346.7,41.5 373.3,37.3 400.0,33.6 426.7,29.8 453.3,24.9 480.0,20.5 506.7,15.6 533.3,11.1 560.0,8.0"/></svg><div class="chart-ends"><span>137,571</span><span>140,798</span></div></figure>
+  <section class="use">
+    <h2 class="h2">Use it</h2>
+    <div class="tabs" data-tabs>
+      <div class="tab-btns"><button type="button" class="on">Ask your agent</button><button type="button">Install it</button><button type="button">Clone it</button></div>
+      <div class="tab-panel"><code id="cmd-agent">Install and set up llama.cpp from https://github.com/ggml-org/llama.cpp. Read the README first, then walk me through it.</code><button class="btn small" type="button" data-copy="#cmd-agent">Copy</button></div>
+      <div class="tab-panel" hidden><code id="cmd-install">curl -LsSf https://llama.app/install.sh | sh</code><button class="btn small" type="button" data-copy="#cmd-install">Copy</button></div>
+      <div class="tab-panel" hidden><code id="cmd-git">git clone https://github.com/ggml-org/llama.cpp.git</code><button class="btn small" type="button" data-copy="#cmd-git">Copy</button></div>
+    </div>
+    <div class="actions"><a class="btn lime" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener">Open on GitHub ↗</a><a class="btn" href="https://llama.app" target="_blank" rel="noopener">Website ↗</a><button class="btn" type="button" data-share>Share</button></div>
+  </section>
+  <dl class="facts">
+    <div><dt>License</dt><dd>MIT</dd></div>
+    <div><dt>Language</dt><dd>C++</dd></div>
+    <div><dt>Forks</dt><dd>27,905</dd></div>
+    <div><dt>Created</dt><dd>Mar 10, 2023</dd></div>
+    <div><dt>Rank in Local AI</dt><dd>#2 of 10</dd></div>
+  </dl>
+  <p class="ghdesc"><span>In the repo's own words</span>LLM inference in C/C++</p>
+  <p class="topics"><span>ggml</span></p>
+  <section class="rel"><h2 class="h2">Compare llama.cpp</h2><div class="guides"><a href="/alternatives/lm-studio/"><img class="app-logo full" src="/logos/lm-studio.png" width="24" height="24" style="width:24px;height:24px" alt="" loading="lazy">LM Studio alternatives</a><a href="/compare/ollama-vs-llama-cpp/"><span aria-hidden="true">⚖️</span>Ollama vs llama.cpp</a></div></section>
+  <section class="faq"><h2 class="h2">Quick answers</h2><details open><summary><h3>What is llama.cpp?</h3></summary><p>The C/C++ engine behind most local LLM apps. The code is on GitHub (ggml-org/llama.cpp), where it has 140,798 stars.</p></details><details open><summary><h3>How do I install llama.cpp?</h3></summary><p>In your terminal, run <code>curl -LsSf https://llama.app/install.sh | sh</code>. The <a href="https://github.com/ggml-org/llama.cpp#readme" target="_blank" rel="noopener">README</a> covers other systems and setup.</p></details><details open><summary><h3>Is llama.cpp free and open source?</h3></summary><p>Yes. llama.cpp is free to use, and its source code is on GitHub under the MIT License.</p></details><details open><summary><h3>How popular is llama.cpp right now?</h3></summary><p>It gained 908 GitHub stars in the last 7 days. Since it launched on Mar 10, 2023 it has averaged 102 stars a day. Its last commit was on Dec 26, 2026.</p></details><details open><summary><h3>What are good alternatives to llama.cpp?</h3></summary><p>Other tools to run AI locally we list: <a href="/tools/ollama/">Ollama</a>, <a href="/tools/vllm/">vLLM</a>, <a href="/tools/open-webui/">Open WebUI</a>, <a href="/tools/jan/">Jan</a>.</p></details></section>
+</article>
+<section class="block"><div class="block-head"><div><span class="tape">Same job</span><h2 class="h2">More for run AI locally</h2></div><a class="more" href="/category/local-ai/">All 10 →</a></div><div class="grid"><a class="card" href="/tools/ollama/" style="--c:#4a4a4a">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/151674099?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Ollama</span><span class="card-repo">ollama/ollama</span></div></div>
+  <p>One command to download and run open models on your own machine.</p>
+  <span class="sticker" style="--c:#4a4a4a">💻 Local AI</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 191.5k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +910/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,20.9 8.0,20.1 12.0,18.9 16.0,17.8 20.0,16.5 24.0,16.0 28.0,15.5 32.0,15.0 36.0,13.4 40.0,12.7 44.0,11.7 48.0,10.6 52.0,9.5 56.0,8.5 60.0,7.6 64.0,6.7 68.0,5.6 72.0,4.5 76.0,3.8 80.0,2.8 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/vllm/" style="--c:#4a4a4a">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/136984999?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">vLLM</span><span class="card-repo">vllm-project/vllm</span></div></div>
+  <p>High-throughput serving engine for LLMs.</p>
+  <span class="sticker" style="--c:#4a4a4a">💻 Local AI</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 99.6k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +477/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,21.2 8.0,20.3 12.0,18.9 16.0,17.8 20.0,16.9 24.0,16.4 28.0,15.2 32.0,14.7 36.0,13.2 40.0,12.8 44.0,11.9 48.0,10.7 52.0,9.6 56.0,9.0 60.0,8.3 64.0,7.1 68.0,6.0 72.0,5.4 76.0,3.4 80.0,2.6 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/open-webui/" style="--c:#4a4a4a">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/158137808?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Open WebUI</span><span class="card-repo">open-webui/open-webui</span></div></div>
+  <p>Self-hosted ChatGPT-style interface for Ollama and any OpenAI-compatible API.</p>
+  <span class="sticker" style="--c:#4a4a4a">💻 Local AI</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 162.2k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +626/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,21.2 8.0,20.6 12.0,19.6 16.0,18.6 20.0,17.2 24.0,16.7 28.0,15.5 32.0,15.2 36.0,13.8 40.0,12.7 44.0,11.6 48.0,10.6 52.0,9.6 56.0,8.8 60.0,8.1 64.0,7.3 68.0,6.3 72.0,5.2 76.0,4.0 80.0,2.8 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/jan/" style="--c:#4a4a4a">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/102363196?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Jan</span><span class="card-repo">janhq/jan</span></div></div>
+  <p>Desktop app that runs models fully offline.</p>
+  <span class="sticker" style="--c:#4a4a4a">💻 Local AI</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 46.9k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +149/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,20.7 8.0,20.3 12.0,18.9 16.0,17.8 20.0,16.2 24.0,15.6 28.0,14.4 32.0,14.4 36.0,13.0 40.0,12.1 44.0,11.5 48.0,10.7 52.0,9.3 56.0,8.7 60.0,7.8 64.0,6.7 68.0,5.8 72.0,4.8 76.0,4.0 80.0,2.8 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/magnitude/" style="--c:#4a4a4a">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/199500616?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Magnitude</span><span class="card-repo">magnitudedev/magnitude</span></div></div>
+  <p>Inference engine that spreads a model across GPU, RAM and SSD so it runs on everyday hardware.</p>
+  <span class="sticker" style="--c:#4a4a4a">💻 Local AI</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 25.4k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +2.5k/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,21.2 8.0,20.3 12.0,18.3 16.0,16.3 20.0,13.6 24.0,12.6 28.0,11.1 32.0,10.7 36.0,9.6 40.0,8.3 44.0,7.4 48.0,6.7 52.0,6.0 56.0,5.2 60.0,4.6 64.0,4.0 68.0,3.3 72.0,2.9 76.0,2.6 80.0,2.2 84.0,2.0"/></svg>
+</div>
+</a><a class="card" href="/tools/unsloth/" style="--c:#4a4a4a">
+  <div class="card-top"><img class="av" src="https://avatars.githubusercontent.com/u/150920049?v=4&amp;s=64" width="32" height="32" alt="" loading="lazy" decoding="async"><div class="card-id"><span class="card-name">Unsloth</span><span class="card-repo">unslothai/unsloth</span></div></div>
+  <p>Fine-tune open models faster and with much less GPU memory.</p>
+  <span class="sticker" style="--c:#4a4a4a">💻 Local AI</span>
+  <div class="chips-row">
+  <span class="chip" title="GitHub stars">★ 85.3k</span>
+  <span class="chip hot" title="Stars gained this week">🔥 +590/wk</span>
+  
+  <svg class="spark" viewBox="0 0 84 24" width="84" height="24" aria-hidden="true"><polyline points="0.0,22.0 4.0,19.7 8.0,18.2 12.0,15.9 16.0,14.3 20.0,12.2 24.0,11.9 28.0,10.0 32.0,9.5 36.0,8.3 40.0,7.3 44.0,6.5 48.0,5.9 52.0,5.3 56.0,4.8 60.0,4.5 64.0,4.0 68.0,3.7 72.0,3.3 76.0,2.9 80.0,2.4 84.0,2.0"/></svg>
+</div>
+</a></div></section>
+<section class="nl" aria-label="Newsletter">
+  <div class="nl-text">
+    <span class="tape">Daily · Free</span>
+    <h2>Learn AI in 5 minutes a day.</h2>
+    <p>The latest open-source tools and how to actually use them. Join 39,000+ readers of <a href="https://www.simplifyingai.co/" target="_blank" rel="noopener">Simplifying AI</a>.</p>
+  </div>
+  <div class="nl-form ">
+    <div class="nl-embed"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="ce95beb0-4063-4ea3-a93f-6f932a102a7e"></script></div>
+    <div class="nl-subbed" role="status">✓ You're subscribed. See you tomorrow!</div>
+    <a class="btn lime nl-fallback" href="https://www.simplifyingai.co/subscribe" target="_blank" rel="noopener">Subscribe free →</a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-grid">
+    <div><a class="logo" href="/"><span class="mark" aria-hidden="true"><svg viewBox="2 8 28 16" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="17" r="4.7"/><circle cx="22" cy="17" r="4.7"/><path d="M14.7 16c.8-.8 1.8-.8 2.6 0M5.4 15.5 4.6 11.5M26.6 15.5l.8-4"/></g></svg></span><span class="logo-word">geekingAI</span></a>
+      <p>Hand-picked AI tools for research, marketing, SEO, video, design and code, plus the open-source projects taking off on GitHub this week.</p>
+      <p class="fine">Made by <a href="https://x.com/dr_cintas" target="_blank" rel="noopener">Dr. Alvaro Cintas</a>. GitHub data refreshed Dec 26, 2026.</p></div>
+    <div><h3>Use cases</h3><a href="/category/marketing/">📣 Marketing</a><a href="/category/seo/">🔎 SEO &amp; GEO</a><a href="/category/video/">🎬 Video</a><a href="/category/design/">🎨 Design</a><a href="/category/writing/">✍️ Writing</a><a href="/category/research/">🧠 Research</a><a href="/category/business/">💼 Business</a><a href="/category/assistants/">🤖 Assistants</a><a href="/category/dev-skills/">🛠️ Dev skills</a><a href="/category/coding-agents/">⌨️ Coding agents</a></div>
+    <div><h3>&nbsp;</h3><a href="/category/memory/">🗂️ Memory</a><a href="/category/browser-agents/">🖱️ Computer use</a><a href="/category/mcp/">🔌 MCP</a><a href="/category/security/">🛡️ Security</a><a href="/category/build/">🧩 Build</a><a href="/category/local-ai/">💻 Local AI</a><a href="/category/media-models/">🎙️ Image &amp; voice</a><a href="/category/learn/">🎓 Learn</a><a href="/category/skill-libraries/">📚 Collections</a></div>
+    <div><h3>Site</h3><a href="/trending/">This week's top AI repos</a><a href="/alternatives/">Open-source alternatives</a><a href="/compare/">Comparisons</a><a href="/free/">Free AI tools</a><a href="/advertise/">Sponsor</a><a href="/academy/">Academy</a><a href="/submit/">Submit a tool</a><a href="/about/">About &amp; contact</a><a href="/llms.txt">llms.txt</a></div>
+  </div>
+</footer>
+<div class="palette" id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-label="Search tools">
+    <input id="pq" type="search" placeholder="Search 224 tools… try “seo”, “video”, “memory”" autocomplete="off">
+    <ul id="pr"></ul>
+    <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div>
+<script id="fk-data" type="application/json">{"base":"","v":1798304864944}</script>
+<script src="/app.js?v=1798304864944" defer></script>
+</body>
+</html>
